@@ -1,0 +1,46 @@
+[
+  {
+    "title_id": "BLES80608",
+    "name": "multiMAN",
+    "author": "deank",
+    "version": "04.85.01",
+    "category": "Utilities",
+    "description": "The ultimate backup manager, file browser, media player, and FTP server for custom firmware PS3 systems.",
+    "pkg_url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/multiMAN_v04.85.01_FULL.pkg",
+    "icon_url": "https://raw.githubusercontent.com/HomebrewOS/PS3-Store-Art/main/icons/multiman.png",
+    "size": 35600000
+  },
+  {
+    "title_id": "NPEA00374",
+    "name": "Apollo Save Tool",
+    "author": "bucanero",
+    "version": "1.8.0",
+    "category": "Save Managers",
+    "description": "Standalone application to manage, decrypt, patch, and resign game save files directly on your console.",
+    "pkg_url": "https://github.com/bucanero/apollo-ps3/releases/download/v1.8.0/apollo-ps3.pkg",
+    "icon_url": "https://raw.githubusercontent.com/HomebrewOS/PS3-Store-Art/main/icons/apollo.png",
+    "size": 12400000
+  },
+  {
+    "title_id": "WEBMAN001",
+    "name": "webMAN MOD",
+    "author": "aldostools",
+    "version": "1.47.45",
+    "category": "System Plugins",
+    "description": "Lightweight background plugin providing in-game shortcuts, fan control, web-based remote management, and ISO mounting.",
+    "pkg_url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/webMAN_MOD_1.47.45_Installer.pkg",
+    "icon_url": "https://raw.githubusercontent.com/HomebrewOS/PS3-Store-Art/main/icons/webman.png",
+    "size": 8900000
+  },
+  {
+    "title_id": "RETRY0001",
+    "name": "RetroArch PS3",
+    "author": "Libretro",
+    "version": "1.16.0",
+    "category": "Emulators",
+    "description": "All-in-one multi-emulator supporting classic retro gaming cores ranging from 8-bit consoles up to PS1 and arcade hardware.",
+    "pkg_url": "https://buildbot.libretro.com/stable/1.16.0/playstation/ps3/RetroArch.PS3.pkg",
+    "icon_url": "https://raw.githubusercontent.com/HomebrewOS/PS3-Store-Art/main/icons/retroarch.png",
+    "size": 145000000
+  }
+]
