@@ -1,0 +1,20 @@
+{
+ "name": "Apollo Save Tool",
+ "author": "bucanero",
+ "category": "tools",
+ "tagline": "Manage, patch and resign your save files.",
+ "description": "Unlock, patch and resign PS3 save games directly on the console. Copies saves between the hard drive and USB, and manages save files, trophies and licences without a PC.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "saves",
+  "trophies",
+  "files"
+ ],
+ "requires": [],
+ "repo": "bucanero/apollo-ps3",
+ "asset": "apollo-ps3.pkg",
+ "featured": true
+}

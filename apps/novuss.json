@@ -1,0 +1,19 @@
+{
+ "name": "Novuss",
+ "author": "kaspars1985",
+ "category": "games",
+ "tagline": "The Latvian cue-and-disc table game.",
+ "description": "A digital version of novuss, the traditional Latvian table game played with a cue and discs, somewhere between billiards and carrom.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "sports",
+  "table game"
+ ],
+ "requires": [],
+ "repo": "kaspars1985/novuss-ps3",
+ "asset": "NOVUSS.pkg",
+ "featured": false
+}

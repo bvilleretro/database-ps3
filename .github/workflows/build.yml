@@ -1,0 +1,19 @@
+name: Build catalogue
+on:
+  schedule: [{ cron: "17 */6 * * *" }]
+  workflow_dispatch:
+  push: { branches: [main], paths: ["apps/**", "shots/**", "tools/**"] }
+permissions: { contents: write }
+concurrency: { group: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q -r tools/requirements.txt
+      - run: python tests/test_tools.py
+      - run: python tools/build.py
+      - run: bash tools/push.sh "Update catalogue"

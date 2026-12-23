@@ -1,0 +1,18 @@
+{
+ "name": "AirPlay Receiver",
+ "author": "MKWorldWide",
+ "category": "tools",
+ "tagline": "Play music from an iPhone through your PS3.",
+ "description": "Turns the console into an AirPlay audio receiver, so an iPhone on the same network can play music through your TV or sound system.",
+ "compat": [
+  "CFW"
+ ],
+ "tags": [
+  "music",
+  "airplay"
+ ],
+ "requires": [],
+ "repo": "MKWorldWide/ps3-airplay",
+ "asset": "ps3-airplay-receiver-*.pkg",
+ "featured": false
+}

@@ -1,0 +1,20 @@
+{
+ "name": "webMAN MOD",
+ "author": "aldostools",
+ "category": "system",
+ "tagline": "Fan control, FTP and web remote for your PS3.",
+ "description": "A background plugin that adds fan control, an FTP server, a web page for controlling the console from any device, and mounting of your own disc backups. This package is the installer.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "plugin",
+  "ftp",
+  "fan control"
+ ],
+ "requires": [],
+ "repo": "aldostools/webMAN-MOD",
+ "asset": "webMAN_MOD_*_Installer.pkg",
+ "featured": true
+}

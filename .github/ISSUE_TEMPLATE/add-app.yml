@@ -1,0 +1,60 @@
+name: Add or update an app
+description: Ask for a PS3 homebrew app to be listed in Crossflow
+title: "[App] "
+labels: [request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and submit. Within a few minutes a bot downloads the package, checks it and replies here. A person then decides whether to list it.
+        **Homebrew only.** No commercial games, no game dumps, no packages that contain someone else's game files.
+  - type: input
+    id: name
+    attributes: { label: App name }
+    validations: { required: true }
+  - type: input
+    id: author
+    attributes: { label: Developer, description: The person or team who made it. }
+    validations: { required: true }
+  - type: dropdown
+    id: own
+    attributes: { label: "Is this your app?", options: ["Yes, I made it or work on it", "No, I am suggesting someone else's app"] }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes: { label: Category, options: [Game, Emulator or retro, Tool, System, Theme or mod] }
+    validations: { required: true }
+  - type: input
+    id: tagline
+    attributes: { label: One line about it, description: Up to 80 characters. }
+    validations: { required: true }
+  - type: textarea
+    id: description
+    attributes: { label: Description, description: "Plain text, up to 420 characters. Say if it needs files the user must supply." }
+    validations: { required: true }
+  - type: input
+    id: repo
+    attributes: { label: GitHub project, description: "Best choice: new releases then appear in the store by themselves.", placeholder: owner/project }
+  - type: input
+    id: asset
+    attributes: { label: Package file name, description: "Only if a release has more than one .pkg. Use * for the part that changes.", placeholder: "my-app-*.pkg" }
+  - type: input
+    id: url
+    attributes: { label: Direct package link, description: Only if the app is not released on GitHub., placeholder: "https://example.com/my-app.pkg" }
+  - type: input
+    id: version
+    attributes: { label: Version, description: Only needed with a direct link., placeholder: "1.0" }
+  - type: checkboxes
+    id: compat
+    attributes:
+      label: Works on
+      options: [{ label: CFW }, { label: HEN }, { label: "PS1 (plays PS1 discs or files)" }, { label: "PS2 (plays PS2 discs or files)" }, { label: "PSP (plays PSP files)" }]
+  - type: input
+    id: tags
+    attributes: { label: Tags, description: "Up to 6, separated by commas.", placeholder: "puzzle, multiplayer" }
+  - type: input
+    id: requires
+    attributes: { label: Needs these apps, description: "IDs of other apps in the catalogue, separated by commas. Usually empty." }
+  - type: textarea
+    id: shots
+    attributes: { label: Screenshots, description: "Drag in up to 6 pictures, 16:9 looks best. The cover comes from the package itself." }

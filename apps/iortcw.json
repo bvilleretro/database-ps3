@@ -1,0 +1,19 @@
+{
+ "name": "ioRTCW",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "Return to Castle Wolfenstein, running natively.",
+ "description": "A port of the ioRTCW engine for Return to Castle Wolfenstein. It contains the engine only: you need the data files from your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "source port"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/ioRTCW-PS3",
+ "asset": "iortcw-ps3-*.pkg",
+ "featured": false
+}

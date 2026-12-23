@@ -1,0 +1,19 @@
+{
+ "name": "EDuke32",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "Duke Nukem 3D, running natively.",
+ "description": "A port of the EDuke32 engine for Duke Nukem 3D. It contains the engine only: you need the data files from your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "source port"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/EDuke32-PS3",
+ "asset": "eduke32-ps3-*.pkg",
+ "featured": false
+}

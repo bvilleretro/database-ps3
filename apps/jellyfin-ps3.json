@@ -1,0 +1,18 @@
+{
+ "name": "Jellyfin for PS3",
+ "author": "jw-notes",
+ "category": "tools",
+ "tagline": "Watch your own Jellyfin library.",
+ "description": "A Jellyfin client for the PlayStation 3. Browse and play the films, shows and music on your own Jellyfin media server. You need a Jellyfin server on your network.",
+ "compat": [
+  "CFW"
+ ],
+ "tags": [
+  "media",
+  "streaming"
+ ],
+ "requires": [],
+ "repo": "jw-notes/JellyFin-PS3",
+ "asset": "JellyFin-PS3.pkg",
+ "featured": true
+}

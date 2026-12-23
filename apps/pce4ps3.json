@@ -1,0 +1,19 @@
+{
+ "name": "PCE4PS3",
+ "author": "theheroGAC",
+ "category": "retro",
+ "tagline": "PC Engine and TurboGrafx-16 on your PS3.",
+ "description": "A port of the Hu-Go! emulator for PC Engine, TurboGrafx-16, SuperGrafx and CD-ROM² games. Bring your own game files.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator",
+  "pc engine"
+ ],
+ "requires": [],
+ "repo": "theheroGAC/PCE4PS3",
+ "asset": "PCE4PS3.pkg",
+ "featured": false
+}

@@ -1,0 +1,19 @@
+{
+ "name": "chiaki-ng",
+ "author": "ThoraldM",
+ "category": "tools",
+ "tagline": "PS4 and PS5 Remote Play on a PS3.",
+ "description": "A port of chiaki-ng that streams your own PS4 or PS5 to the PlayStation 3 over your network. It is a beta.",
+ "compat": [
+  "CFW"
+ ],
+ "tags": [
+  "remote play",
+  "streaming",
+  "beta"
+ ],
+ "requires": [],
+ "repo": "ThoraldM/chiaki-ng-ps3",
+ "asset": "chiaki-ps3.pkg",
+ "featured": false
+}

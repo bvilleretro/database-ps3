@@ -1,0 +1,18 @@
+{
+ "name": "PS3 Health",
+ "author": "lucasdaddiego",
+ "category": "system",
+ "tagline": "See how healthy your hard drive is.",
+ "description": "Reads the SMART health data of the internal hard drive or SSD and shows it on the TV. It can also start the drive's own short self-test.",
+ "compat": [
+  "HEN"
+ ],
+ "tags": [
+  "hard drive",
+  "diagnostics"
+ ],
+ "requires": [],
+ "repo": "lucasdaddiego/ps3-health",
+ "asset": "PS3-Health-*.pkg",
+ "featured": false
+}

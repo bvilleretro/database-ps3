@@ -1,0 +1,21 @@
+{
+ "name": "PSX Ripper",
+ "author": "bjornwiberg",
+ "category": "tools",
+ "tagline": "Back up your own PS1 discs on the console.",
+ "description": "Copies your own PlayStation 1 discs to BIN/CUE files using the PS3's disc drive, and checks the result against the Redump database.",
+ "compat": [
+  "CFW",
+  "HEN",
+  "PS1"
+ ],
+ "tags": [
+  "ps1",
+  "backup",
+  "discs"
+ ],
+ "requires": [],
+ "repo": "bjornwiberg/psx-ripper",
+ "asset": "psxripper-*.pkg",
+ "featured": false
+}

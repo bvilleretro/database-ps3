@@ -1,0 +1,18 @@
+{
+ "name": "SalsaDS",
+ "author": "ricowp81",
+ "category": "retro",
+ "tagline": "A Nintendo DS emulator built for the Cell.",
+ "description": "An early Nintendo DS emulator written around the PS3's processor, with drawing done by the graphics chip. It is a preview, so expect slow or broken games. Bring your own game files.",
+ "compat": [
+  "HEN"
+ ],
+ "tags": [
+  "emulator",
+  "preview"
+ ],
+ "requires": [],
+ "repo": "ricowp81/SalsaDS",
+ "asset": "salsads-rsx-*.pkg",
+ "featured": false
+}

@@ -1,0 +1,566 @@
+{
+ "schema": 1,
+ "name": "BVille Retro",
+ "packages": [
+  {
+   "id": "apollo-save-tool",
+   "name": "Apollo Save Tool",
+   "author": "bucanero",
+   "version": "2.4.0",
+   "category": "tools",
+   "tagline": "Manage, patch and resign your save files.",
+   "description": "Unlock, patch and resign PS3 save games directly on the console. Copies saves between the hard drive and USB, and manages save files, trophies and licences without a PC.",
+   "tags": [
+    "saves",
+    "trophies",
+    "files"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.97,
+   "downloads": 2350246,
+   "updated": "2026-10-17",
+   "accent": "36D8A1",
+   "featured": true,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.4.0",
+     "notes": "Manage Dreamcast Virtual Memory Card images (VMU). Supports .BIN and external formats (.DCM, .VMU). List, import, export, and delete DC saves inside VMU images. Import/Export - Supported formats: .VMI/VMS, .DCI. Render PS2 3D…"
+    }
+   ],
+   "media": {
+    "cover": "art/apollo-save-tool/cover.jpg?v=2c036d8f",
+    "banner": "art/apollo-save-tool/banner.jpg?v=9c5b7652",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/bucanero/apollo-ps3/releases/download/v2.4.0/apollo-ps3.pkg",
+    "sha256": "adae4a71f08b1c2c8e16924ca27dce79a15453d28f19dfc9e16c04d1bad9e9af",
+    "titleId": "NP0APOLLO",
+    "appVer": "02.40"
+   }
+  },
+  {
+   "id": "chiaki-ng",
+   "name": "chiaki-ng",
+   "author": "ThoraldM",
+   "version": "1.0.0-beta4",
+   "category": "tools",
+   "tagline": "PS4 and PS5 Remote Play on a PS3.",
+   "description": "A port of chiaki-ng that streams your own PS4 or PS5 to the PlayStation 3 over your network. It is a beta.",
+   "tags": [
+    "remote play",
+    "streaming",
+    "beta"
+   ],
+   "compat": [
+    "CFW"
+   ],
+   "sizeMB": 1.02,
+   "downloads": 199,
+   "updated": "2026-11-17",
+   "accent": "7B9CD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.0-beta4",
+     "notes": "First public release: PS4 and PS5 Remote Play on a homebrew PS3, based on. chiaki-ng. chiaki-ps3.pkg below. Install it with Package Manager → Install Package Files (CFW with homebrew. support required; tested on Rebug + Cobra)…"
+    }
+   ],
+   "media": {
+    "cover": "art/chiaki-ng/cover.jpg?v=150f28bf",
+    "banner": "art/chiaki-ng/banner.jpg?v=76c5cb94",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/ThoraldM/chiaki-ng-ps3/releases/download/v1.0.0-beta4/chiaki-ps3.pkg",
+    "sha256": "5d458acbcf151ab90846d55d82a8705e917a6de197aab8977b5dca8dccd4570f",
+    "titleId": "CHIAKIPS3",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "crispy-doom",
+   "name": "Crispy Doom",
+   "author": "stingziz0u",
+   "version": "1.6",
+   "category": "games",
+   "tagline": "Classic Doom with sharper edges.",
+   "description": "A port of Crispy Doom, which keeps the original feel while adding a higher resolution and modern comforts. Bring the data files from your own copy of Doom.",
+   "tags": [
+    "shooter",
+    "source port"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.72,
+   "downloads": 459,
+   "updated": "2026-11-26",
+   "accent": "D89045",
+   "featured": true,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6",
+     "notes": "Music packs: recorded soundtracks (such as the SC-55 packs of sc55.duke4.net) play instead of the MIDI. They go in the game's USRDIR/music-packs/ (made by the… Each song is found by its original MIDI (the pack's .cfg, its file…"
+    }
+   ],
+   "media": {
+    "cover": "art/crispy-doom/cover.jpg?v=1aae4c30",
+    "banner": "art/crispy-doom/banner.jpg?v=5d1b9ed8",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/crispycell/releases/download/1.6/CrispyDoom-1.6.pkg",
+    "sha256": "a62b830211af50145cb93ee29d869f6f333b8a72cfdca8ef2742a0317071037f",
+    "titleId": "CRISPDOOM",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ecellwolf",
+   "name": "ECellWolf",
+   "author": "stingziz0u",
+   "version": "1.1.1",
+   "category": "games",
+   "tagline": "Wolfenstein 3D through the ECWolf engine.",
+   "description": "A port of ECWolf, an engine for Wolfenstein 3D and games built on it. You need the data files from your own copy of the game.",
+   "tags": [
+    "shooter",
+    "source port"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.36,
+   "downloads": 156,
+   "updated": "2026-12-06",
+   "accent": "3636D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.1",
+     "notes": "smoother HD packs and a mod that starts by itself. fewer hitches with HD packs and other mods with big textures. with the GPU renderer every texture was converted and sent to the RSX the first time it was seen… the launcher's…"
+    }
+   ],
+   "media": {
+    "cover": "art/ecellwolf/cover.jpg?v=24075422",
+    "banner": "art/ecellwolf/banner.jpg?v=ac2d81f8",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/ecellwolf/releases/download/v1.1.1/ecellwolf-1.1.1.pkg",
+    "sha256": "58162faf0f840118017c3dd1d2ef400c4af8d8fc81761493603bde571404b97c",
+    "titleId": "ECWOLF001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "eduke32",
+   "name": "EDuke32",
+   "author": "stingziz0u",
+   "version": "1.2.1",
+   "category": "games",
+   "tagline": "Duke Nukem 3D, running natively.",
+   "description": "A port of the EDuke32 engine for Duke Nukem 3D. It contains the engine only: you need the data files from your own copy of the game.",
+   "tags": [
+    "shooter",
+    "source port"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.07,
+   "downloads": 175,
+   "updated": "2026-11-29",
+   "accent": "3A8BE8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2.1",
+     "notes": "Continuation from previous patch. A texture the level's precache didn't load (a weapon frame, an explosion, a sprite that shows up later) was read from the GRP…"
+    }
+   ],
+   "media": {
+    "cover": "art/eduke32/cover.jpg?v=e3b10882",
+    "banner": "art/eduke32/banner.jpg?v=30c9b8db",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/EDuke32-PS3/releases/download/1.2.1/eduke32-ps3-1.2.1.pkg",
+    "sha256": "d969354c54e5900ec745e2ed6a453f964b0f03e6fb9eafd08b3dfd78456d2fa4",
+    "titleId": "DUKE3DPS3",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "iortcw",
+   "name": "ioRTCW",
+   "author": "stingziz0u",
+   "version": "1.1.1",
+   "category": "games",
+   "tagline": "Return to Castle Wolfenstein, running natively.",
+   "description": "A port of the ioRTCW engine for Return to Castle Wolfenstein. It contains the engine only: you need the data files from your own copy of the game.",
+   "tags": [
+    "shooter",
+    "source port"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.72,
+   "downloads": 296,
+   "updated": "2026-11-19",
+   "accent": "D83B36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.1",
+     "notes": "new things:. Analog movement: the left stick's speed now follows how far it is pushed. It used to be all or nothing per axis, so walking straight or lining up a jump… Stick Dead Zone slider in Controls Misc (it replaces \"Smooth…"
+    }
+   ],
+   "media": {
+    "cover": "art/iortcw/cover.jpg?v=5412495e",
+    "banner": "art/iortcw/banner.jpg?v=f67e037d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/ioRTCW-PS3/releases/download/v1.1.1/iortcw-ps3-1.1.1.pkg",
+    "sha256": "7e03ea70b81d622a9b286ca0872163ce2a2b745ef571bfff9df9e1afa202d331",
+    "titleId": "IORTCWPS3",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "jellyfin-ps3",
+   "name": "Jellyfin for PS3",
+   "author": "jw-notes",
+   "version": "3.6.7",
+   "category": "tools",
+   "tagline": "Watch your own Jellyfin library.",
+   "description": "A Jellyfin client for the PlayStation 3. Browse and play the films, shows and music on your own Jellyfin media server. You need a Jellyfin server on your network.",
+   "tags": [
+    "media",
+    "streaming"
+   ],
+   "compat": [
+    "CFW"
+   ],
+   "sizeMB": 5.32,
+   "downloads": 864,
+   "updated": "2026-12-17",
+   "accent": "50A4D8",
+   "featured": true,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "3.6.7",
+     "notes": "Burn In ASS Subtitles (15). A new. switch in Settings → Subtitles, off by default, has the server draw ASS/SSA subtitles into the. video with their own fonts, styling and placed signs, which the PS3 leaves out when it draws them…"
+    }
+   ],
+   "media": {
+    "cover": "art/jellyfin-ps3/cover.jpg?v=a5207fa9",
+    "banner": "art/jellyfin-ps3/banner.jpg?v=82214e85",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/jw-notes/JellyFin-PS3/releases/download/v3.6.7/JellyFin-PS3.pkg",
+    "sha256": "57e69e574356add9d36922807287689063aaab273181075629fa9fc8eb6a563c",
+    "titleId": "JFPS30000",
+    "appVer": "03.67"
+   }
+  },
+  {
+   "id": "novuss",
+   "name": "Novuss",
+   "author": "kaspars1985",
+   "version": "1.2",
+   "category": "games",
+   "tagline": "The Latvian cue-and-disc table game.",
+   "description": "A digital version of novuss, the traditional Latvian table game played with a cue and discs, somewhere between billiards and carrom.",
+   "tags": [
+    "sports",
+    "table game"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.83,
+   "downloads": 168,
+   "updated": "2026-11-05",
+   "accent": "D89470",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2",
+     "notes": "Graphics & Rendering: Restored high-fidelity anti-aliased software rasterizer with direct RSX hardware double-buffering (authentic birch striker with wood… System Stability: Resolved in-game XMB freeze when pressing the PS button…"
+    }
+   ],
+   "media": {
+    "cover": "art/novuss/cover.jpg?v=db7c316b",
+    "banner": "art/novuss/banner.jpg?v=29a6e452",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/kaspars1985/novuss-ps3/releases/download/v1.2/NOVUSS.pkg",
+    "sha256": "5ecefc89ad6eaa807cf630aa74d252ae495bd530ed0a397c166e90e0bcd63e46",
+    "titleId": "NOVU00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "pce4ps3",
+   "name": "PCE4PS3",
+   "author": "theheroGAC",
+   "version": "1.03",
+   "category": "retro",
+   "tagline": "PC Engine and TurboGrafx-16 on your PS3.",
+   "description": "A port of the Hu-Go! emulator for PC Engine, TurboGrafx-16, SuperGrafx and CD-ROM² games. Bring your own game files.",
+   "tags": [
+    "emulator",
+    "pc engine"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.74,
+   "downloads": 392,
+   "updated": "2026-11-15",
+   "accent": "6CA7D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.03",
+     "notes": "Fixed issues with launching CD-version games. Added further audio improvements. Fixed video performance issues."
+    }
+   ],
+   "media": {
+    "cover": "art/pce4ps3/cover.jpg?v=a1385b14",
+    "banner": "art/pce4ps3/banner.jpg?v=590b3944",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/PCE4PS3/releases/download/1.03/PCE4PS3.pkg",
+    "sha256": "aaa8726d885274f17e7b9cc2a65ad252380991c4b36e6227e960c5bf79f84af9",
+    "titleId": "PCE4PS300",
+    "appVer": "01.03"
+   }
+  },
+  {
+   "id": "ps3-airplay",
+   "name": "AirPlay Receiver",
+   "author": "MKWorldWide",
+   "version": "1.0.0",
+   "category": "tools",
+   "tagline": "Play music from an iPhone through your PS3.",
+   "description": "Turns the console into an AirPlay audio receiver, so an iPhone on the same network can play music through your TV or sound system.",
+   "tags": [
+    "music",
+    "airplay"
+   ],
+   "compat": [
+    "CFW"
+   ],
+   "sizeMB": 3.73,
+   "downloads": 143,
+   "updated": "2026-11-08",
+   "accent": "85A0D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.0",
+     "notes": "AirPlay audio for your PlayStation 3. AIR PS3 is a standalone AirPlay 1 receiver: select AirPS3 on your iPhone and play music through your PS3. Your music app stays on the phone. Press START on the… This is our first public…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps3-airplay/cover.jpg?v=801403b0",
+    "banner": "art/ps3-airplay/banner.jpg?v=4506455d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/MKWorldWide/ps3-airplay/releases/download/v1.0.0/ps3-airplay-receiver-1.0.0.pkg",
+    "sha256": "b815536168c5c1994ff6a5bb79f4aa16ffed6720691239bd9066e0a9e2075c43",
+    "titleId": "AIRPLAY02",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ps3-health",
+   "name": "PS3 Health",
+   "author": "lucasdaddiego",
+   "version": "2.4.0",
+   "category": "system",
+   "tagline": "See how healthy your hard drive is.",
+   "description": "Reads the SMART health data of the internal hard drive or SSD and shows it on the TV. It can also start the drive's own short self-test.",
+   "tags": [
+    "hard drive",
+    "diagnostics"
+   ],
+   "compat": [
+    "HEN"
+   ],
+   "sizeMB": 0.51,
+   "downloads": 3743,
+   "updated": "2026-10-29",
+   "accent": "47D88E",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.4.0",
+     "notes": "Tested on the author's PS3 Super Slim (HFW 4.93 + PS3HEN 3.6.0, Dahua V800 1 TB SSD). The pkg attached here is the exact file that ran on that console. What the app does. Nine modules behind one home screen, each with a…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps3-health/cover.jpg?v=91e06788",
+    "banner": "art/ps3-health/banner.jpg?v=c5ed8be8",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/lucasdaddiego/ps3-health/releases/download/v2.4.0/PS3-Health-v2.4.0.pkg",
+    "sha256": "a17621258b3c4245f408c48befafb61a1a487178529d54c784025c130f58dc6c",
+    "titleId": "HDSH00001",
+    "appVer": "02.40"
+   }
+  },
+  {
+   "id": "psx-ripper",
+   "name": "PSX Ripper",
+   "author": "bjornwiberg",
+   "version": "1.4.4",
+   "category": "tools",
+   "tagline": "Back up your own PS1 discs on the console.",
+   "description": "Copies your own PlayStation 1 discs to BIN/CUE files using the PS3's disc drive, and checks the result against the Redump database.",
+   "tags": [
+    "ps1",
+    "backup",
+    "discs"
+   ],
+   "compat": [
+    "CFW",
+    "HEN",
+    "PS1"
+   ],
+   "sizeMB": 0.88,
+   "downloads": 125,
+   "updated": "2026-11-10",
+   "accent": "445DD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.4.4",
+     "notes": "site: same-page search results close the search and move focus (41) (8400f07). bit-perfect only where a rip matches Redump, and a plan for CD audio offsets (42) (821bbd1)."
+    }
+   ],
+   "media": {
+    "cover": "art/psx-ripper/cover.jpg?v=ccdcea21",
+    "banner": "art/psx-ripper/banner.jpg?v=1751596a",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/bjornwiberg/psx-ripper/releases/download/v1.4.4/psxripper-1.4.4.pkg",
+    "sha256": "3e557e55c935c0084348f23c640165b83236b66492493a5a652c0ebcd61fa37c",
+    "titleId": "PSXR00001",
+    "appVer": "01.04"
+   }
+  },
+  {
+   "id": "salsads",
+   "name": "SalsaDS",
+   "author": "ricowp81",
+   "version": "0.0.5",
+   "category": "retro",
+   "tagline": "A Nintendo DS emulator built for the Cell.",
+   "description": "An early Nintendo DS emulator written around the PS3's processor, with drawing done by the graphics chip. It is a preview, so expect slow or broken games. Bring your own game files.",
+   "tags": [
+    "emulator",
+    "preview"
+   ],
+   "compat": [
+    "HEN"
+   ],
+   "sizeMB": 2.76,
+   "downloads": 1230,
+   "updated": "2026-11-11",
+   "accent": "D86B36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.0.5",
+     "notes": "Experimental preview. SalsaDS is not at full speed in every game yet, and you will see graphics and audio glitches. Tested on a real PS3 with HEN; CFW is… Smoother pacing with 3D on the SPEs. The PS3 now waits for the previous…"
+    }
+   ],
+   "media": {
+    "cover": "art/salsads/cover.jpg?v=ccbf5003",
+    "banner": "art/salsads/banner.jpg?v=1c3bc217",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/ricowp81/SalsaDS/releases/download/v0.0.5/salsads-rsx-v0.0.5-preview.pkg",
+    "sha256": "52cdd6e572ad2e1495475981d45d4d143df0578ed810713ca5d194ffcde369f7",
+    "titleId": "SLDS00030",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "webman-mod",
+   "name": "webMAN MOD",
+   "author": "aldostools",
+   "version": "1.47.50",
+   "category": "system",
+   "tagline": "Fan control, FTP and web remote for your PS3.",
+   "description": "A background plugin that adds fan control, an FTP server, a web page for controlling the console from any device, and mounting of your own disc backups. This package is the installer.",
+   "tags": [
+    "plugin",
+    "ftp",
+    "fan control"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 13.83,
+   "downloads": 1044871,
+   "updated": "2026-10-10",
+   "accent": "4E6FD8",
+   "featured": true,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.47.50",
+     "notes": "Updated slaunch MOD based on the improvements included in slaunch-480i-crt by @morphiswin. PS3 load time for xmb, games and temperature pages improved by @HunterBowTen 1445 / Also suggested cache static files 1446. Added…"
+    }
+   ],
+   "media": {
+    "cover": "art/webman-mod/cover.jpg?v=95447237",
+    "banner": "art/webman-mod/banner.jpg?v=3bc37275",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg",
+    "sha256": "cc2c226e3f8e9ed4291f46b0c70376abc51f7e5f0954033ed7ef9b6111880c8e",
+    "titleId": "UPDWEBMOD",
+    "appVer": "01.00"
+   }
+  }
+ ]
+}

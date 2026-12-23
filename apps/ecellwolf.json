@@ -1,0 +1,19 @@
+{
+ "name": "ECellWolf",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "Wolfenstein 3D through the ECWolf engine.",
+ "description": "A port of ECWolf, an engine for Wolfenstein 3D and games built on it. You need the data files from your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "source port"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/ecellwolf",
+ "asset": "ecellwolf-*.pkg",
+ "featured": false
+}

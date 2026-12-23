@@ -1,0 +1,45 @@
+name: App requests
+on:
+  issues: { types: [opened, edited, labeled] }
+permissions: { contents: read }
+jobs:
+  request:
+    # Only people with triage access or higher can add a label, so "approved" is always the maintainer's decision.
+    if: >-
+      github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'request') &&
+      (github.event.action != 'labeled' || github.event.label.name == 'approved')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # Approvals write to the repository, so they queue with the scheduled build. Checks only cancel an older check of the same request.
+    concurrency:
+      group: ${{ github.event.action == 'labeled' && 'write' || format('check-{0}', github.event.issue.number) }}
+      cancel-in-progress: ${{ github.event.action != 'labeled' }}
+    permissions: { contents: write, issues: write }
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      MODE: ${{ github.event.action == 'labeled' && 'accept' || 'check' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q -r tools/requirements.txt
+      - name: Fetch the last check
+        if: env.MODE == 'accept'
+        run: gh api "repos/$GH_REPO/issues/$ISSUE/comments?per_page=100" --paginate --jq '.[] | select(.user.login == "github-actions[bot]") | .body' > last_check.txt
+      - run: python tools/submit.py "$MODE"
+      - name: Publish
+        if: env.MODE == 'accept'
+        run: |
+          if [ "$(cat state.txt)" = published ]; then python tools/build.py && bash tools/push.sh "Add request #$ISSUE"; fi
+      - name: Reply
+        run: |
+          state=$(cat state.txt)
+          for l in ready needs-changes published approved; do gh label create "$l" 2>/dev/null || true; done
+          if [ "$MODE" = check ]; then gh issue comment "$ISSUE" --edit-last --create-if-none --body-file result.md; else gh issue comment "$ISSUE" --body-file result.md; fi
+          for l in ready needs-changes approved; do [ "$l" = "$state" ] || gh issue edit "$ISSUE" --remove-label "$l" >/dev/null 2>&1 || true; done
+          gh issue edit "$ISSUE" --add-label "$state" >/dev/null
+          if [ "$state" = published ]; then gh issue close "$ISSUE"; fi
+      - name: Say so if something broke
+        if: failure()
+        run: gh issue comment "$ISSUE" --body "The checker itself failed, which is not your fault. The maintainer can see why in the Actions tab."
