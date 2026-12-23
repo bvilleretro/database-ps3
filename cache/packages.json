@@ -108,7 +108,7 @@
    "tag": "v3.6.7",
    "date": "2026-12-17",
    "notes": "- **Burn In ASS Subtitles** ([#15](https://github.com/jw-notes/JellyFin-PS3/issues/15)). A new\n  switch in Settings → Subtitles, off by default, has the server draw ASS/SSA subtitles into the\n  video with their own fonts, styling and placed signs, which the PS3 leaves out when it draws them\n  itself. The server re-encodes the video while one is on, so it takes longer to start, and the\n  app's subtitle font, colour, size, position and delay don't apply to it. Videos with ASS tracks\n  skip Direct Play while the switch is on; downloads and files on a drive are unchanged.\n- **Fixed: the old subtitles could stay after changing track.** Going from a track the server burns\n  in to one the PS3 draws left the burned-in words in the picture, and going the other way kept\n  drawing the old lines over the new ones.\n\nUpdate from the console: Settings → System → Software Update, or install `JellyFin-PS3.pkg` below.\n",
-   "downloads": 864
+   "downloads": 865
   }
  },
  "novuss": {

@@ -1,9 +1,9 @@
 {
  "name": "Novuss",
  "author": "kaspars1985",
- "category": "games",
  "tagline": "The Latvian cue-and-disc table game.",
  "description": "A digital version of novuss, the traditional Latvian table game played with a cue and discs, somewhere between billiards and carrom.",
+ "category": "games",
  "compat": [
   "CFW",
   "HEN"
