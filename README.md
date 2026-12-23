@@ -2,6 +2,10 @@
 
 The app list behind **Crossflow**, a homebrew store for the PlayStation 3. There is no server: this repository is the database, and packages stay with the people who made them.
 
+## Get Crossflow
+
+[Download the latest release](https://github.com/bvilleretro/database-ps3/releases/latest) and install it with Package Manager. You need a PS3 that runs homebrew.
+
 ## Ask for an app to be added
 
 1. [Open a request](../../issues/new?template=add-app.yml) and fill in the form.
