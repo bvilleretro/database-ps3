@@ -1,0 +1,17 @@
+{
+ "name": "ManaGunZ File Manager",
+ "author": "Zarh",
+ "category": "tools",
+ "tagline": "The file manager from ManaGunZ.",
+ "description": "Browse and manage files on the console.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "files"
+ ],
+ "requires": [],
+ "repo": "Zarh/ManaGunZ",
+ "asset": "FileManager_*.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "TEE Benchmark",
+ "author": "TheErsysEnding",
+ "category": "system",
+ "tagline": "Benchmark and stress-test the console.",
+ "description": "Loads the processor and graphics chip fully. Watch your temperatures.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "benchmark",
+  "temperature"
+ ],
+ "requires": [],
+ "repo": "TheErsysEnding/TEE-PS3-Benchmark",
+ "asset": "TEE-PS3-Benchmark-*.pkg"
+}

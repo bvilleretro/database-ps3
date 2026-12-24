@@ -1,0 +1,18 @@
+{
+ "name": "Dragonfly Quake",
+ "author": "tpolasek",
+ "category": "games",
+ "tagline": "Quake as it was on DOS.",
+ "description": "A Quake port that keeps the original software renderer at 320x200.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "quake"
+ ],
+ "requires": [],
+ "repo": "tpolasek/dragonfly-quake-ps3",
+ "asset": "dragonfly-quake.pkg"
+}

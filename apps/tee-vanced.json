@@ -1,0 +1,18 @@
+{
+ "name": "TEE Vanced",
+ "author": "TheErsysEnding",
+ "category": "tools",
+ "tagline": "A YouTube client for the PS3.",
+ "description": "An unofficial YouTube client, forked from mohasi's Yo! Player.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video",
+  "youtube"
+ ],
+ "requires": [],
+ "repo": "TheErsysEnding/TEE-Vanced-PS3",
+ "asset": "TEE-Vanced-PS3-*.pkg"
+}

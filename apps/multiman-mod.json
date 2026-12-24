@@ -1,0 +1,20 @@
+{
+ "name": "multiMAN MOD",
+ "author": "aldostools",
+ "category": "tools",
+ "tagline": "The classic all-in-one manager, modded.",
+ "description": "aldostools' modified build of multiMAN, the long-standing backup and file manager.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "essential",
+  "manager",
+  "backup",
+  "files"
+ ],
+ "requires": [],
+ "repo": "aldostools/Resources",
+ "asset": "multiMAN_MOD_*.pkg"
+}

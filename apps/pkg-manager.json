@@ -1,0 +1,18 @@
+{
+ "name": "PKG Manager",
+ "author": "HunterBowTen",
+ "category": "tools",
+ "tagline": "Another way to browse and update homebrew.",
+ "description": "Browse homebrew lists, check for updates and install packages on the console.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "packages",
+  "updates"
+ ],
+ "requires": [],
+ "repo": "HunterBowTen/ps3-pkg-manager",
+ "asset": "PKGManager.pkg"
+}

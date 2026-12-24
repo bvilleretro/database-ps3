@@ -1,0 +1,21 @@
+{
+ "name": "ezRemote Client",
+ "author": "cy33hc",
+ "category": "tools",
+ "tagline": "Move files over FTP, SMB, NFS and WebDAV.",
+ "description": "Connects the PS3 to remote servers and Windows shares and transfers files with a two-panel screen.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "essential",
+  "files",
+  "network",
+  "ftp",
+  "smb"
+ ],
+ "requires": [],
+ "repo": "cy33hc/ps3-ezremote-client",
+ "asset": "ps3-ezremote-client.pkg"
+}

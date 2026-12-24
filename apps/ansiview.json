@@ -1,0 +1,18 @@
+{
+ "name": "ANSi View",
+ "author": "bucanero",
+ "category": "tools",
+ "tagline": "View ANSi and ASCII art.",
+ "description": "A viewer for ANSi, ASCII and other artscene files.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "viewer",
+  "art"
+ ],
+ "requires": [],
+ "repo": "bucanero/ansiview-ps3",
+ "asset": "ansiview-ps3.pkg"
+}

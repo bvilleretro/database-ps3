@@ -1,0 +1,18 @@
+{
+ "name": "PS3 FileManager",
+ "author": "Cruyfford",
+ "category": "tools",
+ "tagline": "File manager for every drive.",
+ "description": "Copy and move files across internal and USB drives, including NTFS and exFAT, and install packages.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "files",
+  "usb"
+ ],
+ "requires": [],
+ "repo": "Cruyfford/PS3-FileManager",
+ "asset": "FileManager.pkg"
+}

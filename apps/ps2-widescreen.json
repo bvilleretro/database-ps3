@@ -1,0 +1,18 @@
+{
+ "name": "PS2 Widescreen Manager",
+ "author": "fendimaharsi0-sketch",
+ "category": "tools",
+ "tagline": "Widescreen patches for PS2 games.",
+ "description": "Lists your PS2 disc images and turns widescreen patches on per game. Beta.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "ps2",
+  "widescreen"
+ ],
+ "requires": [],
+ "repo": "fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3",
+ "asset": "ps2-widescreen-manager-*.pkg"
+}

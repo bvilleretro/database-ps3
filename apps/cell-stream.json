@@ -1,0 +1,18 @@
+{
+ "name": "Cell Stream",
+ "author": "mohasi",
+ "category": "tools",
+ "tagline": "Stream your PC screen to the PS3.",
+ "description": "Shows a PC on the PS3, with the companion tool running on the computer.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "streaming",
+  "pc"
+ ],
+ "requires": [],
+ "repo": "mohasi/ps3-dev",
+ "asset": "cell-stream.pkg"
+}

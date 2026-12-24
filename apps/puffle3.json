@@ -1,0 +1,18 @@
+{
+ "name": "Puffle3",
+ "author": "trashy12-boop",
+ "category": "retro",
+ "tagline": "Flash games through Ruffle, experimental.",
+ "description": "An experimental port of the Ruffle Flash emulator for .swf games. Expect instability.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "flash",
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "trashy12-boop/Puffle3",
+ "asset": "Puffle3_*.pkg"
+}

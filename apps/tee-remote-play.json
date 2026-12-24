@@ -1,0 +1,18 @@
+{
+ "name": "TEE Remote Play",
+ "author": "TheErsysEnding",
+ "category": "tools",
+ "tagline": "Play Linux PC games on your PS3.",
+ "description": "Streams a Linux desktop to the console and sends the controller back.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "streaming",
+  "linux"
+ ],
+ "requires": [],
+ "repo": "TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming",
+ "asset": "TEE-Remote-Play-*.pkg"
+}

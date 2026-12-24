@@ -1,0 +1,18 @@
+{
+ "name": "Ren'Py Player",
+ "author": "mohasi",
+ "category": "tools",
+ "tagline": "Play visual novels made with Ren'Py.",
+ "description": "A player for Ren'Py visual novels that you supply.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "visual",
+  "novel"
+ ],
+ "requires": [],
+ "repo": "mohasi/ps3-dev",
+ "asset": "renpy-player.pkg"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "CRT Toolset",
+ "author": "Gabarsolon",
+ "category": "system",
+ "tagline": "240p and 288p output for CRT TVs.",
+ "description": "Native low-resolution output over analog AV. Verified by its author on Evilnat CFW with Cobra.",
+ "compat": [
+  "CFW"
+ ],
+ "tags": [
+  "video",
+  "crt"
+ ],
+ "requires": [],
+ "repo": "Gabarsolon/ps3-240p",
+ "asset": "CRT-Toolset-*.pkg"
+}

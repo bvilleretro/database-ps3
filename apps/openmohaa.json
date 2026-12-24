@@ -1,0 +1,17 @@
+{
+ "name": "iOpenMoHAA",
+ "author": "kadorna1",
+ "category": "games",
+ "tagline": "Medal of Honor: Allied Assault engine port.",
+ "description": "A PS3 port of the OpenMoHAA engine. You need the game files from your own copy.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter"
+ ],
+ "requires": [],
+ "repo": "kadorna1/iopenmohaa-ps3",
+ "asset": "iOpenMOHAA-PS3-OMOHAA*[0-9].pkg"
+}

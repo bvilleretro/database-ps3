@@ -1,0 +1,18 @@
+{
+ "name": "ps3mio",
+ "author": "akram-vzx",
+ "category": "tools",
+ "tagline": "A Stremio-style media app.",
+ "description": "Brings the Stremio experience to the PS3, built on the Movian engine.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "media",
+  "video"
+ ],
+ "requires": [],
+ "repo": "akram-vzx/ps3mio",
+ "asset": "ps3mio.pkg"
+}

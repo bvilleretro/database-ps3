@@ -1,0 +1,18 @@
+{
+ "name": "CHIP8",
+ "author": "jmgk77",
+ "category": "retro",
+ "tagline": "A CHIP-8 emulator.",
+ "description": "Runs CHIP-8 programs you supply.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "chip8",
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "jmgk77/CHIP8",
+ "asset": "chip8.PS3.pkg"
+}

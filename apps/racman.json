@@ -1,0 +1,18 @@
+{
+ "name": "RaCMAN Reloaded",
+ "author": "sowelilili",
+ "category": "tools",
+ "tagline": "Trainer for the Ratchet & Clank games.",
+ "description": "A modding tool and speedrun trainer for the original four Ratchet & Clank games.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "trainer",
+  "speedrun"
+ ],
+ "requires": [],
+ "repo": "sowelilili/RaCMAN-Reloaded",
+ "asset": "qwark-installer.pkg"
+}

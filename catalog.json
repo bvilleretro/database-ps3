@@ -3,6 +3,86 @@
  "name": "BvilleRetro",
  "packages": [
   {
+   "id": "amberlith",
+   "name": "Amberlith",
+   "author": "scarletnx",
+   "version": "1.31.0",
+   "category": "tools",
+   "tagline": "A console and emulator test suite.",
+   "description": "Runs tests of console features, mainly useful to developers.",
+   "tags": [
+    "developer",
+    "test"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.55,
+   "downloads": 56,
+   "updated": "2026-12-08",
+   "accent": "D88036",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.31.0",
+     "notes": "Amberlith v1.31.0, built from 514493f, committed 2026-12-08. amberlith-1.31.0.nro runs on the console and under an emulator; amberlith-1.31.0.apk runs on Android and on ScarletNX's Android layer; amberlith-1.31.0.vpk… How to run…"
+    }
+   ],
+   "media": {
+    "cover": "art/amberlith/cover.jpg?v=2c1319e5",
+    "banner": "art/amberlith/banner.jpg?v=07ee4a9d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/scarletnx/amberlith/releases/download/v1.31.0/amberlith-1.31.0.pkg",
+    "sha256": "2dfd6fe57eea525c5c394a58f5128cd2814b9acfd200cdaf2cce62704f11ada8",
+    "titleId": "AMBR00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ansiview",
+   "name": "ANSi View",
+   "author": "bucanero",
+   "version": "0.5.0",
+   "category": "tools",
+   "tagline": "View ANSi and ASCII art.",
+   "description": "A viewer for ANSi, ASCII and other artscene files.",
+   "tags": [
+    "viewer",
+    "art"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.15,
+   "downloads": 166,
+   "updated": "2020-05-16",
+   "accent": "D836D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.5.0",
+     "notes": "First public release."
+    }
+   ],
+   "media": {
+    "cover": "art/ansiview/cover.jpg?v=9e77f0f1",
+    "banner": "art/ansiview/banner.jpg?v=d7e4708d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/bucanero/ansiview-ps3/releases/download/v0.5.0/ansiview-ps3.pkg",
+    "sha256": "56d15ef2efc9d5b4ba33d1f72791b8cc47b216108de05c4414702bc1b72ca7b5",
+    "titleId": "NP0ANSIVW",
+    "appVer": "00.50"
+   }
+  },
+  {
    "id": "apollo-save-tool",
    "name": "Apollo Save Tool",
    "author": "bucanero",
@@ -11,6 +91,7 @@
    "tagline": "Manage, patch and resign your save files.",
    "description": "Unlock, patch and resign PS3 save games directly on the console. Copies saves between the hard drive and USB, and manages save files, trophies and licences without a PC.",
    "tags": [
+    "essential",
     "saves",
     "trophies",
     "files"
@@ -20,7 +101,7 @@
     "HEN"
    ],
    "sizeMB": 5.97,
-   "downloads": 2350998,
+   "downloads": 2351131,
    "updated": "2026-10-17",
    "accent": "36D8A1",
    "featured": true,
@@ -44,6 +125,125 @@
    }
   },
   {
+   "id": "artemis",
+   "name": "Artemis",
+   "author": "bucanero",
+   "version": "r6.4",
+   "category": "tools",
+   "tagline": "Cheat codes for your single-player games.",
+   "description": "An open-source cheat system with a browsable code list. Use it offline; cheating online can get accounts banned.",
+   "tags": [
+    "essential",
+    "cheats"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 6.88,
+   "downloads": 347012,
+   "updated": "2025-02-23",
+   "accent": "6FA8FF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "r6.4",
+     "notes": "Upgraded networking code to use cURL library + polarSSL (HTTPS support w/ TLS 1.2). Added webMan Mod plugin option (won't load Artemis plugin and will rely on wMM). Create application folders if needed. Fixed crash when sorting…"
+    }
+   ],
+   "media": {
+    "cover": "art/artemis/cover.jpg?v=3b7ddea3",
+    "banner": "art/artemis/banner.jpg?v=946ade1d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/bucanero/ArtemisPS3/releases/download/r6.4/ArtemisPS3-GUI.pkg",
+    "sha256": "23c5839017bce878aaaa952836225ab598be79c412073b3d872709dba91308be",
+    "titleId": "ARTPS3001",
+    "appVer": "00.64"
+   }
+  },
+  {
+   "id": "barulandia",
+   "name": "Barulandia",
+   "author": "jmgk77",
+   "version": "3",
+   "category": "games",
+   "tagline": "A small homebrew game port.",
+   "description": "The PS3 port of the game Barulandia by jmgk77.",
+   "tags": [
+    "casual"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.85,
+   "downloads": 349,
+   "updated": "2020-11-15",
+   "accent": "D86E36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "3",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/barulandia/cover.jpg?v=6b0265b0",
+    "banner": "art/barulandia/banner.jpg?v=2363b521",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/jmgk77/BARULANDIA.PS3/releases/download/v3/BARULANDIA.PS3.pkg",
+    "sha256": "04096b8cac21ca4fb133ceed1fa4d62bac56616c870a2d75654c44a727f2f929",
+    "titleId": "SDL20BARU",
+    "appVer": "00.01"
+   }
+  },
+  {
+   "id": "cclesteps3",
+   "name": "Celeste Classic",
+   "author": "darekus",
+   "version": "1.2.1",
+   "category": "games",
+   "tagline": "The original PICO-8 climb on PS3.",
+   "description": "A PS3 port of ccleste, the free PICO-8 original by Maddy Thorson and Noel Berry.",
+   "tags": [
+    "platform",
+    "classic"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 13.45,
+   "downloads": 786,
+   "updated": "2026-12-09",
+   "accent": "FF8361",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2.1",
+     "notes": "Novo visual para o capítulo dois! Agora em HD! New look for chapter two! Now in HD!"
+    }
+   ],
+   "media": {
+    "cover": "art/cclesteps3/cover.jpg?v=89a3258b",
+    "banner": "art/cclesteps3/banner.jpg?v=829987f6",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/darekus/cclesteps3/releases/download/v1.2.1/celeste-classic-ps3.pkg",
+    "sha256": "e6c0bfb5033f0926845392a54a9e495c09eee41a364a3ee864eb3ea843af55c8",
+    "titleId": "CCLE00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "cell-8",
    "name": "CELL-8",
    "author": "ryanradder11",
@@ -60,7 +260,7 @@
     "HEN"
    ],
    "sizeMB": 0.16,
-   "downloads": 57,
+   "downloads": 58,
    "updated": "2026-09-13",
    "accent": "B0D88F",
    "featured": false,
@@ -80,6 +280,86 @@
     "url": "https://github.com/ryanradder11/CELL-8/releases/download/v1.2.0/Cell-8.pkg",
     "sha256": "6ceffe2d7814cc9e6b1844b5fe7e12bd36481ebdfc7f4c7cd8eff109348b73e2",
     "titleId": "CELL80001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "cell-stream",
+   "name": "Cell Stream",
+   "author": "mohasi",
+   "version": "191-3541f8d",
+   "category": "tools",
+   "tagline": "Stream your PC screen to the PS3.",
+   "description": "Shows a PC on the PS3, with the companion tool running on the computer.",
+   "tags": [
+    "streaming",
+    "pc"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.46,
+   "downloads": 1858,
+   "updated": "2026-09-11",
+   "accent": "46BDD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "191-3541f8d",
+     "notes": "Cell Stream — 191-3541f8d. New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on… The PS3 does all of it. Nothing is…"
+    }
+   ],
+   "media": {
+    "cover": "art/cell-stream/cover.jpg?v=f62bf9e4",
+    "banner": "art/cell-stream/banner.jpg?v=cfb8e159",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/cell-stream.pkg",
+    "sha256": "73ad69cf264e432bf87bc9cbfafbfcf53e1b77f5d3de5a3f3fcf036336d0b114",
+    "titleId": "CELSTRM01",
+    "appVer": "01.91"
+   }
+  },
+  {
+   "id": "cellgram",
+   "name": "CellGram",
+   "author": "AcidGunner",
+   "version": "0.1",
+   "category": "tools",
+   "tagline": "An unofficial Telegram client.",
+   "description": "Read and send Telegram messages from the console.",
+   "tags": [
+    "chat",
+    "social"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.17,
+   "downloads": 1,
+   "updated": "2026-12-23",
+   "accent": "3636D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1",
+     "notes": "First release. Connecting works, even with 2FA password. Can send messages, but chat list is currently limited for now. More changes to come..."
+    }
+   ],
+   "media": {
+    "cover": "art/cellgram/cover.jpg?v=181a8fa8",
+    "banner": "art/cellgram/banner.jpg?v=edab2ea0",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/AcidGunner/CellGram/releases/download/v0.1/CellGram.pkg",
+    "sha256": "00a5ae242ca8dc0936d363c5ec98305f58639d978b1e54e89de0e370806272de",
+    "titleId": "CELLGRAM0",
     "appVer": "01.00"
    }
   },
@@ -124,6 +404,46 @@
    }
   },
   {
+   "id": "chip8",
+   "name": "CHIP8",
+   "author": "jmgk77",
+   "version": "1",
+   "category": "retro",
+   "tagline": "A CHIP-8 emulator.",
+   "description": "Runs CHIP-8 programs you supply.",
+   "tags": [
+    "chip8",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.27,
+   "downloads": 132,
+   "updated": "2022-06-30",
+   "accent": "4E6FD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/chip8/cover.jpg?v=88f8994f",
+    "banner": "art/chip8/banner.jpg?v=0a29dbe8",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/jmgk77/CHIP8/releases/download/v1/chip8.PS3.pkg",
+    "sha256": "c0535d27a314caa6dab646cd2196d8b4324e502844768ebeadc99b5545902d87",
+    "titleId": "CHIP8JMGK",
+    "appVer": "00.01"
+   }
+  },
+  {
    "id": "coverflowpro",
    "name": "Cover Flow Pro",
    "author": "Swaggheavyy",
@@ -140,7 +460,7 @@
     "HEN"
    ],
    "sizeMB": 3.93,
-   "downloads": 3,
+   "downloads": 5,
    "updated": "2026-12-07",
    "accent": "5173D8",
    "featured": false,
@@ -204,6 +524,124 @@
    }
   },
   {
+   "id": "crt-toolset",
+   "name": "CRT Toolset",
+   "author": "Gabarsolon",
+   "version": "1.6.1",
+   "category": "system",
+   "tagline": "240p and 288p output for CRT TVs.",
+   "description": "Native low-resolution output over analog AV. Verified by its author on Evilnat CFW with Cobra.",
+   "tags": [
+    "video",
+    "crt"
+   ],
+   "compat": [
+    "CFW"
+   ],
+   "sizeMB": 0.36,
+   "downloads": 592,
+   "updated": "2026-11-21",
+   "accent": "5376D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6.1",
+     "notes": "Everything in v1.6.0 (single-SD-family 240p/288p, HDMI custom resolutions). plus a new menu, SCART RGB DVD fix. On a SCART RGB setup, the PS3's native DVD and Blu-ray player switches the AV. MULTI output from RGB to component…"
+    }
+   ],
+   "media": {
+    "cover": "art/crt-toolset/cover.jpg?v=22affd14",
+    "banner": "art/crt-toolset/banner.jpg?v=3841e86a",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Gabarsolon/ps3-240p/releases/download/v1.6.1/CRT-Toolset-1.6.1.pkg",
+    "sha256": "1609ff9a6b620b1142f8ccd9bba08e2ac2f9db48e452351fa355150b310841c1",
+    "titleId": "PS240P001",
+    "appVer": "01.82"
+   }
+  },
+  {
+   "id": "dragonfly-quake",
+   "name": "Dragonfly Quake",
+   "author": "tpolasek",
+   "version": "1.0.0",
+   "category": "games",
+   "tagline": "Quake as it was on DOS.",
+   "description": "A Quake port that keeps the original software renderer at 320x200.",
+   "tags": [
+    "shooter",
+    "quake"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.68,
+   "downloads": 84,
+   "updated": "2026-07-02",
+   "accent": "D84936",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.0",
+     "notes": "First official release of Dragonfly Quake the DOS styled PS3 home-brew port. Install the dragonfly-quake.pkg file. Copy the Quake 1 pak0.pak and pak1.pak game files to /devhdd0/game/CHQK00001/USRDIR/id1/."
+    }
+   ],
+   "media": {
+    "cover": "art/dragonfly-quake/cover.jpg?v=ca3ae9b0",
+    "banner": "art/dragonfly-quake/banner.jpg?v=63d84197",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/tpolasek/dragonfly-quake-ps3/releases/download/1.0.0/dragonfly-quake.pkg",
+    "sha256": "00e73a705503ca9c1df13f674a5a6120c95caa3ed865f5fb8b217e2f7f4256a9",
+    "titleId": "CHQK00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "dreamshelf",
+   "name": "DreamShelf",
+   "author": "richard1222",
+   "version": "0.1.9",
+   "category": "tools",
+   "tagline": "Download PS3 themes on the console.",
+   "description": "Browse theme sites and download themes, with a Dreamcast-style look.",
+   "tags": [
+    "themes"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 19.24,
+   "downloads": 258,
+   "updated": "2026-11-25",
+   "accent": "4CB9D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.9",
+     "notes": "DreamShelf v0.1.9. by neptune2005 (Richard / Saber). WHAT IT IS. DreamShelf is a theme browser and downloader for the PlayStation 3, dressed in a Dreamcast-inspired interface. Browse real theme catalogs right on the console……"
+    }
+   ],
+   "media": {
+    "cover": "art/dreamshelf/cover.jpg?v=645a15ff",
+    "banner": "art/dreamshelf/banner.jpg?v=88b731c8",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/richard1222/DreamShelf/releases/download/v0.1.9/DreamShelf-v0.1.9.pkg",
+    "sha256": "7a9312efb304f0df5ee6f414dac690585db5f042e0ef1a39e88a3f1a88f087f0",
+    "titleId": "THMS00001",
+    "appVer": "01.09"
+   }
+  },
+  {
    "id": "dualshock-tester",
    "name": "DualShock Tester",
    "author": "adlak00",
@@ -220,7 +658,7 @@
     "HEN"
    ],
    "sizeMB": 0.16,
-   "downloads": 5,
+   "downloads": 6,
    "updated": "2026-12-21",
    "accent": "97D8AF",
    "featured": false,
@@ -324,6 +762,46 @@
    }
   },
   {
+   "id": "eonsurf",
+   "name": "EonSurf",
+   "author": "juanklimonplay",
+   "version": "0.3.5-alpha",
+   "category": "tools",
+   "tagline": "A native web browser, early version.",
+   "description": "A browser built on the NetSurf engine. The project is in Spanish and still in alpha.",
+   "tags": [
+    "browser",
+    "web"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.79,
+   "downloads": 283,
+   "updated": "2026-10-24",
+   "accent": "5AABD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.3.5-alpha",
+     "notes": "Creado por JuAnKLiMoN En memoria y homenaje a 20 años de historia de la PlayStation 3 (2006–2026). Tipografía HD de NetSurf (Zap Engine 8x16):. Extraída directamente de las definiciones de glifos de NetSurf para reemplazar la…"
+    }
+   ],
+   "media": {
+    "cover": "art/eonsurf/cover.jpg?v=d26d54e9",
+    "banner": "art/eonsurf/banner.jpg?v=f116ec36",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/juanklimonplay/EonSurf/releases/download/v0.3.5-alpha/EonSurf-v0.3.5-alpha.pkg",
+    "sha256": "e838b2bcf3788cb56399a04ebbaf6e7411f0bc0962332dc23ad9121b7088b2a7",
+    "titleId": "EONS00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "extreme-tux-racer",
    "name": "Extreme Tux Racer",
    "author": "tpolasek",
@@ -340,7 +818,7 @@
     "HEN"
    ],
    "sizeMB": 42.71,
-   "downloads": 206,
+   "downloads": 207,
    "updated": "2026-10-17",
    "accent": "FF8C3F",
    "featured": false,
@@ -364,6 +842,49 @@
    }
   },
   {
+   "id": "ezremote-client",
+   "name": "ezRemote Client",
+   "author": "cy33hc",
+   "version": "1.17",
+   "category": "tools",
+   "tagline": "Move files over FTP, SMB, NFS and WebDAV.",
+   "description": "Connects the PS3 to remote servers and Windows shares and transfers files with a two-panel screen.",
+   "tags": [
+    "essential",
+    "files",
+    "network",
+    "ftp",
+    "smb"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 25.61,
+   "downloads": 5284,
+   "updated": "2026-12-23",
+   "accent": "5CA4D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.17",
+     "notes": "Re-implement multi thread downloads. Applied compiler optimization to mbedTLS, libcurl and ciphers optimized for PS3. With the multi thread updates and SSL optimization, this greatly improved download speeds from HTTPS servers…"
+    }
+   ],
+   "media": {
+    "cover": "art/ezremote-client/cover.jpg?v=505ae65e",
+    "banner": "art/ezremote-client/banner.jpg?v=86d09564",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.17/ps3-ezremote-client.pkg",
+    "sha256": "b0ec1633aa2b2575ff0c0b2a2f01c1550a5b052109f6f2af95eb544fa9ec5b70",
+    "titleId": "RMTC00001",
+    "appVer": "01.17"
+   }
+  },
+  {
    "id": "fallout-ce",
    "name": "Fallout Community Edition",
    "author": "akinozgen",
@@ -380,7 +901,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 160,
+   "downloads": 161,
    "updated": "2026-08-04",
    "accent": "D84636",
    "featured": false,
@@ -421,7 +942,7 @@
     "HEN"
    ],
    "sizeMB": 6.58,
-   "downloads": 34,
+   "downloads": 35,
    "updated": "2026-12-16",
    "accent": "FD843F",
    "featured": false,
@@ -445,6 +966,205 @@
    }
   },
   {
+   "id": "file-manager-mohasi",
+   "name": "mohasi File Manager",
+   "author": "mohasi",
+   "version": "191-3541f8d",
+   "category": "tools",
+   "tagline": "A file manager from the ps3-dev collection.",
+   "description": "One of mohasi's PS3 apps for browsing and managing files.",
+   "tags": [
+    "files"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.8,
+   "downloads": 2924,
+   "updated": "2026-09-11",
+   "accent": "427EE3",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "191-3541f8d",
+     "notes": "Cell Stream — 191-3541f8d. New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on… The PS3 does all of it. Nothing is…"
+    }
+   ],
+   "media": {
+    "cover": "art/file-manager-mohasi/cover.jpg?v=4e1a8c5f",
+    "banner": "art/file-manager-mohasi/banner.jpg?v=ed5dd7ed",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/file-manager.pkg",
+    "sha256": "f099fe0efe8a5d10d29c32eef72fc4190d6e7765ea705ad33d77618ab06946c3",
+    "titleId": "FILEMGR01",
+    "appVer": "01.91"
+   }
+  },
+  {
+   "id": "filebrowser-nova",
+   "name": "PS3 FileManager",
+   "author": "Cruyfford",
+   "version": "latest",
+   "category": "tools",
+   "tagline": "File manager for every drive.",
+   "description": "Copy and move files across internal and USB drives, including NTFS and exFAT, and install packages.",
+   "tags": [
+    "files",
+    "usb"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.1,
+   "downloads": 401,
+   "updated": "2026-11-21",
+   "accent": "7936D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "latest",
+     "notes": "Build 1f0426a8 — File Manager: FileManager.pkg · Nova Browser: NovaBrowser.pkg (use the .gnpdrm.pkg version if the first one is refused)."
+    }
+   ],
+   "media": {
+    "cover": "art/filebrowser-nova/cover.jpg?v=fe4f07a1",
+    "banner": "art/filebrowser-nova/banner.jpg?v=4036d672",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Cruyfford/PS3-FileManager/releases/download/latest/FileManager.pkg",
+    "sha256": "91081028ff1d24547475a048325ac54770a2754af794db013d0f070962b6ecd2",
+    "titleId": "CRPK00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "filezilla-mod",
+   "name": "FileZilla Mod",
+   "author": "WindowsFan-Dev",
+   "version": "1.1",
+   "category": "tools",
+   "tagline": "FTP transfers with a Windows companion.",
+   "description": "An FTP transfer suite for sending files between a PC and the PS3. The interface is partly Spanish.",
+   "tags": [
+    "ftp",
+    "transfer"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.97,
+   "downloads": 5,
+   "updated": "2026-11-13",
+   "accent": "3FFE95",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "Pase 5-7 betas con esta version pero esta."
+    }
+   ],
+   "media": {
+    "cover": "art/filezilla-mod/cover.jpg?v=ac159b81",
+    "banner": "art/filezilla-mod/banner.jpg?v=98354cbf",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/WindowsFan-Dev/filezilla-mod/releases/download/1.1/FileZillaMod_v1.1_PS3.pkg",
+    "sha256": "75b68e818d20bf831f13994f4604625969f226f2572e97d8ae7be307c0b2e41b",
+    "titleId": "FZMOD0001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "game-orbit",
+   "name": "PS3 Game Orbit",
+   "author": "SpeedVash",
+   "version": "2.1.9",
+   "category": "tools",
+   "tagline": "A 3D game library with covers.",
+   "description": "A library with 3D cases and full covers. The project is in Portuguese.",
+   "tags": [
+    "launcher",
+    "covers"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 8.31,
+   "downloads": 55,
+   "updated": "2026-11-10",
+   "accent": "6FA8FF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.1.9",
+     "notes": "A v2.1.9 permite escolher qual USB liberar no Padrão e no PLUS. O Orbit pausa apenas a unidade selecionada e identifica qual USB pode ser retirado. Veja… A v2.1.8 passou a solicitar a desmontagem ao PS3 e a exibir “Não retire o…"
+    }
+   ],
+   "media": {
+    "cover": "art/game-orbit/cover.jpg?v=9b24cec2",
+    "banner": "art/game-orbit/banner.jpg?v=50743238",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/SpeedVash/PS3-Game-Orbit/releases/download/v2.1.9/PS3_GAME_ORBIT_v2.1.9.pkg",
+    "sha256": "00db24cdb4f2ab04c483f689502d94103d5912e6b6ef5487104e53c6d3b0ba74",
+    "titleId": "PGORBT301",
+    "appVer": "02.19"
+   }
+  },
+  {
+   "id": "gamesync",
+   "name": "GameSync",
+   "author": "pepasjc",
+   "version": "0.5.5",
+   "category": "tools",
+   "tagline": "Sync saves through your own server.",
+   "description": "Syncs save files between consoles and emulators through a server you host.",
+   "tags": [
+    "saves",
+    "sync"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.92,
+   "downloads": 4,
+   "updated": "2026-12-11",
+   "accent": "4B5DD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.5.5",
+     "notes": "New PS5 client (ps5sync.zip, title PPSA90543): syncs emulator saves (RetroArch, SwanStationPS5, PS5SX2, Porpoise, ProsperoEden, PS5CEMU, XPSemu) and installs… New look on every client: one navy and cyan design, the same controls…"
+    }
+   ],
+   "media": {
+    "cover": "art/gamesync/cover.jpg?v=3cb96e3b",
+    "banner": "art/gamesync/banner.jpg?v=1fc76aad",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/pepasjc/GameSync/releases/download/0.5.5/ps3sync.pkg",
+    "sha256": "93fa9bf77c162004dcf46d2348d3301b7f82c4fbef2f754d7376761e71823baa",
+    "titleId": "3DSSYNC00",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "gr33n",
    "name": "GR33N",
    "author": "actuallyniaxx",
@@ -461,7 +1181,7 @@
     "HEN"
    ],
    "sizeMB": 5.03,
-   "downloads": 5951,
+   "downloads": 5953,
    "updated": "2026-10-13",
    "accent": "61E138",
    "featured": false,
@@ -501,7 +1221,7 @@
     "HEN"
    ],
    "sizeMB": 28.95,
-   "downloads": 11,
+   "downloads": 12,
    "updated": "2026-11-04",
    "accent": "D8A461",
    "featured": false,
@@ -541,7 +1261,7 @@
     "HEN"
    ],
    "sizeMB": 0.83,
-   "downloads": 114,
+   "downloads": 115,
    "updated": "2026-10-28",
    "accent": "D83F50",
    "featured": false,
@@ -581,7 +1301,7 @@
     "CFW"
    ],
    "sizeMB": 1.46,
-   "downloads": 321,
+   "downloads": 322,
    "updated": "2026-12-07",
    "accent": "36D877",
    "featured": false,
@@ -624,7 +1344,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 509,
+   "downloads": 510,
    "updated": "2026-12-23",
    "accent": "D84F44",
    "featured": false,
@@ -696,6 +1416,7 @@
    "tagline": "Backup manager and file tool.",
    "description": "A fork of Iris Manager by aldostools for managing backups of your own games, with file management and support for many custom firmware versions.",
    "tags": [
+    "essential",
     "manager",
     "files",
     "backup"
@@ -705,7 +1426,7 @@
     "HEN"
    ],
    "sizeMB": 24.35,
-   "downloads": 632564,
+   "downloads": 632616,
    "updated": "2024-02-27",
    "accent": "3693D8",
    "featured": false,
@@ -768,6 +1489,86 @@
    }
   },
   {
+   "id": "jellyps3",
+   "name": "JellyPS3",
+   "author": "HulkHogan6262",
+   "version": "0.9.8",
+   "category": "tools",
+   "tagline": "Browse and play from a Jellyfin server.",
+   "description": "An early, open-source Jellyfin client.",
+   "tags": [
+    "video",
+    "jellyfin"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 6.06,
+   "downloads": 2,
+   "updated": "2026-12-23",
+   "accent": "6944D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.9.8",
+     "notes": "First alpha of JellyPS3, an unofficial native Jellyfin client for PS3 consoles with HEN or a custom firmware (CFW). It was only used on one PS3 with HEN, on a wired network. CFW, Wi-Fi and picture subtitles (Blu-ray, DVD) were…"
+    }
+   ],
+   "media": {
+    "cover": "art/jellyps3/cover.jpg?v=c46fee5a",
+    "banner": "art/jellyps3/banner.jpg?v=f11b7a82",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/HulkHogan6262/JellyPS3/releases/download/v0.9.8/JellyPS3-v0.9.8.pkg",
+    "sha256": "ff51a33742583b427f1edd48a83ccb290c3263324514d0c611310cb41cfdb5e5",
+    "titleId": "JFPS30001",
+    "appVer": "00.98"
+   }
+  },
+  {
+   "id": "larry-magic-scarf",
+   "name": "Larry with a Magic Scarf",
+   "author": "AcidGunner",
+   "version": "0.05a",
+   "category": "games",
+   "tagline": "A game-jam platformer on PS3.",
+   "description": "The game-jam version of an original game, ported to PS3.",
+   "tags": [
+    "platform",
+    "indie"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 14.76,
+   "downloads": 102,
+   "updated": "2025-11-27",
+   "accent": "D88736",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.05a",
+     "notes": "Wish me luck on JAM!"
+    }
+   ],
+   "media": {
+    "cover": "art/larry-magic-scarf/cover.jpg?v=1c235535",
+    "banner": "art/larry-magic-scarf/banner.jpg?v=5ad90acd",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/AcidGunner/Larry-with-a-Magic-Scarf/releases/download/v0.05a/LWaMC-PlayStation3.pkg",
+    "sha256": "d837c93626d789c9ca0e6af6c3d556305080f5ef46fa06f6ae2baad226c69dbb",
+    "titleId": "LWMC00000",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "lbp-patcher",
    "name": "LittleBigPatcher",
    "author": "LittleBigPatcherTeam",
@@ -784,7 +1585,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 7152,
+   "downloads": 7153,
    "updated": "2026-01-04",
    "accent": "FF583F",
    "featured": false,
@@ -808,6 +1609,127 @@
    }
   },
   {
+   "id": "magnolia",
+   "name": "Magnolia",
+   "author": "kachisoft",
+   "version": "1.0.1",
+   "category": "tools",
+   "tagline": "A native Plex client.",
+   "description": "An unofficial Plex client, made with CRT TVs in mind.",
+   "tags": [
+    "video",
+    "plex"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.3,
+   "downloads": 9,
+   "updated": "2026-12-11",
+   "accent": "D89D9A",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.1",
+     "notes": "HTTP Ranges continuously prefetches into a 12 MiB cache, targeting 10 MiB of contiguous media ahead of playback. HLS uses a 12 MiB buffer. Both routes refill at startup, after a seek and during recovery from starvation. Choose…"
+    }
+   ],
+   "media": {
+    "cover": "art/magnolia/cover.jpg?v=85b2903f",
+    "banner": "art/magnolia/banner.jpg?v=a93fad67",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/kachisoft/Magnolia-PS3/releases/download/v1.0.1/Magnolia-PS3-v1.0.1.pkg",
+    "sha256": "725affba3a013f640a12c56554c9938f855d5a58f0fa6785069fe379c59fd022",
+    "titleId": "MGNL00001",
+    "appVer": "01.01"
+   }
+  },
+  {
+   "id": "managunz-files",
+   "name": "ManaGunZ File Manager",
+   "author": "Zarh",
+   "version": "1.41",
+   "category": "tools",
+   "tagline": "The file manager from ManaGunZ.",
+   "description": "Browse and manage files on the console.",
+   "tags": [
+    "files"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 11.85,
+   "downloads": 284843,
+   "updated": "2022-01-02",
+   "accent": "4184D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.41",
+     "notes": "Add : On dump BR functions, it checks if sysstorageread succeeded. See notes (1). Add : Toggle in \"Settings/Blu-Ray dumper\" to disable/enable the check on sysstorageread. Add : Toggle in \"Settings/Blu-Ray dumper\" to add an…"
+    }
+   ],
+   "media": {
+    "cover": "art/managunz-files/cover.jpg?v=f569b551",
+    "banner": "art/managunz-files/banner.jpg?v=8986e071",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Zarh/ManaGunZ/releases/download/1.41/FileManager_v1.41.pkg",
+    "sha256": "9982749f91df332996fa5582c3cf2422811bb3ba693215115a08d785c9b0b29a",
+    "titleId": "FILEMANAG",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "managunz",
+   "name": "ManaGunZ",
+   "author": "Zarh",
+   "version": "1.41",
+   "category": "tools",
+   "tagline": "Backup manager and file tool.",
+   "description": "A manager for your own game backups with file management.",
+   "tags": [
+    "essential",
+    "manager",
+    "backup",
+    "files"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 16.96,
+   "downloads": 273674,
+   "updated": "2022-01-02",
+   "accent": "EE813B",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.41",
+     "notes": "Add : On dump BR functions, it checks if sysstorageread succeeded. See notes (1). Add : Toggle in \"Settings/Blu-Ray dumper\" to disable/enable the check on sysstorageread. Add : Toggle in \"Settings/Blu-Ray dumper\" to add an…"
+    }
+   ],
+   "media": {
+    "cover": "art/managunz/cover.jpg?v=e20b0d7c",
+    "banner": "art/managunz/banner.jpg?v=974c3441",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Zarh/ManaGunZ/releases/download/1.41/ManaGunZ_v1.41.pkg",
+    "sha256": "69b879a21b76efb81e1c084e085c54d238ad35c8354c077452965ac3055735b1",
+    "titleId": "MANAGUNZ0",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "moonlight",
    "name": "Moonlight",
    "author": "v9hotend",
@@ -825,7 +1747,7 @@
     "HEN"
    ],
    "sizeMB": 1.01,
-   "downloads": 5,
+   "downloads": 6,
    "updated": "2026-12-14",
    "accent": "5173D8",
    "featured": false,
@@ -865,7 +1787,7 @@
     "HEN"
    ],
    "sizeMB": 1.48,
-   "downloads": 121,
+   "downloads": 122,
    "updated": "2026-10-20",
    "accent": "D84782",
    "featured": false,
@@ -897,6 +1819,7 @@
    "tagline": "A modernised Movian media centre.",
    "description": "A rebuild of the Movian (formerly Showtime) media player for the PS3, rebuilt on the current PSL1GHT toolchain.",
    "tags": [
+    "essential",
     "media",
     "video",
     "player"
@@ -906,7 +1829,7 @@
     "HEN"
    ],
    "sizeMB": 7.63,
-   "downloads": 51,
+   "downloads": 52,
    "updated": "2026-12-20",
    "accent": "3863E2",
    "featured": false,
@@ -946,7 +1869,7 @@
     "HEN"
    ],
    "sizeMB": 5.4,
-   "downloads": 131,
+   "downloads": 132,
    "updated": "2026-11-01",
    "accent": "3690D8",
    "featured": false,
@@ -970,6 +1893,129 @@
    }
   },
   {
+   "id": "multiman-mod",
+   "name": "multiMAN MOD",
+   "author": "aldostools",
+   "version": "multiMAN",
+   "category": "tools",
+   "tagline": "The classic all-in-one manager, modded.",
+   "description": "aldostools' modified build of multiMAN, the long-standing backup and file manager.",
+   "tags": [
+    "essential",
+    "manager",
+    "backup",
+    "files"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 31.73,
+   "downloads": 7218,
+   "updated": "2024-08-09",
+   "accent": "8E9FD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "multiMAN",
+     "notes": "multiMAN MOD - Adds support for exFAT and NTFS. Compatible with HEN and CFW. Install multiMAN Animated Backgrounds.pkg - 10 Animated Backgrounds. Install multiMAN Animated Waves.pkg - 10 Waves Backgrounds (!! Replaces Animated…"
+    }
+   ],
+   "media": {
+    "cover": "art/multiman-mod/cover.jpg?v=76a0217c",
+    "banner": "art/multiman-mod/banner.jpg?v=1f86f40e",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/aldostools/Resources/releases/download/multiMAN/multiMAN_MOD_based_mmCM_4.85.01.pkg",
+    "sha256": "620293587dd44b63d09d8e71724f6a25e552a53114f1078830590002d91ac1f3",
+    "titleId": "BLES80608",
+    "appVer": "04.91"
+   }
+  },
+  {
+   "id": "nblood",
+   "name": "Blood (NBlood)",
+   "author": "stingziz0u",
+   "version": "1.1.2",
+   "category": "games",
+   "tagline": "Blood and Cryptic Passage.",
+   "description": "A native port of NBlood that plays Blood and Cryptic Passage. You need the game files from your own copy.",
+   "tags": [
+    "shooter",
+    "classic",
+    "mature"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.31,
+   "downloads": 310,
+   "updated": "2026-12-06",
+   "accent": "D83D36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.2",
+     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
+    }
+   ],
+   "media": {
+    "cover": "art/nblood/cover.jpg?v=c04f22bb",
+    "banner": "art/nblood/banner.jpg?v=a3ca3e3d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/nblood-ps3-1.1.2.pkg",
+    "sha256": "83459daec1e30b486e4ba94f857342e1fc3089e511f048fec7b31307c64241b5",
+    "titleId": "NBLOODPS3",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "neon-lounge",
+   "name": "Neon Lounge",
+   "author": "richard1222",
+   "version": "neon-lounge-1.21",
+   "category": "tools",
+   "tagline": "Music player with visualisers.",
+   "description": "A standalone music player styled after the original Xbox dashboard.",
+   "tags": [
+    "music",
+    "visualiser"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 32.19,
+   "downloads": 35,
+   "updated": "2026-11-29",
+   "accent": "D83664",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "neon-lounge-1.21",
+     "notes": "Neon Lounge v1.21 - by Richard (Saber). Neon Lounge is a music player for the PS3 with an OG Xbox soul: your local music library, internet radio, YouTube audio, PC streaming, and podcasts, all run… WHAT'S NEW IN v1.21. PODCAST…"
+    }
+   ],
+   "media": {
+    "cover": "art/neon-lounge/cover.jpg?v=7a007a48",
+    "banner": "art/neon-lounge/banner.jpg?v=f01721b2",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/richard1222/PS3-Music-Visualizers/releases/download/neon-lounge-1.21/NeonLounge-v1.21.pkg",
+    "sha256": "64c4786e2e6426b2c06c67a58dbf30e344e6b0987c3a7040e510db484138b307",
+    "titleId": "SVIZ00001",
+    "appVer": "01.21"
+   }
+  },
+  {
    "id": "notdc",
    "name": "NotDC",
    "author": "Mayo1970",
@@ -986,7 +2032,7 @@
     "HEN"
    ],
    "sizeMB": 3.47,
-   "downloads": 4278,
+   "downloads": 4279,
    "updated": "2026-11-01",
    "accent": "D86136",
    "featured": false,
@@ -1067,7 +2113,7 @@
     "HEN"
    ],
    "sizeMB": 1.39,
-   "downloads": 298,
+   "downloads": 299,
    "updated": "2026-12-23",
    "accent": "5376D8",
    "featured": false,
@@ -1088,6 +2134,45 @@
     "sha256": "053dcafdf1407daeacd656a6c01ab2e7629319baebd9a37e4856b25a1b031ec7",
     "titleId": "IOOAPS300",
     "appVer": "02.10"
+   }
+  },
+  {
+   "id": "openmohaa",
+   "name": "iOpenMoHAA",
+   "author": "kadorna1",
+   "version": "0.2.0.0a",
+   "category": "games",
+   "tagline": "Medal of Honor: Allied Assault engine port.",
+   "description": "A PS3 port of the OpenMoHAA engine. You need the game files from your own copy.",
+   "tags": [
+    "shooter"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 7.79,
+   "downloads": 85,
+   "updated": "2026-11-05",
+   "accent": "A0BAD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.2.0.0a",
+     "notes": "This release contains the 118 commits added to main after v0.1.0.0c, including the following feature work and its follow-up fixes/tests. Training dialogue and scripted audio: restore sounddone callbacks for PCM and streamed…"
+    }
+   ],
+   "media": {
+    "cover": "art/openmohaa/cover.jpg?v=3aca441b",
+    "banner": "art/openmohaa/banner.jpg?v=b73b25e0",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/kadorna1/iopenmohaa-ps3/releases/download/v0.2.0.0a/iOpenMOHAA-PS3-OMOHAA020.pkg",
+    "sha256": "9d8a54c3f1fa45a12a948418cc912d520bdfb5a1727d6bc7f662f64f47b5fa96",
+    "titleId": "OMOHAA020",
+    "appVer": "01.00"
    }
   },
   {
@@ -1131,6 +2216,87 @@
    }
   },
   {
+   "id": "pcstream",
+   "name": "PCStream",
+   "author": "richard1222",
+   "version": "1.10",
+   "category": "tools",
+   "tagline": "A Moonlight client for PC games.",
+   "description": "Pairs with Sunshine on your PC and plays its games on the PS3.",
+   "tags": [
+    "streaming",
+    "pc",
+    "games"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 6.75,
+   "downloads": 44,
+   "updated": "2026-11-26",
+   "accent": "79A2D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.10",
+     "notes": "PCStream-PS3 v1.10 - by Richard (Saber). Stream your PC games to your PS3. PCStream-PS3 is a Moonlight client for the PlayStation 3: pair it with Sunshine on your PC and play your PC library on the… WHAT'S NEW IN v1.10…"
+    }
+   ],
+   "media": {
+    "cover": "art/pcstream/cover.jpg?v=a4e9b99d",
+    "banner": "art/pcstream/banner.jpg?v=fcb30dff",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/richard1222/PCStream-PS3/releases/download/v1.10/PCStream-PS3-v1.10.pkg",
+    "sha256": "1d725acd5384eae9af25c01812f18277cb2587ac497a4408478fe35b5ee5a08b",
+    "titleId": "STRM00003",
+    "appVer": "01.10"
+   }
+  },
+  {
+   "id": "pkg-manager",
+   "name": "PKG Manager",
+   "author": "HunterBowTen",
+   "version": "2.5.3",
+   "category": "tools",
+   "tagline": "Another way to browse and update homebrew.",
+   "description": "Browse homebrew lists, check for updates and install packages on the console.",
+   "tags": [
+    "packages",
+    "updates"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 6.37,
+   "downloads": 1869,
+   "updated": "2026-12-23",
+   "accent": "94ADD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.5.3",
+     "notes": "Fixed \"The list's licence is not valid\" stopping some downloads. If a list has text in place of a licence, the title now downloads. If no licence is found, PKG Manager tells you the game may not start without one. To update on…"
+    }
+   ],
+   "media": {
+    "cover": "art/pkg-manager/cover.jpg?v=54f0fe98",
+    "banner": "art/pkg-manager/banner.jpg?v=f72841e0",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/HunterBowTen/ps3-pkg-manager/releases/download/v2.5.3/PKGManager.pkg",
+    "sha256": "e823230a1354020c2a0ea6181cd8ed10dea5a02d751008173bce5c221b5e3bac",
+    "titleId": "PKG228000",
+    "appVer": "02.53"
+   }
+  },
+  {
    "id": "playtime-tracker",
    "name": "PS3 Playtime Tracker",
    "author": "gowithme-club",
@@ -1147,7 +2313,7 @@
     "HEN"
    ],
    "sizeMB": 0.32,
-   "downloads": 298,
+   "downloads": 299,
    "updated": "2026-12-06",
    "accent": "CAF849",
    "featured": false,
@@ -1188,7 +2354,7 @@
     "HEN"
    ],
    "sizeMB": 1.37,
-   "downloads": 774,
+   "downloads": 776,
    "updated": "2026-12-06",
    "accent": "D83636",
    "featured": false,
@@ -1208,6 +2374,86 @@
     "url": "https://github.com/stingziz0u/POSTAL-PS3/releases/download/1.0.1/postal-ps3-1.0.1.pkg",
     "sha256": "edb4b3ecd17ba3c434dbe37800dc4efb9566e7f82e1c3545c2dd30c912f2ae01",
     "titleId": "POSTALPS3",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ps-dashboard",
+   "name": "PS Dashboard",
+   "author": "Tomi1451",
+   "version": "latest",
+   "category": "tools",
+   "tagline": "PS1, PS2 and PS3 games in one app.",
+   "description": "Shows your games with covers and starts them from the hard drive or USB.",
+   "tags": [
+    "launcher",
+    "covers"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.41,
+   "downloads": 197,
+   "updated": "2026-11-18",
+   "accent": "7CA3D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "latest",
+     "notes": "Install PSDashboard.pkg with the PS3 Package Installer. Built with the June 2026 PS3 toolchain (GCC 7.2)."
+    }
+   ],
+   "media": {
+    "cover": "art/ps-dashboard/cover.jpg?v=c00d08c4",
+    "banner": "art/ps-dashboard/banner.jpg?v=4446f906",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Tomi1451/ps3-dashboard/releases/download/latest/PS_Dashboard.pkg",
+    "sha256": "d99b3d97554a9c72f61a6956ae2d9f74d35e25d6983d0994796fd85430741c56",
+    "titleId": "PSDB00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ps2-widescreen",
+   "name": "PS2 Widescreen Manager",
+   "author": "fendimaharsi0-sketch",
+   "version": "0.2-beta",
+   "category": "tools",
+   "tagline": "Widescreen patches for PS2 games.",
+   "description": "Lists your PS2 disc images and turns widescreen patches on per game. Beta.",
+   "tags": [
+    "ps2",
+    "widescreen"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.83,
+   "downloads": 142,
+   "updated": "2026-11-23",
+   "accent": "DEC637",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.2-beta",
+     "notes": "PS2 Widescreen Manager v0.2-beta — Fase 3o plus the CONFIG database blob. Patch status ignored: widescreen patch lines the database leaves off (patch=0) now work — 129 games that previously showed no widescreen, including Need…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps2-widescreen/cover.jpg?v=1530d8da",
+    "banner": "art/ps2-widescreen/banner.jpg?v=63738602",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3/releases/download/v0.2-beta/ps2-widescreen-manager-v0.2-beta.pkg",
+    "sha256": "d9b40e8c635eba8862c5ed5d00190bbe22621cd2668f3e0cebd9acf2114ec596",
+    "titleId": "PS2W00001",
     "appVer": "01.00"
    }
   },
@@ -1307,7 +2553,7 @@
     "HEN"
    ],
    "sizeMB": 3.18,
-   "downloads": 366,
+   "downloads": 367,
    "updated": "2026-11-03",
    "accent": "6959D8",
    "featured": false,
@@ -1347,7 +2593,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 754,
+   "downloads": 755,
    "updated": "2020-08-03",
    "accent": "7CB5F6",
    "featured": false,
@@ -1371,6 +2617,46 @@
    }
   },
   {
+   "id": "ps3mio",
+   "name": "ps3mio",
+   "author": "akram-vzx",
+   "version": "0.9.6",
+   "category": "tools",
+   "tagline": "A Stremio-style media app.",
+   "description": "Brings the Stremio experience to the PS3, built on the Movian engine.",
+   "tags": [
+    "media",
+    "video"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 7.92,
+   "downloads": 718,
+   "updated": "2026-12-10",
+   "accent": "3863E2",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.9.6",
+     "notes": "[!IMPORTANT]. The next update, v1.0, will be released in about a week. It will be tested on a real PS3 and will fix all the previous bugs. [!CAUTION]. Please help me improve this app! If a bug happens:. 1. Press \"Enable log\" at…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps3mio/cover.jpg?v=20280b1d",
+    "banner": "art/ps3mio/banner.jpg?v=80844b0c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/akram-vzx/ps3mio/releases/download/v0.9.6/ps3mio.pkg",
+    "sha256": "bcc5bde9daca890adbafd4114437c70dbe4f5c284ba1eceee17ed15f32cfcd10",
+    "titleId": "PS3M00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "ps3stream",
    "name": "PS3Stream",
    "author": "Aaron-Sauter",
@@ -1388,7 +2674,7 @@
     "HEN"
    ],
    "sizeMB": 0.6,
-   "downloads": 3,
+   "downloads": 4,
    "updated": "2026-12-07",
    "accent": "5B68D8",
    "featured": false,
@@ -1428,7 +2714,7 @@
     "HEN"
    ],
    "sizeMB": 0.97,
-   "downloads": 70,
+   "downloads": 71,
    "updated": "2026-11-09",
    "accent": "6FA8FF",
    "featured": false,
@@ -1448,6 +2734,46 @@
     "url": "https://github.com/tbwcjw/ps3vecx/releases/download/v1.00/ps3vecX_01.00.pkg",
     "sha256": "aa140635db12d7aad6011892519490ea6b884eb88c06e2f68003b7f401b233fa",
     "titleId": "PS3VECX01",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ps3xhumed",
+   "name": "PS3Xhumed",
+   "author": "stingziz0u",
+   "version": "1.1.2",
+   "category": "games",
+   "tagline": "Powerslave, from PCExhumed.",
+   "description": "A native port of PCExhumed, which plays Powerslave. You need the game files from your own copy.",
+   "tags": [
+    "shooter",
+    "classic"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.25,
+   "downloads": 152,
+   "updated": "2026-12-06",
+   "accent": "D88E36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.2",
+     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps3xhumed/cover.jpg?v=1ffdde75",
+    "banner": "art/ps3xhumed/banner.jpg?v=3512c791",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/ps3xhumed-1.1.2.pkg",
+    "sha256": "d85ac57eeb4a64869409d10c37a0c01ab74e938f6b3d076540a444dd308347f9",
+    "titleId": "PS3XHUMED",
     "appVer": "01.00"
    }
   },
@@ -1494,6 +2820,46 @@
    }
   },
   {
+   "id": "puffle3",
+   "name": "Puffle3",
+   "author": "trashy12-boop",
+   "version": "1.08",
+   "category": "retro",
+   "tagline": "Flash games through Ruffle, experimental.",
+   "description": "An experimental port of the Ruffle Flash emulator for .swf games. Expect instability.",
+   "tags": [
+    "flash",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 7.63,
+   "downloads": 98,
+   "updated": "2026-11-08",
+   "accent": "567ED8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.08",
+     "notes": "THIS IS A VERY UNSTABLE AND EXPERIMENTAL BUILD, PLS REPORT ALL BUGS FOUND."
+    }
+   ],
+   "media": {
+    "cover": "art/puffle3/cover.jpg?v=5bbfecd6",
+    "banner": "art/puffle3/banner.jpg?v=44d51d59",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/trashy12-boop/Puffle3/releases/download/V1.08/Puffle3_01.08_v4.pkg",
+    "sha256": "164b7dbcf631addb8dbaee68c36654fb24d4a3320af4639bb08c4bf2d7a02fcf",
+    "titleId": "RFLP00001",
+    "appVer": "01.08"
+   }
+  },
+  {
    "id": "qdnsm",
    "name": "qDNSm",
    "author": "Tha14",
@@ -1511,7 +2877,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 3648,
+   "downloads": 3649,
    "updated": "2026-12-18",
    "accent": "D8585F",
    "featured": false,
@@ -1535,6 +2901,46 @@
    }
   },
   {
+   "id": "racman",
+   "name": "RaCMAN Reloaded",
+   "author": "sowelilili",
+   "version": "1.6.4",
+   "category": "tools",
+   "tagline": "Trainer for the Ratchet & Clank games.",
+   "description": "A modding tool and speedrun trainer for the original four Ratchet & Clank games.",
+   "tags": [
+    "trainer",
+    "speedrun"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.71,
+   "downloads": 23,
+   "updated": "2026-12-15",
+   "accent": "5283D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6.4",
+     "notes": "This update fixes some more bugs, and improves performance on the XMB. Reduced input polling rate on the XMB, and added a setting to disable it completely. If you experience input delay on the XMB, turn down the polling rate or…"
+    }
+   ],
+   "media": {
+    "cover": "art/racman/cover.jpg?v=19e073bf",
+    "banner": "art/racman/banner.jpg?v=428f9c16",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/sowelilili/RaCMAN-Reloaded/releases/download/v1.6.4/qwark-installer.pkg",
+    "sha256": "aeed0440fb6ad47ea2d7d0ef2c80ea2e76c8c647c38e14835c3683d3e91549be",
+    "titleId": "QWRK00001",
+    "appVer": "00.62"
+   }
+  },
+  {
    "id": "reclaw",
    "name": "ReClaw",
    "author": "eHerbaciarz",
@@ -1551,7 +2957,7 @@
     "HEN"
    ],
    "sizeMB": 20.79,
-   "downloads": 7,
+   "downloads": 8,
    "updated": "2026-12-22",
    "accent": "D87C36",
    "featured": false,
@@ -1575,6 +2981,87 @@
    }
   },
   {
+   "id": "redneck-rampage",
+   "name": "Redneck Rampage",
+   "author": "stingziz0u",
+   "version": "1.1.2",
+   "category": "games",
+   "tagline": "Redneck Rampage on the NBlood source tree.",
+   "description": "Plays Redneck Rampage and its add-on. You need the game files from your own copy.",
+   "tags": [
+    "shooter",
+    "classic",
+    "mature"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.45,
+   "downloads": 180,
+   "updated": "2026-12-06",
+   "accent": "D88636",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.2",
+     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
+    }
+   ],
+   "media": {
+    "cover": "art/redneck-rampage/cover.jpg?v=584ce743",
+    "banner": "art/redneck-rampage/banner.jpg?v=bc358179",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/redneck-ps3-1.1.2.pkg",
+    "sha256": "9cbbe77a40963ab73cfef592fc960551315da754132f33609dca0fe1811ee827",
+    "titleId": "REDNECKRM",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "renpy-player",
+   "name": "Ren'Py Player",
+   "author": "mohasi",
+   "version": "191-3541f8d",
+   "category": "tools",
+   "tagline": "Play visual novels made with Ren'Py.",
+   "description": "A player for Ren'Py visual novels that you supply.",
+   "tags": [
+    "visual",
+    "novel"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.3,
+   "downloads": 685,
+   "updated": "2026-09-11",
+   "accent": "D88A67",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "191-3541f8d",
+     "notes": "Cell Stream — 191-3541f8d. New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on… The PS3 does all of it. Nothing is…"
+    }
+   ],
+   "media": {
+    "cover": "art/renpy-player/cover.jpg?v=43697c34",
+    "banner": "art/renpy-player/banner.jpg?v=877c3869",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/renpy-player.pkg",
+    "sha256": "96face229b0556fd8570475b117d25a2be7ef4d1ce09a135280c3c8ed74abac4",
+    "titleId": "RENPLAY01",
+    "appVer": "01.91"
+   }
+  },
+  {
    "id": "resonant",
    "name": "Resonant",
    "author": "daedra000",
@@ -1591,7 +3078,7 @@
     "HEN"
    ],
    "sizeMB": 3.99,
-   "downloads": 57,
+   "downloads": 58,
    "updated": "2026-11-02",
    "accent": "6DA1D8",
    "featured": false,
@@ -1631,7 +3118,7 @@
     "HEN"
    ],
    "sizeMB": 31.75,
-   "downloads": 85,
+   "downloads": 86,
    "updated": "2026-10-26",
    "accent": "D86A36",
    "featured": false,
@@ -1655,6 +3142,85 @@
    }
   },
   {
+   "id": "sabershelf",
+   "name": "SaberShelf",
+   "author": "richard1222",
+   "version": "1.02",
+   "category": "tools",
+   "tagline": "Your whole library on one shelf.",
+   "description": "Scans installed games, disc images and ROMs and lays them out in one place.",
+   "tags": [
+    "launcher",
+    "library"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 12.63,
+   "downloads": 13,
+   "updated": "2026-11-26",
+   "accent": "366DD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.02",
+     "notes": "SaberShelf v1.02 - by Richard (Saber). NEW IN v1.02. A whole new look: the PS2 Browser UI. Your library floats in the PS2's deep blue void - games as floating icons with their titles beneath them, a soft cyan… The detail view is…"
+    }
+   ],
+   "media": {
+    "cover": "art/sabershelf/cover.jpg?v=f9cdeff7",
+    "banner": "art/sabershelf/banner.jpg?v=a17877eb",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/richard1222/SaberShelf/releases/download/v1.02/SaberShelf-v1.02.pkg",
+    "sha256": "0b0d19388cc07e7d1975ac4b7ac70f98c9102a3ee8ca125d0105e854973bde8a",
+    "titleId": "SHLF00001",
+    "appVer": "01.02"
+   }
+  },
+  {
+   "id": "saberupdate",
+   "name": "SaberUpdate",
+   "author": "richard1222",
+   "version": "1.00",
+   "category": "tools",
+   "tagline": "Check your homebrew for updates.",
+   "description": "Scans the homebrew on your PS3 and checks each app for a newer release.",
+   "tags": [
+    "updates"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.87,
+   "downloads": 13,
+   "updated": "2026-11-26",
+   "accent": "90ADD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "SaberUpdate v1.00 - by Richard (Saber). WHAT IT IS. SaberUpdate keeps all your homebrew current from one screen. Instead of checking Brewology or GitHub for each app one by one, SaberUpdate scans the homebrew… WHAT IT DOES. Scans…"
+    }
+   ],
+   "media": {
+    "cover": "art/saberupdate/cover.jpg?v=4f83f3a3",
+    "banner": "art/saberupdate/banner.jpg?v=c5f3003b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/richard1222/SaberUpdate/releases/download/v1.00/SaberUpdate-v1.00.pkg",
+    "sha256": "39073e2e5d131f4ac1eebb6bca7fcb42f4859945881923faeb2b357bc6c85e4d",
+    "titleId": "SUPD00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "salsa64",
    "name": "Salsa64",
    "author": "ricowp81",
@@ -1671,7 +3237,7 @@
     "HEN"
    ],
    "sizeMB": 3.95,
-   "downloads": 6390,
+   "downloads": 6391,
    "updated": "2026-11-02",
    "accent": "D86B38",
    "featured": false,
@@ -1749,7 +3315,7 @@
     "CFW"
    ],
    "sizeMB": 0.77,
-   "downloads": 156,
+   "downloads": 157,
    "updated": "2026-04-30",
    "accent": "7B98D8",
    "featured": false,
@@ -1773,6 +3339,125 @@
    }
   },
   {
+   "id": "simple-file-manager",
+   "name": "Simple File Manager",
+   "author": "lmirel",
+   "version": "0.5.2",
+   "category": "tools",
+   "tagline": "A two-panel file manager.",
+   "description": "Browse two folders side by side and copy files between them.",
+   "tags": [
+    "files"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.05,
+   "downloads": 97716,
+   "updated": "2020-04-21",
+   "accent": "5173D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.5.2",
+     "notes": "v0.5.2 - fix ntfs and ex/fat mount/unmount on both USB ports."
+    }
+   ],
+   "media": {
+    "cover": "art/simple-file-manager/cover.jpg?v=03372f01",
+    "banner": "art/simple-file-manager/banner.jpg?v=08085e2f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/lmirel/fm_psx/releases/download/v0.5.2/sfm_ps3.pkg",
+    "sha256": "301f64cc94e9bc442fdac9199bfb8153ac2430a5e47331c6cf8a25b7881648a6",
+    "titleId": "PS3SFM001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "spotify-ps3",
+   "name": "Spotify Connect",
+   "author": "vortigauntlet",
+   "version": "1.0.0",
+   "category": "tools",
+   "tagline": "Make the PS3 a Spotify speaker.",
+   "description": "An unofficial Spotify Connect receiver.",
+   "tags": [
+    "music",
+    "spotify"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.94,
+   "downloads": 788,
+   "updated": "2026-10-19",
+   "accent": "36D874",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.0",
+     "notes": "Spotify Connect receiver for PS3 (title ID SPPS30000). Pick \"PS3\" in the Spotify app's device list to play on the console. Music player with focus mode and the phone's queue as Up Next. Synced lyrics (Spotify, LRCLIB fallback)…"
+    }
+   ],
+   "media": {
+    "cover": "art/spotify-ps3/cover.jpg?v=5346cb99",
+    "banner": "art/spotify-ps3/banner.jpg?v=d0f5f6ba",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/vortigauntlet/Spotify-PS3/releases/download/v1.0.0/Spotify-PS3-5b4442a.pkg",
+    "sha256": "915466e42b7553619500b5e183ad8f25e006647b0e1518f49fe88bfd96bf978e",
+    "titleId": "SPPS30000",
+    "appVer": "03.22"
+   }
+  },
+  {
+   "id": "tee-benchmark",
+   "name": "TEE Benchmark",
+   "author": "TheErsysEnding",
+   "version": "1.0.0",
+   "category": "system",
+   "tagline": "Benchmark and stress-test the console.",
+   "description": "Loads the processor and graphics chip fully. Watch your temperatures.",
+   "tags": [
+    "benchmark",
+    "temperature"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.5,
+   "downloads": 87,
+   "updated": "2026-11-22",
+   "accent": "D88059",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.0",
+     "notes": "by TheErsysEnding · Linktr.ee/theersysending. A benchmark and full-load stress test for the PlayStation 3: the PPU, all six SPEs, the RAM, the RSX and its VRAM,. with every result checked. The first full release (the app shows…"
+    }
+   ],
+   "media": {
+    "cover": "art/tee-benchmark/cover.jpg?v=b834518d",
+    "banner": "art/tee-benchmark/banner.jpg?v=97346f1c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/TheErsysEnding/TEE-PS3-Benchmark/releases/download/v1.0.0/TEE-PS3-Benchmark-v1.0.0.pkg",
+    "sha256": "da60b091d0a7713699ae3b4d65d06246230a8f3d379f1f526ec0f58810d85faf",
+    "titleId": "TEEBENCH1",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "tee-media-player",
    "name": "TEE Media Player",
    "author": "TheErsysEnding",
@@ -1790,7 +3475,7 @@
     "HEN"
    ],
    "sizeMB": 3.91,
-   "downloads": 91,
+   "downloads": 92,
    "updated": "2026-12-04",
    "accent": "6468D8",
    "featured": false,
@@ -1814,6 +3499,166 @@
    }
   },
   {
+   "id": "tee-remote-play",
+   "name": "TEE Remote Play",
+   "author": "TheErsysEnding",
+   "version": "1.1.1",
+   "category": "tools",
+   "tagline": "Play Linux PC games on your PS3.",
+   "description": "Streams a Linux desktop to the console and sends the controller back.",
+   "tags": [
+    "streaming",
+    "linux"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.42,
+   "downloads": 292,
+   "updated": "2026-10-01",
+   "accent": "366BD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.1",
+     "notes": "Everything included. The Linux package now brings its own ffmpeg — the one with the patches the NVENC and MPEG-2 switches need — and it runs on Ubuntu 24.04… Linux: sudo apt install ./tee-cell-stream-server1.1.1amd64.deb —…"
+    }
+   ],
+   "media": {
+    "cover": "art/tee-remote-play/cover.jpg?v=44e1094b",
+    "banner": "art/tee-remote-play/banner.jpg?v=48a46cec",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/download/v1.1.1/TEE-Remote-Play-v1.1.0.pkg",
+    "sha256": "f5a2f4120d3c4b87923d3cf0e164794451f2a92b7c7d89ba469a8857bab12a4f",
+    "titleId": "TEECRPMX1",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "tee-vanced",
+   "name": "TEE Vanced",
+   "author": "TheErsysEnding",
+   "version": "4.0.3",
+   "category": "tools",
+   "tagline": "A YouTube client for the PS3.",
+   "description": "An unofficial YouTube client, forked from mohasi's Yo! Player.",
+   "tags": [
+    "video",
+    "youtube"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.97,
+   "downloads": 2133,
+   "updated": "2026-12-16",
+   "accent": "D8A436",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "4.0.3",
+     "notes": "Downloads in the video's own formats, more for the XMB, and a fix for VP9 videos. Fixed: VP9 videos (1440p, 4K) stopped about a second before their end with the loading circle, and only. stepping back let them finish. The player…"
+    }
+   ],
+   "media": {
+    "cover": "art/tee-vanced/cover.jpg?v=c6e2af87",
+    "banner": "art/tee-vanced/banner.jpg?v=abfde826",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/TheErsysEnding/TEE-Vanced-PS3/releases/download/v4.0.3/TEE-Vanced-PS3-V4.0.3-HEN-CFW.pkg",
+    "sha256": "03dd6555403a364eb6dc85603ba34d03bf2ddf0b8f83b2f4b88633bfb302cf9c",
+    "titleId": "TEEV00001",
+    "appVer": "01.74"
+   }
+  },
+  {
+   "id": "tee-witch",
+   "name": "TEE Witch",
+   "author": "TheErsysEnding",
+   "version": "1.0.0",
+   "category": "tools",
+   "tagline": "Twitch streams and clips on the PS3.",
+   "description": "An unofficial Twitch client for live streams, past broadcasts and clips.",
+   "tags": [
+    "video",
+    "twitch"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.78,
+   "downloads": 253,
+   "updated": "2026-11-22",
+   "accent": "804ED8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.0",
+     "notes": "Used on real consoles before release: TEE's DEX and CFW consoles, and a PS3HEN console. Full history in CHANGELOG.md. Live streams, past broadcasts and clips from Twitch on your PlayStation 3, up to 1080p at 60 frames a second…"
+    }
+   ],
+   "media": {
+    "cover": "art/tee-witch/cover.jpg?v=a1f6f762",
+    "banner": "art/tee-witch/banner.jpg?v=2de72517",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/TheErsysEnding/TEE-Witch-PS3/releases/download/v1.0.0/TEE-Witch-PS3-V1.0.0-HEN-CFW.pkg",
+    "sha256": "dea1494222ccd96e779343db2917d24f6f77e78c153bfe57fa2eec85c6a29af5",
+    "titleId": "TEEW00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "thermal-bench",
+   "name": "Thermal Bench",
+   "author": "mohasi",
+   "version": "191-3541f8d",
+   "category": "system",
+   "tagline": "Watch temperatures under load.",
+   "description": "A load and temperature test from the mohasi ps3-dev collection.",
+   "tags": [
+    "temperature",
+    "benchmark"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.17,
+   "downloads": 494,
+   "updated": "2026-09-11",
+   "accent": "FD973F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "191-3541f8d",
+     "notes": "Cell Stream — 191-3541f8d. New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on… The PS3 does all of it. Nothing is…"
+    }
+   ],
+   "media": {
+    "cover": "art/thermal-bench/cover.jpg?v=3cd921b5",
+    "banner": "art/thermal-bench/banner.jpg?v=76051984",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/thermal-bench.pkg",
+    "sha256": "56a53f9094e6a951152c65d27a0a6fb70540b65740980789cc4166c341925dc7",
+    "titleId": "THERMAL01",
+    "appVer": "01.91"
+   }
+  },
+  {
    "id": "tyrquake",
    "name": "TyrQuake",
    "author": "stingziz0u",
@@ -1830,7 +3675,7 @@
     "HEN"
    ],
    "sizeMB": 19.85,
-   "downloads": 110,
+   "downloads": 111,
    "updated": "2026-10-28",
    "accent": "5376D8",
    "featured": false,
@@ -1854,6 +3699,46 @@
    }
   },
   {
+   "id": "vectra-storage",
+   "name": "Vectra Storage",
+   "author": "nopeman321",
+   "version": "1.1.0",
+   "category": "tools",
+   "tagline": "See what is filling your hard drive.",
+   "description": "A storage analyser, cleaner and drive health monitor. Check what you select before deleting.",
+   "tags": [
+    "storage",
+    "cleanup"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.48,
+   "downloads": 52,
+   "updated": "2026-12-23",
+   "accent": "6FA8FF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.0",
+     "notes": "Vectra Storage v1.1.0. Actualización centrada exclusivamente en la identidad visual Y2K HUD, regeneración de assets en alta resolución, animaciones más fluidas y alineación estricta… Alineación exacta al sistema HUD Y2K…"
+    }
+   ],
+   "media": {
+    "cover": "art/vectra-storage/cover.jpg?v=0da85735",
+    "banner": "art/vectra-storage/banner.jpg?v=c81f0c08",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/nopeman321/vectra-storage-ps3/releases/download/v1.1.0/VECT000009.pkg",
+    "sha256": "7812ed00c3466177fbb4a7615c67c47be3e7ecfbba3b4312df883c0c39b4bcda",
+    "titleId": "VECT00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "vice4ps3",
    "name": "VICE4PS3",
    "author": "theheroGAC",
@@ -1870,7 +3755,7 @@
     "HEN"
    ],
    "sizeMB": 9.57,
-   "downloads": 40,
+   "downloads": 41,
    "updated": "2026-11-07",
    "accent": "484BD8",
    "featured": false,
@@ -1894,6 +3779,46 @@
    }
   },
   {
+   "id": "vlaunchself",
+   "name": "vLaunchSELF",
+   "author": "VTSTech",
+   "version": "1.0.1",
+   "category": "tools",
+   "tagline": "File browser that launches ELF and SELF files.",
+   "description": "Browse the console and run homebrew executables directly.",
+   "tags": [
+    "files",
+    "developer"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.15,
+   "downloads": 146,
+   "updated": "2026-08-20",
+   "accent": "A991D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.1",
+     "notes": "Full Changelog:."
+    }
+   ],
+   "media": {
+    "cover": "art/vlaunchself/cover.jpg?v=7ca4841a",
+    "banner": "art/vlaunchself/banner.jpg?v=2679c61d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/VTSTech/vLaunchSELF/releases/download/1.0.1/vLaunchSELF.pkg",
+    "sha256": "4d100fefe0cd9de16b4d17a2bfd9d05f1748ab63d7ddc98a87640a6adb02e686",
+    "titleId": "VTSTECH02",
+    "appVer": "01.01"
+   }
+  },
+  {
    "id": "webman-mod",
    "name": "webMAN MOD",
    "author": "aldostools",
@@ -1902,6 +3827,7 @@
    "tagline": "Fan control, FTP and web remote for your PS3.",
    "description": "A background plugin that adds fan control, an FTP server, a web page for controlling the console from any device, and mounting of your own disc backups. This package is the installer.",
    "tags": [
+    "essential",
     "plugin",
     "ftp",
     "fan control"
@@ -1911,7 +3837,7 @@
     "HEN"
    ],
    "sizeMB": 13.83,
-   "downloads": 1045305,
+   "downloads": 1045345,
    "updated": "2026-10-10",
    "accent": "4E6FD8",
    "featured": true,
@@ -1952,7 +3878,7 @@
     "HEN"
    ],
    "sizeMB": 1.6,
-   "downloads": 0,
+   "downloads": 1,
    "updated": "2026-11-07",
    "accent": "F4983D",
    "featured": false,
@@ -1976,6 +3902,46 @@
    }
   },
   {
+   "id": "wiistation",
+   "name": "PCSX-ReARMed",
+   "author": "Jayglass1",
+   "version": "needstotestedonhen",
+   "category": "retro",
+   "tagline": "A PlayStation 1 emulator, experimental.",
+   "description": "An early PS3 port of PCSX-ReARMed. Use your own BIOS and discs.",
+   "tags": [
+    "ps1",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 9.79,
+   "downloads": 53,
+   "updated": "2026-10-30",
+   "accent": "FFFF69",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "needstotestedonhen",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/wiistation/cover.jpg?v=4a4d1afe",
+    "banner": "art/wiistation/banner.jpg?v=01d854df",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Jayglass1/PCSX3-ReARMed-/releases/download/needs_to_tested_on_hen/wiistation_v119f_lightrec_signed.pkg",
+    "sha256": "257a21e41d9b8af7db26e1cf713043047774cc15c8c6edf24b93bfe508adb08a",
+    "titleId": "WSTN00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "yamagi-quake2",
    "name": "Yamagi Quake II",
    "author": "stingziz0u",
@@ -1992,7 +3958,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 109,
+   "downloads": 110,
    "updated": "2026-10-13",
    "accent": "9DD891",
    "featured": false,
@@ -2013,6 +3979,46 @@
     "sha256": "084a07df27765770461bd6382cb3d8991a2515fd2eec4cb0b613fc10af96ae25",
     "titleId": "QUAKE2PS3",
     "appVer": "01.00"
+   }
+  },
+  {
+   "id": "yo-player",
+   "name": "Yo! Player",
+   "author": "mohasi",
+   "version": "191-3541f8d",
+   "category": "tools",
+   "tagline": "A video player by mohasi.",
+   "description": "A video player from the mohasi ps3-dev collection.",
+   "tags": [
+    "video",
+    "player"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.4,
+   "downloads": 1735,
+   "updated": "2026-09-11",
+   "accent": "D84336",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "191-3541f8d",
+     "notes": "Cell Stream — 191-3541f8d. New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on… The PS3 does all of it. Nothing is…"
+    }
+   ],
+   "media": {
+    "cover": "art/yo-player/cover.jpg?v=15bb1e85",
+    "banner": "art/yo-player/banner.jpg?v=d89ab562",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/yo-player.pkg",
+    "sha256": "7c1b1e62c9b13e0c99c72545e483fb3333f176971a2abf0e58ddb3e906fc9472",
+    "titleId": "YOPLAYER1",
+    "appVer": "01.91"
    }
   }
  ]

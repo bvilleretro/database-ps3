@@ -1,0 +1,18 @@
+{
+ "name": "Magnolia",
+ "author": "kachisoft",
+ "category": "tools",
+ "tagline": "A native Plex client.",
+ "description": "An unofficial Plex client, made with CRT TVs in mind.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video",
+  "plex"
+ ],
+ "requires": [],
+ "repo": "kachisoft/Magnolia-PS3",
+ "asset": "Magnolia-PS3-*.pkg"
+}

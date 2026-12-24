@@ -1,0 +1,17 @@
+{
+ "name": "Barulandia",
+ "author": "jmgk77",
+ "category": "games",
+ "tagline": "A small homebrew game port.",
+ "description": "The PS3 port of the game Barulandia by jmgk77.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "casual"
+ ],
+ "requires": [],
+ "repo": "jmgk77/BARULANDIA.PS3",
+ "asset": "BARULANDIA.PS3.pkg"
+}

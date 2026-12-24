@@ -1,0 +1,18 @@
+{
+ "name": "CellGram",
+ "author": "AcidGunner",
+ "category": "tools",
+ "tagline": "An unofficial Telegram client.",
+ "description": "Read and send Telegram messages from the console.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "chat",
+  "social"
+ ],
+ "requires": [],
+ "repo": "AcidGunner/CellGram",
+ "asset": "CellGram.pkg"
+}

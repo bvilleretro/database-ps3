@@ -1,0 +1,19 @@
+{
+ "name": "PCStream",
+ "author": "richard1222",
+ "category": "tools",
+ "tagline": "A Moonlight client for PC games.",
+ "description": "Pairs with Sunshine on your PC and plays its games on the PS3.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "streaming",
+  "pc",
+  "games"
+ ],
+ "requires": [],
+ "repo": "richard1222/PCStream-PS3",
+ "asset": "PCStream-PS3-*.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Yo! Player",
+ "author": "mohasi",
+ "category": "tools",
+ "tagline": "A video player by mohasi.",
+ "description": "A video player from the mohasi ps3-dev collection.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video",
+  "player"
+ ],
+ "requires": [],
+ "repo": "mohasi/ps3-dev",
+ "asset": "yo-player.pkg"
+}

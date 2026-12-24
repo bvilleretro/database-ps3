@@ -1,0 +1,17 @@
+{
+ "name": "Simple File Manager",
+ "author": "lmirel",
+ "category": "tools",
+ "tagline": "A two-panel file manager.",
+ "description": "Browse two folders side by side and copy files between them.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "files"
+ ],
+ "requires": [],
+ "repo": "lmirel/fm_psx",
+ "asset": "sfm_ps3.pkg"
+}

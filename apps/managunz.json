@@ -1,0 +1,20 @@
+{
+ "name": "ManaGunZ",
+ "author": "Zarh",
+ "category": "tools",
+ "tagline": "Backup manager and file tool.",
+ "description": "A manager for your own game backups with file management.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "essential",
+  "manager",
+  "backup",
+  "files"
+ ],
+ "requires": [],
+ "repo": "Zarh/ManaGunZ",
+ "asset": "ManaGunZ_*.pkg"
+}

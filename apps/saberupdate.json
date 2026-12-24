@@ -1,0 +1,17 @@
+{
+ "name": "SaberUpdate",
+ "author": "richard1222",
+ "category": "tools",
+ "tagline": "Check your homebrew for updates.",
+ "description": "Scans the homebrew on your PS3 and checks each app for a newer release.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "updates"
+ ],
+ "requires": [],
+ "repo": "richard1222/SaberUpdate",
+ "asset": "SaberUpdate-*.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "TEE Witch",
+ "author": "TheErsysEnding",
+ "category": "tools",
+ "tagline": "Twitch streams and clips on the PS3.",
+ "description": "An unofficial Twitch client for live streams, past broadcasts and clips.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video",
+  "twitch"
+ ],
+ "requires": [],
+ "repo": "TheErsysEnding/TEE-Witch-PS3",
+ "asset": "TEE-Witch-PS3-*.pkg"
+}

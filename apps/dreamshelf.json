@@ -1,0 +1,17 @@
+{
+ "name": "DreamShelf",
+ "author": "richard1222",
+ "category": "tools",
+ "tagline": "Download PS3 themes on the console.",
+ "description": "Browse theme sites and download themes, with a Dreamcast-style look.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "themes"
+ ],
+ "requires": [],
+ "repo": "richard1222/DreamShelf",
+ "asset": "DreamShelf-*.pkg"
+}

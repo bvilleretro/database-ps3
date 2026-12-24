@@ -1,0 +1,18 @@
+{
+ "name": "JellyPS3",
+ "author": "HulkHogan6262",
+ "category": "tools",
+ "tagline": "Browse and play from a Jellyfin server.",
+ "description": "An early, open-source Jellyfin client.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video",
+  "jellyfin"
+ ],
+ "requires": [],
+ "repo": "HulkHogan6262/JellyPS3",
+ "asset": "JellyPS3-*.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Vectra Storage",
+ "author": "nopeman321",
+ "category": "tools",
+ "tagline": "See what is filling your hard drive.",
+ "description": "A storage analyser, cleaner and drive health monitor. Check what you select before deleting.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "storage",
+  "cleanup"
+ ],
+ "requires": [],
+ "repo": "nopeman321/vectra-storage-ps3",
+ "asset": "VECT*.pkg"
+}

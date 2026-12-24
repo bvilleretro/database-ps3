@@ -1,0 +1,18 @@
+{
+ "name": "PS Dashboard",
+ "author": "Tomi1451",
+ "category": "tools",
+ "tagline": "PS1, PS2 and PS3 games in one app.",
+ "description": "Shows your games with covers and starts them from the hard drive or USB.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "launcher",
+  "covers"
+ ],
+ "requires": [],
+ "repo": "Tomi1451/ps3-dashboard",
+ "asset": "PS_Dashboard.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Larry with a Magic Scarf",
+ "author": "AcidGunner",
+ "category": "games",
+ "tagline": "A game-jam platformer on PS3.",
+ "description": "The game-jam version of an original game, ported to PS3.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "platform",
+  "indie"
+ ],
+ "requires": [],
+ "repo": "AcidGunner/Larry-with-a-Magic-Scarf",
+ "asset": "LWaMC-PlayStation3.pkg"
+}

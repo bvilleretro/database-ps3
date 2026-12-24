@@ -1,0 +1,18 @@
+{
+ "name": "EonSurf",
+ "author": "juanklimonplay",
+ "category": "tools",
+ "tagline": "A native web browser, early version.",
+ "description": "A browser built on the NetSurf engine. The project is in Spanish and still in alpha.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "browser",
+  "web"
+ ],
+ "requires": [],
+ "repo": "juanklimonplay/EonSurf",
+ "asset": "EonSurf-*.pkg"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "mohasi File Manager",
+ "author": "mohasi",
+ "category": "tools",
+ "tagline": "A file manager from the ps3-dev collection.",
+ "description": "One of mohasi's PS3 apps for browsing and managing files.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "files"
+ ],
+ "requires": [],
+ "repo": "mohasi/ps3-dev",
+ "asset": "file-manager.pkg"
+}

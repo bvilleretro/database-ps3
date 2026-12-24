@@ -1,0 +1,19 @@
+{
+ "name": "Redneck Rampage",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "Redneck Rampage on the NBlood source tree.",
+ "description": "Plays Redneck Rampage and its add-on. You need the game files from your own copy.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "classic",
+  "mature"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/nblood-ps3",
+ "asset": "redneck-ps3-*.pkg"
+}
