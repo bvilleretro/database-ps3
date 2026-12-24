@@ -1788,7 +1788,7 @@
    "tag": "1.0",
    "date": "2026-12-24",
    "notes": "First release.\r\n\r\nPlace your srb2 files inside **/dev_hdd0/data/srb2kart/**. Please check [this](https://github.com/Mayo1970/srb2k-ps3#if-something-does-not-work) if you run into issues.",
-   "downloads": 44
+   "downloads": 45
   }
  },
  "tictactoe": {
@@ -1869,6 +1869,134 @@
    "date": "2026-12-19",
    "notes": "Second release of FAKE-08 for the PlayStation 3. Celeste Classic 2 works now, games run at the right speed on a real PS3, and there's a settings menu.\n\n**Which file?** Download `FAKE-08-PS3.pkg` and install it with your package installer. If your installer refuses it, try `FAKE-08-PS3-debug.pkg` instead (same app, different package format).\n\n**Upgrading from v0.1:** install it over the old one. Your carts, settings and saves are in `/dev_hdd0/pico8/` and stay where they are.\n\n**What's new**\n- **Celeste Classic 2 works.** The terrain wasn't drawn, its pause menu was invisible, and it jumped back to the cart menu when you fell into the cave. These were bugs in how FAKE-08 stores PICO-8 memory on the PS3's CPU and in its Lua `_ENV` handling, so other games may be fixed too.\n- **Games run at the right speed on a real PS3.** Games made for 30 frames a second now get the full 1/30 s per frame, as in PICO-8. Before, a heavy level could drop to 40 fps and the whole game ran slower (Celeste Classic 2's glacier level did). Games that run their own loop with `flip()` used to run twice as fast; now they run at normal speed.\n- **Two or more players:** each controller you connect is the next player.\n- **Settings menu** (pause menu > \"exit to settings\"):\n  - CRT filter on/off (R3 still works too)\n  - screen width and height, 70% to 100%, for TVs that cut off the edges\n  - mouse cursor speed\n  - FPS counter, which shows frames per second and how busy the PS3 is\n- **If a game crashes**, FAKE-08 goes back to the cart menu and shows the error. It's also written to the log in `/dev_hdd0/pico8/`.\n- Pause fixes: games that handle the pause button themselves, like picohot, now work as they do in PICO-8, and the pause menu always shows up.\n- Smaller fixes: `tonum()` with hex strings, multicart loading, `poke2`/`poke4` with several values, `peek2`/`peek4` with a count.\n\nTested on a real PS3 (HEN 4.91) and in RPCS3 with Celeste, Celeste Classic 2, picohot, a FNAF fan game and more.\n\nInstall steps and controls: [README](https://github.com/h2ug/fake-08-ps3#readme)\n\nThe XMB icon and background are PICO-8 artwork I don't own; I'll take them down on request. FAKE-08 is not affiliated with Lexaloffle Games. Based on [FAKE-08](https://github.com/jtothebell/fake-08) by jtothebell (MIT). Made with help from Claude.\n",
    "downloads": 21
+  }
+ },
+ "cclesteps3": {
+  "stamp": "857167241:14099376:2026-12-09T20:41:30Z",
+  "size": 14099376,
+  "sha256": "e6c0bfb5033f0926845392a54a9e495c09eee41a364a3ee864eb3ea843af55c8",
+  "titleId": "CCLE00001",
+  "appVer": "01.00",
+  "title": "Celeste Classic",
+  "accent": "FF8361",
+  "release": {
+   "url": "https://github.com/darekus/cclesteps3/releases/download/v1.2.1/celeste-classic-ps3.pkg",
+   "tag": "v1.2.1",
+   "date": "2026-12-09",
+   "notes": "Novo visual para o capítulo dois! Agora em HD!\r\nNew look for chapter two! Now in HD!\r\n",
+   "downloads": 814
+  }
+ },
+ "crispy-doom": {
+  "stamp": "793941826:6000512:2026-11-26T02:01:59Z",
+  "size": 6000512,
+  "sha256": "a62b830211af50145cb93ee29d869f6f333b8a72cfdca8ef2742a0317071037f",
+  "titleId": "CRISPDOOM",
+  "appVer": "01.00",
+  "title": "Crispy Doom",
+  "accent": "D89045",
+  "release": {
+   "url": "https://github.com/stingziz0u/crispycell/releases/download/1.6/CrispyDoom-1.6.pkg",
+   "tag": "1.6",
+   "date": "2026-11-26",
+   "notes": "Music packs: recorded soundtracks (such as the SC-55 packs of [sc55.duke4.net](https://sc55.duke4.net/)) play instead of the MIDI. They go in the game's USRDIR/music-packs/ (made by the PKG) or in /dev_hdd0/data/crispycell/music/ (shared by the four games). Each pack can be in a folder of its own (doom1/, doom2/...).\r\nEach song is found by its original MIDI (the pack's .cfg, its file name, or the song's name inside the file name). A song no pack has plays as MIDI, so a Doom II level with only the Doom pack still has music.\r\nOgg Vorbis, MP3 and FLAC, with loop tags (LOOP_START/LOOP_END, LOOPSTART/LOOPLENGTH).\r\nOptions > Crispness > Audible > Music now goes OPL > each SoundFont > PACK + OPL / PACK + SoundFont, switchable while playing. The songs the pack lacks play on the synth chosen before it.\r\nThe log shows the memory in use after each SoundFont or song (mem) and what the packs have (musicpack).",
+   "downloads": 471
+  }
+ },
+ "fallout-ce": {
+  "stamp": "501725947:1218288:2026-08-04T19:27:25Z",
+  "size": 1218288,
+  "sha256": "1ecd40184028e4659afa9f4af1840a081c63b45afcf06120a3c129132c3cb1c7",
+  "titleId": "FALL1CE00",
+  "appVer": "01.00",
+  "title": "Fallout 1 (CE Port)",
+  "accent": "D84636",
+  "release": {
+   "url": "https://github.com/akinozgen/fallout1-ce-ps3/releases/download/v0.1.0/fallout1-ce-ps3-hen.pkg",
+   "tag": "v0.1.0",
+   "date": "2026-08-04",
+   "notes": "# Fallout 1 (CE Port) for PlayStation 3\r\n\r\nNative PS3 homebrew port of Fallout 1, built on\r\n[Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce).\r\nNo CFW required — PS3HEN is enough. Also runs under RPCS3.\r\n\r\n**These packages contain no game data.** You need a legal copy of Fallout 1\r\n(GOG / Steam / Epic) and must copy its files onto the console after installing.\r\n\r\n## Files\r\n\r\n| File | Target |\r\n|------|--------|\r\n| `fallout1-ce-ps3-hen.pkg` | Real PS3 (PS3HEN) |\r\n| `fallout1-ce-ps3-rpcs3.pkg` | RPCS3 emulator |\r\n\r\nVerify downloads against `SHA256SUMS.txt`.\r\n\r\n## Installing\r\n\r\n**Real console (PS3HEN):**\r\n\r\n1. Copy `fallout1-ce-ps3-hen.pkg` to the root of a FAT32 USB drive.\r\n2. On the console, open Package Installer and install it.\r\n3. Copy your game files (see below), then launch **Fallout 1 (CE Port)**.\r\n\r\n**RPCS3:**\r\n\r\n1. `File → Install Packages`, select `fallout1-ce-ps3-rpcs3.pkg`.\r\n2. Copy your game files into RPCS3's virtual drive at the same path, then boot\r\n   the title.\r\n\r\n## Game data\r\n\r\nCopy these from the root of your PC installation of Fallout 1 into:\r\n\r\n```\r\n/dev_hdd0/game/FALL1CE00/USRDIR/\r\n    ├── MASTER.DAT\r\n    ├── CRITTER.DAT\r\n    ├── DATA/\r\n    └── fallout.cfg      (optional)\r\n```\r\n\r\nOn a real console use FTP or a USB drive; under RPCS3 copy directly into its\r\n`dev_hdd0` folder. Filename case does not matter. Saves are written to\r\n`DATA/SAVEGAME/` in the same directory.\r\n\r\nIf the game starts and exits immediately, the data is not in this directory.\r\n\r\n## Controls\r\n\r\n| Input | Action |\r\n|-------|--------|\r\n| Left stick | Cursor |\r\n| Right stick | Scroll map |\r\n| ✕ | Left click (action / move) |\r\n| ○ | Right click (cycle cursor mode) |\r\n| R2 (hold) | 3× cursor speed |\r\n| R1 | Cycle weapon mode |\r\n| L1 | Swap active hand |\r\n| L2 | End turn (combat) |\r\n| Square | Inventory |\r\n| Triangle | Character screen |\r\n| D-pad ↑ / ↓ | PIP-Boy / Skilldex |\r\n| D-pad ← / → | Enter combat / End combat |\r\n| Start / Select | Game menu / Automap |\r\n\r\nText fields (character name, save description, the \"Tell me about\" dialogue\r\nfield) open the PS3 on-screen keyboard automatically, pre-filled with the\r\ncurrent value. A USB keyboard and mouse also work if you prefer.\r\n\r\n## Notes\r\n\r\n- Renders at the game's native 640×480; the hi-res patch is not supported.\r\n- Movies, audio, speech and saves all work.\r\n- Under RPCS3, keep the log level low (`Log` → Fatal/Success) for long sessions.\r\n",
+   "downloads": 166
+  }
+ },
+ "fbneo-rl": {
+  "stamp": "35951429:488200480:2021-04-28T06:19:35Z",
+  "size": 488200480,
+  "sha256": "cc97680da14c85b8452e0236410510fe7275f6a5fe6b0444feecfac31425ee4f",
+  "titleId": "FBNE00123",
+  "appVer": "02.30",
+  "title": "FB NEO RL Plus",
+  "accent": "D87636",
+  "release": {
+   "url": "https://github.com/crystalct/FBNeoRLPlus/releases/download/v2.30/FBNeoRLPlus.New_v2.30_2021-04-27.pkg",
+   "tag": "v2.30",
+   "date": "2021-04-28",
+   "notes": "",
+   "downloads": 22583
+  }
+ },
+ "nblood": {
+  "stamp": "842412920:4516848:2026-12-06T20:20:05Z",
+  "size": 4516848,
+  "sha256": "83459daec1e30b486e4ba94f857342e1fc3089e511f048fec7b31307c64241b5",
+  "titleId": "NBLOODPS3",
+  "appVer": "01.00",
+  "title": "NBlood",
+  "accent": "D83D36",
+  "release": {
+   "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/nblood-ps3-1.1.2.pkg",
+   "tag": "1.1.2",
+   "date": "2026-12-06",
+   "notes": "Suckin' Grits on Route 66 loads again\r\n\r\n-Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in addons/route66. now an add-on's or a mod's own folder always comes first, and USRDIR last. all four games.\r\n-Route 66's files no longer need to be renamed: with GAME66.CON in addons/route66 the launcher uses it as the script, and TILESA66.ART / TILESB66.ART are read in place of TILES009.ART / TILES023.ART. the renamed way (its own GAME.CON, TILES009.ART, TILES023.ART) still works. its maps go in addons/route66/ROUTE66/.",
+   "downloads": 316
+  }
+ },
+ "ps3xhumed": {
+  "stamp": "842412974:3409248:2026-12-06T20:20:05Z",
+  "size": 3409248,
+  "sha256": "d85ac57eeb4a64869409d10c37a0c01ab74e938f6b3d076540a444dd308347f9",
+  "titleId": "PS3XHUMED",
+  "appVer": "01.00",
+  "title": "PowerSlave Exhumed",
+  "accent": "D88E36",
+  "release": {
+   "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/ps3xhumed-1.1.2.pkg",
+   "tag": "1.1.2",
+   "date": "2026-12-06",
+   "notes": "Suckin' Grits on Route 66 loads again\r\n\r\n-Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in addons/route66. now an add-on's or a mod's own folder always comes first, and USRDIR last. all four games.\r\n-Route 66's files no longer need to be renamed: with GAME66.CON in addons/route66 the launcher uses it as the script, and TILESA66.ART / TILESB66.ART are read in place of TILES009.ART / TILES023.ART. the renamed way (its own GAME.CON, TILES009.ART, TILES023.ART) still works. its maps go in addons/route66/ROUTE66/.",
+   "downloads": 155
+  }
+ },
+ "redneck-rampage": {
+  "stamp": "842412783:4670864:2026-12-06T20:20:05Z",
+  "size": 4670864,
+  "sha256": "9cbbe77a40963ab73cfef592fc960551315da754132f33609dca0fe1811ee827",
+  "titleId": "REDNECKRM",
+  "appVer": "01.00",
+  "title": "Redneck Rampage",
+  "accent": "D88636",
+  "release": {
+   "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/redneck-ps3-1.1.2.pkg",
+   "tag": "1.1.2",
+   "date": "2026-12-06",
+   "notes": "Suckin' Grits on Route 66 loads again\r\n\r\n-Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in addons/route66. now an add-on's or a mod's own folder always comes first, and USRDIR last. all four games.\r\n-Route 66's files no longer need to be renamed: with GAME66.CON in addons/route66 the launcher uses it as the script, and TILESA66.ART / TILESB66.ART are read in place of TILES009.ART / TILES023.ART. the renamed way (its own GAME.CON, TILES009.ART, TILES023.ART) still works. its maps go in addons/route66/ROUTE66/.",
+   "downloads": 184
+  }
+ },
+ "tyrquake": {
+  "stamp": "685122171:20813600:2026-10-28T13:41:28Z",
+  "size": 20813600,
+  "sha256": "b3881ced94f58381a8d3889d4228fe357e435e405d4ad3c4421cb90fc1e0ae9c",
+  "titleId": "TYRQ00001",
+  "appVer": "01.00",
+  "title": "TyrQuakeCell",
+  "accent": "5376D8",
+  "release": {
+   "url": "https://github.com/stingziz0u/tyrquakecell/releases/download/v1.6.1/TyrQuake.pkg",
+   "tag": "v1.6.1",
+   "date": "2026-10-28",
+   "notes": "Fucked up the log system, now it should be fixed, so your PS3's HDD won't blow up. my bad\r\n\r\nedit: Confirmed to be fixed, thanks to eidosage for pointing this out!",
+   "downloads": 112
   }
  }
 }

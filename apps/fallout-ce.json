@@ -1,0 +1,18 @@
+{
+ "name": "Fallout Community Edition",
+ "author": "akinozgen",
+ "category": "games",
+ "tagline": "The first Fallout, running natively.",
+ "description": "A PS3 port of the Fallout Community Edition engine. You need the game files from your own copy of Fallout.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "rpg",
+  "classic"
+ ],
+ "requires": [],
+ "repo": "akinozgen/fallout1-ce-ps3",
+ "asset": "fallout1-ce-ps3-hen.pkg"
+}

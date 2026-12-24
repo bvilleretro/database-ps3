@@ -243,6 +243,46 @@
    }
   },
   {
+   "id": "cclesteps3",
+   "name": "Celeste Classic",
+   "author": "darekus",
+   "version": "1.2.1",
+   "category": "games",
+   "tagline": "The original PICO-8 climb on PS3.",
+   "description": "A PS3 port of ccleste, the free PICO-8 original by Maddy Thorson and Noel Berry.",
+   "tags": [
+    "platform",
+    "classic"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 13.45,
+   "downloads": 814,
+   "updated": "2026-12-09",
+   "accent": "FF8361",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2.1",
+     "notes": "Novo visual para o capítulo dois! Agora em HD! New look for chapter two! Now in HD!"
+    }
+   ],
+   "media": {
+    "cover": "art/cclesteps3/cover.jpg?v=89a3258b",
+    "banner": "art/cclesteps3/banner.jpg?v=829987f6",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/darekus/cclesteps3/releases/download/v1.2.1/celeste-classic-ps3.pkg",
+    "sha256": "e6c0bfb5033f0926845392a54a9e495c09eee41a364a3ee864eb3ea843af55c8",
+    "titleId": "CCLE00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "cell-8",
    "name": "CELL-8",
    "author": "ryanradder11",
@@ -636,6 +676,46 @@
     "sha256": "3c5ad73ca28e5cdfd24fc2e5ebbbe35b156eae345704993de5863afd09a5def7",
     "titleId": "SPKF00001",
     "appVer": "01.68"
+   }
+  },
+  {
+   "id": "crispy-doom",
+   "name": "Crispy Doom",
+   "author": "stingziz0u",
+   "version": "1.6",
+   "category": "games",
+   "tagline": "Classic Doom with sharper edges.",
+   "description": "A port of Crispy Doom, which keeps the original feel while adding a higher resolution and modern comforts. Bring the data files from your own copy of Doom.",
+   "tags": [
+    "shooter",
+    "source port"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.72,
+   "downloads": 471,
+   "updated": "2026-11-26",
+   "accent": "D89045",
+   "featured": true,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6",
+     "notes": "Music packs: recorded soundtracks (such as the SC-55 packs of sc55.duke4.net) play instead of the MIDI. They go in the game's USRDIR/music-packs/ (made by the… Each song is found by its original MIDI (the pack's .cfg, its file…"
+    }
+   ],
+   "media": {
+    "cover": "art/crispy-doom/cover.jpg?v=1aae4c30",
+    "banner": "art/crispy-doom/banner.jpg?v=5d1b9ed8",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/crispycell/releases/download/1.6/CrispyDoom-1.6.pkg",
+    "sha256": "a62b830211af50145cb93ee29d869f6f333b8a72cfdca8ef2742a0317071037f",
+    "titleId": "CRISPDOOM",
+    "appVer": "01.00"
    }
   },
   {
@@ -1077,6 +1157,86 @@
     "sha256": "126a2e6f5fed7bb0c671bea9eb90a6e7c02b964f4109a9216b4daf25862e614f",
     "titleId": "FAKE00008",
     "appVer": "01.00"
+   }
+  },
+  {
+   "id": "fallout-ce",
+   "name": "Fallout Community Edition",
+   "author": "akinozgen",
+   "version": "0.1.0",
+   "category": "games",
+   "tagline": "The first Fallout, running natively.",
+   "description": "A PS3 port of the Fallout Community Edition engine. You need the game files from your own copy of Fallout.",
+   "tags": [
+    "rpg",
+    "classic"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.16,
+   "downloads": 166,
+   "updated": "2026-08-04",
+   "accent": "D84636",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.0",
+     "notes": "Native PS3 homebrew port of Fallout 1, built on. Fallout Community Edition. No CFW required — PS3HEN is enough. Also runs under RPCS3. These packages contain no game data. You need a legal copy of Fallout 1. (GOG / Steam / Epic)…"
+    }
+   ],
+   "media": {
+    "cover": "art/fallout-ce/cover.jpg?v=b5dd9cb2",
+    "banner": "art/fallout-ce/banner.jpg?v=4aba863b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/akinozgen/fallout1-ce-ps3/releases/download/v0.1.0/fallout1-ce-ps3-hen.pkg",
+    "sha256": "1ecd40184028e4659afa9f4af1840a081c63b45afcf06120a3c129132c3cb1c7",
+    "titleId": "FALL1CE00",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "fbneo-rl",
+   "name": "FBNeo RL Plus",
+   "author": "crystalct",
+   "version": "2.30",
+   "category": "retro",
+   "tagline": "Arcade emulator loader.",
+   "description": "A Final Burn Neo based arcade loader. No games are included.",
+   "tags": [
+    "emulator",
+    "arcade"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 465.58,
+   "downloads": 22583,
+   "updated": "2021-04-28",
+   "accent": "D87636",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.30",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/fbneo-rl/cover.jpg?v=ccf67f03",
+    "banner": "art/fbneo-rl/banner.jpg?v=2bb6e328",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/crystalct/FBNeoRLPlus/releases/download/v2.30/FBNeoRLPlus.New_v2.30_2021-04-27.pkg",
+    "sha256": "cc97680da14c85b8452e0236410510fe7275f6a5fe6b0444feecfac31425ee4f",
+    "titleId": "FBNE00123",
+    "appVer": "02.30"
    }
   },
   {
@@ -2286,6 +2446,47 @@
    }
   },
   {
+   "id": "nblood",
+   "name": "Blood (NBlood)",
+   "author": "stingziz0u",
+   "version": "1.1.2",
+   "category": "games",
+   "tagline": "Blood and Cryptic Passage.",
+   "description": "A native port of NBlood that plays Blood and Cryptic Passage. You need the game files from your own copy.",
+   "tags": [
+    "shooter",
+    "classic",
+    "mature"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.31,
+   "downloads": 316,
+   "updated": "2026-12-06",
+   "accent": "D83D36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.2",
+     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
+    }
+   ],
+   "media": {
+    "cover": "art/nblood/cover.jpg?v=c04f22bb",
+    "banner": "art/nblood/banner.jpg?v=a3ca3e3d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/nblood-ps3-1.1.2.pkg",
+    "sha256": "83459daec1e30b486e4ba94f857342e1fc3089e511f048fec7b31307c64241b5",
+    "titleId": "NBLOODPS3",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "neon-lounge",
    "name": "Neon Lounge",
    "author": "richard1222",
@@ -3245,6 +3446,46 @@
    }
   },
   {
+   "id": "ps3xhumed",
+   "name": "PS3Xhumed",
+   "author": "stingziz0u",
+   "version": "1.1.2",
+   "category": "games",
+   "tagline": "Powerslave, from PCExhumed.",
+   "description": "A native port of PCExhumed, which plays Powerslave. You need the game files from your own copy.",
+   "tags": [
+    "shooter",
+    "classic"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.25,
+   "downloads": 155,
+   "updated": "2026-12-06",
+   "accent": "D88E36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.2",
+     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps3xhumed/cover.jpg?v=1ffdde75",
+    "banner": "art/ps3xhumed/banner.jpg?v=3512c791",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/ps3xhumed-1.1.2.pkg",
+    "sha256": "d85ac57eeb4a64869409d10c37a0c01ab74e938f6b3d076540a444dd308347f9",
+    "titleId": "PS3XHUMED",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "psu-manager",
    "name": "PSU Manager",
    "author": "khant735",
@@ -3484,6 +3725,47 @@
     "sha256": "59157241aed7c38c1c6c9426b1875068a4fdae94b7a8488f3517dd93ad2e776a",
     "titleId": "RCLW00001",
     "appVer": "00.30"
+   }
+  },
+  {
+   "id": "redneck-rampage",
+   "name": "Redneck Rampage",
+   "author": "stingziz0u",
+   "version": "1.1.2",
+   "category": "games",
+   "tagline": "Redneck Rampage on the NBlood source tree.",
+   "description": "Plays Redneck Rampage and its add-on. You need the game files from your own copy.",
+   "tags": [
+    "shooter",
+    "classic",
+    "mature"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.45,
+   "downloads": 184,
+   "updated": "2026-12-06",
+   "accent": "D88636",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.2",
+     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
+    }
+   ],
+   "media": {
+    "cover": "art/redneck-rampage/cover.jpg?v=584ce743",
+    "banner": "art/redneck-rampage/banner.jpg?v=bc358179",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/redneck-ps3-1.1.2.pkg",
+    "sha256": "9cbbe77a40963ab73cfef592fc960551315da754132f33609dca0fe1811ee827",
+    "titleId": "REDNECKRM",
+    "appVer": "01.00"
    }
   },
   {
@@ -3939,7 +4221,7 @@
     "HEN"
    ],
    "sizeMB": 2.53,
-   "downloads": 44,
+   "downloads": 45,
    "updated": "2026-12-24",
    "accent": "D84236",
    "featured": false,
@@ -4239,6 +4521,46 @@
     "url": "https://github.com/romangarms/UltimateTicTacToePS3/releases/download/v1.6.0/XXYYYY-TEST11111_00-XXXXXXXXXXXXXXXX.pkg",
     "sha256": "3b027e0d61865b39a807fb68731664654b31ae00b35c3496f8af27dfc0fcde94",
     "titleId": "TEST11111",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "tyrquake",
+   "name": "TyrQuake",
+   "author": "stingziz0u",
+   "version": "1.6.1",
+   "category": "games",
+   "tagline": "The original Quake, running natively.",
+   "description": "A native PS3 port of TyrQuake, a maintained branch of the Quake source release. See the project page for which game files it needs.",
+   "tags": [
+    "shooter",
+    "quake"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 19.85,
+   "downloads": 112,
+   "updated": "2026-10-28",
+   "accent": "5376D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6.1",
+     "notes": "Fucked up the log system, now it should be fixed, so your PS3's HDD won't blow up. my bad. edit: Confirmed to be fixed, thanks to eidosage for pointing this out!"
+    }
+   ],
+   "media": {
+    "cover": "art/tyrquake/cover.jpg?v=ad9f1c8f",
+    "banner": "art/tyrquake/banner.jpg?v=75edd481",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/tyrquakecell/releases/download/v1.6.1/TyrQuake.pkg",
+    "sha256": "b3881ced94f58381a8d3889d4228fe357e435e405d4ad3c4421cb90fc1e0ae9c",
+    "titleId": "TYRQ00001",
     "appVer": "01.00"
    }
   },

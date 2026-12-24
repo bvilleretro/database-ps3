@@ -1,0 +1,18 @@
+{
+ "name": "FBNeo RL Plus",
+ "author": "crystalct",
+ "category": "retro",
+ "tagline": "Arcade emulator loader.",
+ "description": "A Final Burn Neo based arcade loader. No games are included.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator",
+  "arcade"
+ ],
+ "requires": [],
+ "repo": "crystalct/FBNeoRLPlus",
+ "asset": "FBNeoRLPlus.New_v**.pkg"
+}

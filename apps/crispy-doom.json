@@ -1,0 +1,19 @@
+{
+ "name": "Crispy Doom",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "Classic Doom with sharper edges.",
+ "description": "A port of Crispy Doom, which keeps the original feel while adding a higher resolution and modern comforts. Bring the data files from your own copy of Doom.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "source port"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/crispycell",
+ "asset": "CrispyDoom-*.pkg",
+ "featured": true
+}

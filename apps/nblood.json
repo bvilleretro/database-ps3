@@ -1,0 +1,19 @@
+{
+ "name": "Blood (NBlood)",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "Blood and Cryptic Passage.",
+ "description": "A native port of NBlood that plays Blood and Cryptic Passage. You need the game files from your own copy.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "classic",
+  "mature"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/nblood-ps3",
+ "asset": "nblood-ps3-*.pkg"
+}
