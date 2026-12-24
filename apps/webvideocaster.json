@@ -1,0 +1,19 @@
+{
+ "name": "Web Video Caster Receiver",
+ "author": "opassoca",
+ "category": "tools",
+ "tagline": "Cast videos from your phone to the PS3.",
+ "description": "An unofficial DLNA receiver that makes the PS3 appear as a cast target in Web Video Caster.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "cast",
+  "dlna",
+  "video"
+ ],
+ "requires": [],
+ "repo": "opassoca/webvideocaster-ps3",
+ "asset": "WebVideoCasterReceiver-*.pkg"
+}

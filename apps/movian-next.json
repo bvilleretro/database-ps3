@@ -1,0 +1,19 @@
+{
+ "name": "Movian Next",
+ "author": "Cruslan",
+ "category": "tools",
+ "tagline": "A modernised Movian media centre.",
+ "description": "A rebuild of the Movian (formerly Showtime) media player for the PS3, rebuilt on the current PSL1GHT toolchain.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "media",
+  "video",
+  "player"
+ ],
+ "requires": [],
+ "repo": "Cruslan/PS3-Movian-Next",
+ "asset": "movian-next-*.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "DualShock Tester",
+ "author": "adlak00",
+ "category": "tools",
+ "tagline": "Test a controller the way games see it.",
+ "description": "Shows buttons, sticks, triggers and motion sensors, and runs both rumble motors.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "controller",
+  "diagnostics"
+ ],
+ "requires": [],
+ "repo": "adlak00/dualshock-tester",
+ "asset": "dualshock-tester.pkg"
+}

@@ -1,0 +1,19 @@
+{
+ "name": "PS3Stream",
+ "author": "Aaron-Sauter",
+ "category": "tools",
+ "tagline": "Play PC games from the sofa.",
+ "description": "The PC sends video and audio to the PS3, and the DualShock 3 controls the PC as an Xbox controller. Needs the companion program on the PC.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "streaming",
+  "pc",
+  "games"
+ ],
+ "requires": [],
+ "repo": "Aaron-Sauter/ps3stream",
+ "asset": "PS3Stream.pkg"
+}

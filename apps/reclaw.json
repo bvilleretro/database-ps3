@@ -1,0 +1,18 @@
+{
+ "name": "ReClaw",
+ "author": "eHerbaciarz",
+ "category": "games",
+ "tagline": "Play Captain Claw from your own copy.",
+ "description": "An unofficial engine for the 1997 platform game Claw. It contains no game data: you need CLAW.REZ from your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "platform",
+  "classic"
+ ],
+ "requires": [],
+ "repo": "eHerbaciarz/reclaw-engine",
+ "asset": "reclaw-ps3-hen.pkg"
+}

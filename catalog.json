@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "name": "BVille Retro",
+ "name": "BvilleRetro",
  "packages": [
   {
    "id": "apollo-save-tool",
@@ -20,7 +20,7 @@
     "HEN"
    ],
    "sizeMB": 5.97,
-   "downloads": 2350246,
+   "downloads": 2350998,
    "updated": "2026-10-17",
    "accent": "36D8A1",
    "featured": true,
@@ -44,6 +44,46 @@
    }
   },
   {
+   "id": "cell-8",
+   "name": "CELL-8",
+   "author": "ryanradder11",
+   "version": "1.2.0",
+   "category": "retro",
+   "tagline": "A small CHIP-8 emulator.",
+   "description": "A CHIP-8 emulator with a ROM menu that scans the hard drive and USB drives.",
+   "tags": [
+    "chip8",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.16,
+   "downloads": 57,
+   "updated": "2026-09-13",
+   "accent": "B0D88F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2.0",
+     "notes": "Feat: Added simple vertex shaders for drawing the 64x32 screen only one color and simple shaders as of now. Added a 4 frame buffer and 3 frame fade-out for…"
+    }
+   ],
+   "media": {
+    "cover": "art/cell-8/cover.jpg?v=282efa45",
+    "banner": "art/cell-8/banner.jpg?v=74d38fc3",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/ryanradder11/CELL-8/releases/download/v1.2.0/Cell-8.pkg",
+    "sha256": "6ceffe2d7814cc9e6b1844b5fe7e12bd36481ebdfc7f4c7cd8eff109348b73e2",
+    "titleId": "CELL80001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "chiaki-ng",
    "name": "chiaki-ng",
    "author": "ThoraldM",
@@ -60,7 +100,7 @@
     "CFW"
    ],
    "sizeMB": 1.02,
-   "downloads": 199,
+   "downloads": 203,
    "updated": "2026-11-17",
    "accent": "7B9CD8",
    "featured": false,
@@ -84,6 +124,46 @@
    }
   },
   {
+   "id": "coverflowpro",
+   "name": "Cover Flow Pro",
+   "author": "Swaggheavyy",
+   "version": "1.6.8",
+   "category": "tools",
+   "tagline": "Your games on a 3D shelf of covers.",
+   "description": "A launcher that shows your PS1, PS2 and PS3 games as covers and cases.",
+   "tags": [
+    "launcher",
+    "covers"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.93,
+   "downloads": 3,
+   "updated": "2026-12-07",
+   "accent": "5173D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6.8",
+     "notes": "Cover Flow Pro 1.6.8: your PS1, PS2 and PS3 games on a 3D shelf of real covers and cases, right on your PS3. Now at 60 fps, even in the busiest views. Download coverflowpro.pkg below. Copy it to the root of a FAT32 USB stick and…"
+    }
+   ],
+   "media": {
+    "cover": "art/coverflowpro/cover.jpg?v=e46403ca",
+    "banner": "art/coverflowpro/banner.jpg?v=766b410f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Swaggheavyy/CoverFlowPro/releases/download/v1.6.8/coverflowpro.pkg",
+    "sha256": "3c5ad73ca28e5cdfd24fc2e5ebbbe35b156eae345704993de5863afd09a5def7",
+    "titleId": "SPKF00001",
+    "appVer": "01.68"
+   }
+  },
+  {
    "id": "crispy-doom",
    "name": "Crispy Doom",
    "author": "stingziz0u",
@@ -100,7 +180,7 @@
     "HEN"
    ],
    "sizeMB": 5.72,
-   "downloads": 459,
+   "downloads": 467,
    "updated": "2026-11-26",
    "accent": "D89045",
    "featured": true,
@@ -124,6 +204,46 @@
    }
   },
   {
+   "id": "dualshock-tester",
+   "name": "DualShock Tester",
+   "author": "adlak00",
+   "version": "1.1",
+   "category": "tools",
+   "tagline": "Test a controller the way games see it.",
+   "description": "Shows buttons, sticks, triggers and motion sensors, and runs both rumble motors.",
+   "tags": [
+    "controller",
+    "diagnostics"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.16,
+   "downloads": 5,
+   "updated": "2026-12-21",
+   "accent": "97D8AF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "Szkic pada na ekranie i poprawki. / On-screen controller sketch and fixes. Nowe. Szkic DualShocka 3: wciśnięte przyciski podświetlają się w swoim miejscu, L2/R2 wypełniają się zależnie od nacisku, a gałki przesuwają się razem z…"
+    }
+   ],
+   "media": {
+    "cover": "art/dualshock-tester/cover.jpg?v=ee45efe0",
+    "banner": "art/dualshock-tester/banner.jpg?v=9471349b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/adlak00/dualshock-tester/releases/download/v1.1/dualshock-tester.pkg",
+    "sha256": "5187224f4cec10492c9e051cb5af2d9a45b73899254caa4e13e119c994f80646",
+    "titleId": "PADT00001",
+    "appVer": "01.01"
+   }
+  },
+  {
    "id": "ecellwolf",
    "name": "ECellWolf",
    "author": "stingziz0u",
@@ -140,7 +260,7 @@
     "HEN"
    ],
    "sizeMB": 2.36,
-   "downloads": 156,
+   "downloads": 160,
    "updated": "2026-12-06",
    "accent": "3636D8",
    "featured": false,
@@ -180,7 +300,7 @@
     "HEN"
    ],
    "sizeMB": 4.07,
-   "downloads": 175,
+   "downloads": 182,
    "updated": "2026-11-29",
    "accent": "3A8BE8",
    "featured": false,
@@ -204,6 +324,330 @@
    }
   },
   {
+   "id": "extreme-tux-racer",
+   "name": "Extreme Tux Racer",
+   "author": "tpolasek",
+   "version": "1.1.0",
+   "category": "games",
+   "tagline": "Race a penguin down snowy slopes.",
+   "description": "A PS3 port of the open-source downhill racer Extreme Tux Racer 0.8.4, with simplified menus.",
+   "tags": [
+    "racing",
+    "penguin"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 42.71,
+   "downloads": 206,
+   "updated": "2026-10-17",
+   "accent": "FF8C3F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.0",
+     "notes": "Second release. PKG for jailbroken PS3 (Title ID EXTR00001) — installs right over 1.0.0. Highlights since 1.0.0 — a major RSX renderer performance pass plus gameplay fixes:. Batched RSX command submissions and batched compatible…"
+    }
+   ],
+   "media": {
+    "cover": "art/extreme-tux-racer/cover.jpg?v=fc0a4659",
+    "banner": "art/extreme-tux-racer/banner.jpg?v=473ef6a4",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/tpolasek/extreme_tux_racer_ps3/releases/download/1.1.0/etr.pkg",
+    "sha256": "1c6bb61e8a351d7fd290b7622f6f46517d0fc25d4c92ae14bc7810cb73c275c8",
+    "titleId": "EXTR00001",
+    "appVer": "01.10"
+   }
+  },
+  {
+   "id": "fallout-ce",
+   "name": "Fallout Community Edition",
+   "author": "akinozgen",
+   "version": "0.1.0",
+   "category": "games",
+   "tagline": "The first Fallout, running natively.",
+   "description": "A PS3 port of the Fallout Community Edition engine. You need the game files from your own copy of Fallout.",
+   "tags": [
+    "rpg",
+    "classic"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.16,
+   "downloads": 160,
+   "updated": "2026-08-04",
+   "accent": "D84636",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.0",
+     "notes": "Native PS3 homebrew port of Fallout 1, built on. Fallout Community Edition. No CFW required — PS3HEN is enough. Also runs under RPCS3. These packages contain no game data. You need a legal copy of Fallout 1. (GOG / Steam / Epic)…"
+    }
+   ],
+   "media": {
+    "cover": "art/fallout-ce/cover.jpg?v=b5dd9cb2",
+    "banner": "art/fallout-ce/banner.jpg?v=4aba863b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/akinozgen/fallout1-ce-ps3/releases/download/v0.1.0/fallout1-ce-ps3-hen.pkg",
+    "sha256": "1ecd40184028e4659afa9f4af1840a081c63b45afcf06120a3c129132c3cb1c7",
+    "titleId": "FALL1CE00",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "fenix-send",
+   "name": "Fenix Send to PS",
+   "author": "rhntn",
+   "version": "01.13",
+   "category": "tools",
+   "tagline": "Send files to the PS3 from a browser.",
+   "description": "Scan a QR code or open an address on your phone or computer and send files to the console over your local network.",
+   "tags": [
+    "transfer",
+    "files",
+    "network"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 6.58,
+   "downloads": 34,
+   "updated": "2026-12-16",
+   "accent": "FD843F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "01.13",
+     "notes": "webMAN MOD Full etkinse tarayıcıdan PKG ve ISO dosyaları için kur ve diski tak seçeneklerini kullanabilirsiniz. If webMAN MOD Full is enabled, you can use the \"install\" and \"mount disc\" options for PKG and ISO files via your web…"
+    }
+   ],
+   "media": {
+    "cover": "art/fenix-send/cover.jpg?v=c068b1d7",
+    "banner": "art/fenix-send/banner.jpg?v=307a117d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/rhntn/FenixSendToPS/releases/download/01.13/Fenix-Send-to-PS-PS3-01.13.pkg",
+    "sha256": "f9475cbeac211eb75bd6cd754de7216e92d0fad95212eb6f0bd946906967984c",
+    "titleId": "PSDROP001",
+    "appVer": "01.13"
+   }
+  },
+  {
+   "id": "gr33n",
+   "name": "GR33N",
+   "author": "actuallyniaxx",
+   "version": "1.1.0",
+   "category": "tools",
+   "tagline": "Xbox Cloud Gaming client.",
+   "description": "A standalone open-source client for Xbox Cloud Gaming. Needs an Xbox account with a subscription that includes cloud play.",
+   "tags": [
+    "streaming",
+    "cloud"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.03,
+   "downloads": 5951,
+   "updated": "2026-10-13",
+   "accent": "61E138",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1.0",
+     "notes": "GR33N 1.1.0. Five interface languages, and a top bar that tells you the truth. New: five languages. GR33N now speaks Spanish, English, French, Italian and Brazilian. Portuguese . Change it in Settings → Language ; the list shows…"
+    }
+   ],
+   "media": {
+    "cover": "art/gr33n/cover.jpg?v=8cae4241",
+    "banner": "art/gr33n/banner.jpg?v=77681807",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/actuallyniaxx/GR33N/releases/download/v1.1.0/gr33n.pkg",
+    "sha256": "6c99c4621b69a6c41903e53bdf59b8b653d0b34a818e141b1151f1917d039383",
+    "titleId": "GR33N0PS3",
+    "appVer": "01.01"
+   }
+  },
+  {
+   "id": "grid-siege",
+   "name": "Grid Siege",
+   "author": "daedra000",
+   "version": "2.7.2",
+   "category": "games",
+   "tagline": "Top-down zombie survival with co-op and versus.",
+   "description": "Survive growing waves with combos that unlock weapons, plus barrels, barricades and mines. Solo, co-op and split-screen versus, with original art and arenas.",
+   "tags": [
+    "survival",
+    "coop"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 28.95,
+   "downloads": 11,
+   "updated": "2026-11-04",
+   "accent": "D8A461",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.7.2",
+     "notes": "Bug Fix: Screenshotting via HEN/CFW no longer causes freeze. Improved initial game load times by prerendering audio. New Skins and slight update to skins: Including Night Ops, Butcher, and Survivalist."
+    }
+   ],
+   "media": {
+    "cover": "art/grid-siege/cover.jpg?v=1c163e06",
+    "banner": "art/grid-siege/banner.jpg?v=b7b9442c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/daedra000/gridsiege-ps3/releases/download/v2.7.2/gridsiege.v2.7.2.pkg",
+    "sha256": "fecdadbd58f398d228b2e3244ce4e82c380a26558ecdffc241ec1035ed4acc4c",
+    "titleId": "GSIG00001",
+    "appVer": "02.72"
+   }
+  },
+  {
+   "id": "hexahedron",
+   "name": "Hexahedron",
+   "author": "markxma1",
+   "version": "0.1",
+   "category": "games",
+   "tagline": "A 3D dice-rolling puzzle game.",
+   "description": "Dice fall into a well; roll one face with every move and clear groups of matching numbers. Inspired by the PSP homebrew Hexaxis XXI.",
+   "tags": [
+    "puzzle",
+    "dice"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.83,
+   "downloads": 114,
+   "updated": "2026-10-28",
+   "accent": "D83F50",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1",
+     "notes": "Full Changelog:."
+    }
+   ],
+   "media": {
+    "cover": "art/hexahedron/cover.jpg?v=cb4cd59d",
+    "banner": "art/hexahedron/banner.jpg?v=0f86c5b5",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/markxma1/hexahedron/releases/download/v0.1/HEXAHEDRON-ps3.pkg",
+    "sha256": "decb316684fe9388915f51e4a956f953172e900512f0e186861f07b525cf74a4",
+    "titleId": "HEXA00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "hometidy",
+   "name": "HomeTidy",
+   "author": "orenatobr",
+   "version": "1.4.0",
+   "category": "tools",
+   "tagline": "Sort and tidy the webMAN game list.",
+   "description": "Sorts the webMAN game list, marks finished games on their covers and updates covers.",
+   "tags": [
+    "webman",
+    "covers",
+    "organise"
+   ],
+   "compat": [
+    "CFW"
+   ],
+   "sizeMB": 1.46,
+   "downloads": 321,
+   "updated": "2026-12-07",
+   "accent": "36D877",
+   "featured": false,
+   "requires": [
+    "webman-mod"
+   ],
+   "changelog": [
+    {
+     "v": "1.4.0",
+     "notes": "New: games on an NTFS external drive can be sorted, marked as completed and given covers. Before this version the app never saw them: it looked in /devusb00x… Before using it, tick /devntfs in webMAN setup and refresh the game…"
+    }
+   ],
+   "media": {
+    "cover": "art/hometidy/cover.jpg?v=603f85b9",
+    "banner": "art/hometidy/banner.jpg?v=08eb093f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/orenatobr/hometidy-ps3/releases/download/v1.4.0/hometidy_ps3_v1.4.0.pkg",
+    "sha256": "bc17f02e78b3879ad569c1a9d92684de24d029022ffc273263c144cd4304e253",
+    "titleId": "HTDY00001",
+    "appVer": "01.40"
+   }
+  },
+  {
+   "id": "ioquake3",
+   "name": "ioQuake3",
+   "author": "Mayo1970",
+   "version": "2.1",
+   "category": "games",
+   "tagline": "Quake III Arena on the PS3.",
+   "description": "A port of ioQuake3 with bots, online and LAN play, rumble and USB keyboard and mouse support. Game files are not included: you need your own copy of Quake III Arena.",
+   "tags": [
+    "shooter",
+    "quake",
+    "online"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.38,
+   "downloads": 509,
+   "updated": "2026-12-23",
+   "accent": "D84F44",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.1",
+     "notes": "Quake 3 Classic is now the Dreamcast version of the game, with its own menus, maps, music and movies. It plays online with Dreamcast consoles. Quake 3 Classic has split screen for up to 4 controllers in local matches. Aim assist…"
+    }
+   ],
+   "media": {
+    "cover": "art/ioquake3/cover.jpg?v=1551ab86",
+    "banner": "art/ioquake3/banner.jpg?v=51c8d968",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Mayo1970/IoQuake3-PS3/releases/download/2.1/ioquake3_ps3.pkg",
+    "sha256": "ece906a9b6cfe767ce6e617440f814d715641f4d3bd89189b3c5598d1cc9b16f",
+    "titleId": "IOQ3PS300",
+    "appVer": "02.10"
+   }
+  },
+  {
    "id": "iortcw",
    "name": "ioRTCW",
    "author": "stingziz0u",
@@ -220,7 +664,7 @@
     "HEN"
    ],
    "sizeMB": 1.72,
-   "downloads": 296,
+   "downloads": 301,
    "updated": "2026-11-19",
    "accent": "D83B36",
    "featured": false,
@@ -244,6 +688,47 @@
    }
   },
   {
+   "id": "irisman",
+   "name": "IRISMAN",
+   "author": "aldostools",
+   "version": "4.91",
+   "category": "tools",
+   "tagline": "Backup manager and file tool.",
+   "description": "A fork of Iris Manager by aldostools for managing backups of your own games, with file management and support for many custom firmware versions.",
+   "tags": [
+    "manager",
+    "files",
+    "backup"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 24.35,
+   "downloads": 632564,
+   "updated": "2024-02-27",
+   "accent": "3693D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "4.91",
+     "notes": "Support for CFW/HFW 4.91. Includes latest Mamba 8.4 (20230307) with support for 4.91 PEX. Updated exFAT Manager 0.12. Includes deank's Movian M7 7.0.2. If you like IRISMAN, then feel free to contribute with a small donation , I'd…"
+    }
+   ],
+   "media": {
+    "cover": "art/irisman/cover.jpg?v=e1420404",
+    "banner": "art/irisman/banner.jpg?v=73a926e2",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/aldostools/IRISMAN/releases/download/4.91/IRISMAN_4.91.pkg",
+    "sha256": "8569d8461ca20cf35e8752ea94648d2cafc5182b18f8f71f5f4f3d90d9e538b8",
+    "titleId": "IRISMAN00",
+    "appVer": "04.91"
+   }
+  },
+  {
    "id": "jellyfin-ps3",
    "name": "Jellyfin for PS3",
    "author": "jw-notes",
@@ -259,7 +744,7 @@
     "CFW"
    ],
    "sizeMB": 5.32,
-   "downloads": 865,
+   "downloads": 877,
    "updated": "2026-12-17",
    "accent": "50A4D8",
    "featured": true,
@@ -283,6 +768,248 @@
    }
   },
   {
+   "id": "lbp-patcher",
+   "name": "LittleBigPatcher",
+   "author": "LittleBigPatcherTeam",
+   "version": "4.000",
+   "category": "tools",
+   "tagline": "Point LittleBigPlanet at custom servers.",
+   "description": "Patches your LittleBigPlanet games to connect to community servers, directly on the console.",
+   "tags": [
+    "littlebigplanet",
+    "online"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.16,
+   "downloads": 7152,
+   "updated": "2026-01-04",
+   "accent": "FF583F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "4.000",
+     "notes": "Added LBPOnline URL to the default URLs. As well as a lot of other new features (check commit logs from Dec 13, 2025)."
+    }
+   ],
+   "media": {
+    "cover": "art/lbp-patcher/cover.jpg?v=13efecdb",
+    "banner": "art/lbp-patcher/banner.jpg?v=a308bbac",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew/releases/download/v4.000/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew.pkg",
+    "sha256": "275d38dc8bf635df421ffb3a42b7726fc3ed08d05589d7ab883496a5cdfe62a0",
+    "titleId": "LBPCSPPHB",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "moonlight",
+   "name": "Moonlight",
+   "author": "v9hotend",
+   "version": "0.1.0",
+   "category": "tools",
+   "tagline": "Stream PC games to your PS3.",
+   "description": "An unofficial Moonlight client that plays games from a PC running Sunshine, with hardware video decoding and up to four controllers.",
+   "tags": [
+    "streaming",
+    "pc",
+    "games"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.01,
+   "downloads": 5,
+   "updated": "2026-12-14",
+   "accent": "5173D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.0",
+     "notes": "First public release of Moonlight PS3: an unofficial Moonlight client that streams games from a PC running Sunshine to a PlayStation 3. Video: H.264 decoded by the PS3's hardware decoder, up to 1080p60 (720p and 30 fps available…"
+    }
+   ],
+   "media": {
+    "cover": "art/moonlight/cover.jpg?v=52e974b3",
+    "banner": "art/moonlight/banner.jpg?v=57755e5d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/v9hotend/moonlight-ps3/releases/download/v0.1.0/moonlight-ps3.pkg",
+    "sha256": "8f6b1f8b8dca8ca51de453501bf46c6e8d955558694a166f04d5ae6e8746e3bd",
+    "titleId": "MOON00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "movebeat",
+   "name": "MoveBeat",
+   "author": "Sessim",
+   "version": "0.2.1",
+   "category": "games",
+   "tagline": "Rhythm game for two PS Move controllers.",
+   "description": "Slash blocks to the music using two PS Move controllers and the PlayStation Eye camera. Experimental, with maps from BeatSaver.",
+   "tags": [
+    "rhythm",
+    "move"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.48,
+   "downloads": 121,
+   "updated": "2026-10-20",
+   "accent": "D84782",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.2.1",
+     "notes": "Russian screens, button icons and sphere colors you can tell apart. What's new. Russian screens. The game follows the PS3 system language, English or Russian. To pick one yourself, write language=en or language=ru in…"
+    }
+   ],
+   "media": {
+    "cover": "art/movebeat/cover.jpg?v=3c94524d",
+    "banner": "art/movebeat/banner.jpg?v=a014ab38",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Sessim/movebeat-ps3/releases/download/v0.2.1/movebeat.pkg",
+    "sha256": "2cb3ed97addbd0c4d38b67a77e72188b4c8f796b099f15ed68333bee0b40c7da",
+    "titleId": "MOVEBEAT1",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "movian-next",
+   "name": "Movian Next",
+   "author": "Cruslan",
+   "version": "1.2.1-beta1",
+   "category": "tools",
+   "tagline": "A modernised Movian media centre.",
+   "description": "A rebuild of the Movian (formerly Showtime) media player for the PS3, rebuilt on the current PSL1GHT toolchain.",
+   "tags": [
+    "media",
+    "video",
+    "player"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 7.63,
+   "downloads": 51,
+   "updated": "2026-12-20",
+   "accent": "3863E2",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2.1-beta1",
+     "notes": "Building toolchain upgraded to new nightly version. For testing purposes, no new features or fixes included on this release."
+    }
+   ],
+   "media": {
+    "cover": "art/movian-next/cover.jpg?v=20280b1d",
+    "banner": "art/movian-next/banner.jpg?v=80844b0c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Cruslan/PS3-Movian-Next/releases/download/v1.2.1-beta1/movian-next-20261220_220923.pkg",
+    "sha256": "f9892dea3a81af74abd41eee1f32492c6312a2265572408259d2f6a4a9b18945",
+    "titleId": "HTSS00004",
+    "appVer": "01.20"
+   }
+  },
+  {
+   "id": "msx4ps3",
+   "name": "MSX4PS3",
+   "author": "theheroGAC",
+   "version": "1.00",
+   "category": "retro",
+   "tagline": "MSX, MSX2 and MSX2+ emulator.",
+   "description": "An MSX family emulator built on the fMSX core, with the open-source C-BIOS included.",
+   "tags": [
+    "msx",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.4,
+   "downloads": 131,
+   "updated": "2026-11-01",
+   "accent": "3690D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "First release."
+    }
+   ],
+   "media": {
+    "cover": "art/msx4ps3/cover.jpg?v=3a584fd0",
+    "banner": "art/msx4ps3/banner.jpg?v=f31d4458",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/MSX4PS3/releases/download/1.00/MSX4PS3.pkg",
+    "sha256": "d596535f62b729d28d175281e19c07de538530f424fda787ee77fa62f272aada",
+    "titleId": "FMSX00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "notdc",
+   "name": "NotDC",
+   "author": "Mayo1970",
+   "version": "0.8.3",
+   "category": "retro",
+   "tagline": "A Dreamcast emulator, work in progress.",
+   "description": "A Sega Dreamcast emulator. You need a Dreamcast boot file and your own game dumps; check the project page for compatibility.",
+   "tags": [
+    "dreamcast",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.47,
+   "downloads": 4278,
+   "updated": "2026-11-01",
+   "accent": "D86136",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.8.3",
+     "notes": "Please delete NotDC.cfg before updating. Controllers can now survive disconnections. Added a \"Write Log\" feature for debugging purposes. Fixed a crash when deleting files inside the VMU through the bios. Added a sample cheat file…"
+    }
+   ],
+   "media": {
+    "cover": "art/notdc/cover.jpg?v=1587553b",
+    "banner": "art/notdc/banner.jpg?v=1b399fe9",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Mayo1970/NotDC-PS3/releases/download/0.8.3/notdc_ps3.pkg",
+    "sha256": "10fe317e464792a5eab0b39fd689eae81a2194eba08c1cfc37e4efe817161200",
+    "titleId": "NOTDC0000",
+    "appVer": "00.83"
+   }
+  },
+  {
    "id": "novuss",
    "name": "Novuss",
    "author": "kaspars1985",
@@ -299,7 +1026,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 168,
+   "downloads": 176,
    "updated": "2026-11-05",
    "accent": "D89470",
    "featured": false,
@@ -323,6 +1050,47 @@
    }
   },
   {
+   "id": "openarena",
+   "name": "OpenArena",
+   "author": "Mayo1970",
+   "version": "2.1",
+   "category": "games",
+   "tagline": "Free arena shooter on the ioQuake3 engine.",
+   "description": "The OpenArena build of the PS3 ioQuake3 port, with bots and online or LAN play. Game files are not included; get the free OpenArena data and follow the project instructions.",
+   "tags": [
+    "shooter",
+    "arena",
+    "online"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.39,
+   "downloads": 298,
+   "updated": "2026-12-23",
+   "accent": "5376D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.1",
+     "notes": "Quake 3 Classic is now the Dreamcast version of the game, with its own menus, maps, music and movies. It plays online with Dreamcast consoles. Quake 3 Classic has split screen for up to 4 controllers in local matches. Aim assist…"
+    }
+   ],
+   "media": {
+    "cover": "art/openarena/cover.jpg?v=503e5b30",
+    "banner": "art/openarena/banner.jpg?v=d09a2751",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Mayo1970/IoQuake3-PS3/releases/download/2.1/ioquake3_oa_ps3.pkg",
+    "sha256": "053dcafdf1407daeacd656a6c01ab2e7629319baebd9a37e4856b25a1b031ec7",
+    "titleId": "IOOAPS300",
+    "appVer": "02.10"
+   }
+  },
+  {
    "id": "pce4ps3",
    "name": "PCE4PS3",
    "author": "theheroGAC",
@@ -339,7 +1107,7 @@
     "HEN"
    ],
    "sizeMB": 5.74,
-   "downloads": 392,
+   "downloads": 397,
    "updated": "2026-11-15",
    "accent": "6CA7D8",
    "featured": false,
@@ -363,6 +1131,87 @@
    }
   },
   {
+   "id": "playtime-tracker",
+   "name": "PS3 Playtime Tracker",
+   "author": "gowithme-club",
+   "version": "1.3.2",
+   "category": "tools",
+   "tagline": "See what you play and for how long.",
+   "description": "An open-source tracker for play time, sessions and trophies.",
+   "tags": [
+    "stats",
+    "trophies"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.32,
+   "downloads": 298,
+   "updated": "2026-12-06",
+   "accent": "CAF849",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.3.2",
+     "notes": "Fixed the name overlapping the icon. Install: see the README. Update: install gowithme.clubv1.3.2.pkg over the old one and open it."
+    }
+   ],
+   "media": {
+    "cover": "art/playtime-tracker/cover.jpg?v=954f5e6b",
+    "banner": "art/playtime-tracker/banner.jpg?v=42f93a0c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/gowithme-club/ps3-playtime-tracker/releases/download/v1.3.2/gowithme.club_v1.3.2.pkg",
+    "sha256": "75ede2943c5d9a9ed487e280abd236eb77fb381d3db8684296ec8ce7e86fd307",
+    "titleId": "GOWITHME0",
+    "appVer": "01.32"
+   }
+  },
+  {
+   "id": "postal",
+   "name": "POSTAL",
+   "author": "stingziz0u",
+   "version": "1.0.1",
+   "category": "games",
+   "tagline": "The 1997 isometric shooter, from its source release.",
+   "description": "A native port built on the POSTAL source code released by Running With Scissors. Mature content. See the project page for the game files it needs.",
+   "tags": [
+    "shooter",
+    "classic",
+    "mature"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.37,
+   "downloads": 774,
+   "updated": "2026-12-06",
+   "accent": "D83636",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.1",
+     "notes": "fix for campaigns and levels going straight back to the menu. if the realms file named in POSTAL.INI ('res/levels/postal plus realms.ini') isn't there, the game now looks for it under other known names and then for any… the log…"
+    }
+   ],
+   "media": {
+    "cover": "art/postal/cover.jpg?v=588419f9",
+    "banner": "art/postal/banner.jpg?v=569e460e",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/POSTAL-PS3/releases/download/1.0.1/postal-ps3-1.0.1.pkg",
+    "sha256": "edb4b3ecd17ba3c434dbe37800dc4efb9566e7f82e1c3545c2dd30c912f2ae01",
+    "titleId": "POSTALPS3",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "ps3-airplay",
    "name": "AirPlay Receiver",
    "author": "MKWorldWide",
@@ -378,7 +1227,7 @@
     "CFW"
    ],
    "sizeMB": 3.73,
-   "downloads": 143,
+   "downloads": 147,
    "updated": "2026-11-08",
    "accent": "85A0D8",
    "featured": false,
@@ -417,7 +1266,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 3743,
+   "downloads": 3750,
    "updated": "2026-10-29",
    "accent": "47D88E",
    "featured": false,
@@ -441,6 +1290,168 @@
    }
   },
   {
+   "id": "ps3gba",
+   "name": "ps3gba",
+   "author": "Khoxle21",
+   "version": "0.19.0",
+   "category": "retro",
+   "tagline": "Game Boy Advance for up to four players.",
+   "description": "Split the screen into up to four Game Boy Advance games, each with its own controller and save, linked by a virtual cable for trading and battling.",
+   "tags": [
+    "gba",
+    "emulator",
+    "multiplayer"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.18,
+   "downloads": 366,
+   "updated": "2026-11-03",
+   "accent": "6959D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.19.0",
+     "notes": "ROM patching: hacks and translations distributed as IPS, UPS or BPS patches become new games on. the PS3, no PC needed. Copy a patch to /devhdd0/ps3gba/patches/ or add it from the phone. page, then press Square on the game it is…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps3gba/cover.jpg?v=81bdd0b5",
+    "banner": "art/ps3gba/banner.jpg?v=f2e990f3",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Khoxle21/ps3gba/releases/download/v0.19.0/ps3gba-v0.19.0.pkg",
+    "sha256": "e4f4b8feaaca3ea6f77e65a12df719ed47a9a2179cde1b393eb76fef5a02a0d3",
+    "titleId": "PGBA00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ps3loadx",
+   "name": "PS3LoadX",
+   "author": "bucanero",
+   "version": "1.2",
+   "category": "tools",
+   "tagline": "Run homebrew sent over the network.",
+   "description": "Loads SELF files sent from a computer, starts apps from USB or the hard drive, and installs apps from a zip file.",
+   "tags": [
+    "developer",
+    "loader"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.51,
+   "downloads": 754,
+   "updated": "2020-08-03",
+   "accent": "7CB5F6",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2",
+     "notes": "Ported to PSL1GHT v2. Compatible with latest PS3 firmware (4.x+)."
+    }
+   ],
+   "media": {
+    "cover": "art/ps3loadx/cover.jpg?v=c72310a5",
+    "banner": "art/ps3loadx/banner.jpg?v=87457d75",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/bucanero/ps3loadx/releases/download/v1.2/ps3loadx.pkg",
+    "sha256": "52776e067ed78e6b2084430cbddf074084aa9b8190c121dcbd8f802841972a1a",
+    "titleId": "PSL145310",
+    "appVer": "01.02"
+   }
+  },
+  {
+   "id": "ps3stream",
+   "name": "PS3Stream",
+   "author": "Aaron-Sauter",
+   "version": "1.2.0",
+   "category": "tools",
+   "tagline": "Play PC games from the sofa.",
+   "description": "The PC sends video and audio to the PS3, and the DualShock 3 controls the PC as an Xbox controller. Needs the companion program on the PC.",
+   "tags": [
+    "streaming",
+    "pc",
+    "games"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.6,
+   "downloads": 3,
+   "updated": "2026-12-07",
+   "accent": "5B68D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2.0",
+     "notes": "English everywhere: the PS3 app (menu, status screens, config.txt), the PC window, the server output, the documentation, the project page and all code comments… Documentation files renamed: docs/ARCHITECTURE.md, docs/BUILDING.md…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps3stream/cover.jpg?v=ef75f136",
+    "banner": "art/ps3stream/banner.jpg?v=b132d29f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Aaron-Sauter/ps3stream/releases/download/v1.2.0/PS3Stream.pkg",
+    "sha256": "18626d5026ad52d5bb748a83d3da1cc54c5692089d010046a1e3add1de970819",
+    "titleId": "PSTM00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ps3vecx",
+   "name": "ps3vecx",
+   "author": "tbwcjw",
+   "version": "1.00",
+   "category": "retro",
+   "tagline": "Vectrex emulator with overlays.",
+   "description": "A PS3 port of the vecx Vectrex emulator. Note: deleting it from the XMB also removes your carts and overlays.",
+   "tags": [
+    "vectrex",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.97,
+   "downloads": 70,
+   "updated": "2026-11-09",
+   "accent": "6FA8FF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "Initial release of ps3vecx. For installation, updating, and troubleshooting see the wiki. UPDATE01.00.zip is for updating an existing installation only."
+    }
+   ],
+   "media": {
+    "cover": "art/ps3vecx/cover.jpg?v=69c46655",
+    "banner": "art/ps3vecx/banner.jpg?v=e86c6259",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/tbwcjw/ps3vecx/releases/download/v1.00/ps3vecX_01.00.pkg",
+    "sha256": "aa140635db12d7aad6011892519490ea6b884eb88c06e2f68003b7f401b233fa",
+    "titleId": "PS3VECX01",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "psx-ripper",
    "name": "PSX Ripper",
    "author": "bjornwiberg",
@@ -459,7 +1470,7 @@
     "PS1"
    ],
    "sizeMB": 0.88,
-   "downloads": 125,
+   "downloads": 129,
    "updated": "2026-11-10",
    "accent": "445DD8",
    "featured": false,
@@ -483,6 +1494,207 @@
    }
   },
   {
+   "id": "qdnsm",
+   "name": "qDNSm",
+   "author": "Tha14",
+   "version": "1.5.3",
+   "category": "system",
+   "tagline": "Change DNS servers in seconds.",
+   "description": "A plugin that switches the console DNS from the XMB. It edits network settings and restarts the connection.",
+   "tags": [
+    "dns",
+    "network",
+    "plugin"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.46,
+   "downloads": 3648,
+   "updated": "2026-12-18",
+   "accent": "D8585F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.5.3",
+     "notes": "Removed GameSpy runtime patch support as the OpenSpy service was shut down. Small memory usage improvements."
+    }
+   ],
+   "media": {
+    "cover": "art/qdnsm/cover.jpg?v=0b5ea5c4",
+    "banner": "art/qdnsm/banner.jpg?v=fb1b56e5",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Tha14/qDNSm/releases/download/v1.5.3/qDNSm-Installer.pkg",
+    "sha256": "9b92aed339357614a87b59d24a53c78ad751f7863a005522eef72de6b9237114",
+    "titleId": "NPUB72381",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "reclaw",
+   "name": "ReClaw",
+   "author": "eHerbaciarz",
+   "version": "0.3-alpha",
+   "category": "games",
+   "tagline": "Play Captain Claw from your own copy.",
+   "description": "An unofficial engine for the 1997 platform game Claw. It contains no game data: you need CLAW.REZ from your own copy of the game.",
+   "tags": [
+    "platform",
+    "classic"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 20.79,
+   "downloads": 7,
+   "updated": "2026-12-22",
+   "accent": "D87C36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.3-alpha",
+     "notes": "ReClaw 0.2 alpha – second public test release of the Captain Claw (1997) engine port. Builds: Nintendo Switch (.nro, or reclaw-switch-sd.zip with the whole switch/reclaw/ folder), PS Vita (.vpk), Windows x8664 (.zip), Nintendo…"
+    }
+   ],
+   "media": {
+    "cover": "art/reclaw/cover.jpg?v=d58c941a",
+    "banner": "art/reclaw/banner.jpg?v=52873637",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/eHerbaciarz/reclaw-engine/releases/download/v0.3-alpha/reclaw-ps3-hen.pkg",
+    "sha256": "6818079dbf75b3078c3b7a217837d962cbaf1694c58e1c2aba145e84eed62ad9",
+    "titleId": "RCLW00001",
+    "appVer": "00.30"
+   }
+  },
+  {
+   "id": "resonant",
+   "name": "Resonant",
+   "author": "daedra000",
+   "version": "1",
+   "category": "tools",
+   "tagline": "Plex music player.",
+   "description": "Sign in with your Plex account and play music from your own or shared servers, in 1080p.",
+   "tags": [
+    "music",
+    "plex"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.99,
+   "downloads": 57,
+   "updated": "2026-11-02",
+   "accent": "6DA1D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1",
+     "notes": "The first public release of Resonant for Plex: a native Plex music player for the PlayStation 3. You need a PS3 running PS3HEN or CFW, and a Plex Media Server with a music library (a free Plex account is enough). Download…"
+    }
+   ],
+   "media": {
+    "cover": "art/resonant/cover.jpg?v=8bb6065b",
+    "banner": "art/resonant/banner.jpg?v=ae86a683",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/daedra000/Resonant-PS3/releases/download/v1/Resonant-1.0.0.pkg",
+    "sha256": "d6ed916c176ea2be27ce1a950b08af8ca3b409c92a058c574cdf89da5484f22a",
+    "titleId": "RSNT26033",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "rise-of-the-triad",
+   "name": "Rise of the Triad",
+   "author": "stingziz0u",
+   "version": "1.1",
+   "category": "games",
+   "tagline": "The 1994 shooter, ported from Taradino.",
+   "description": "A native PS3 port of Taradino, the maintained continuation of the Rise of the Triad source release. See the project page for game data.",
+   "tags": [
+    "shooter",
+    "classic"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 31.75,
+   "downloads": 85,
+   "updated": "2026-10-26",
+   "accent": "D86A36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "it now has a GPU renderer. Options - Video Settings - GPU Renderer switches between the GPU and the software renderer in game, no restart needed. Smooth Textures (same menu) adds an optional texture filter for the GPU renderer…"
+    }
+   ],
+   "media": {
+    "cover": "art/rise-of-the-triad/cover.jpg?v=c4de7b72",
+    "banner": "art/rise-of-the-triad/banner.jpg?v=1fa742db",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/rott-ps3/releases/download/v1.1/rott-ps3-1.1.pkg",
+    "sha256": "1e0caec941632f004ec2d06a4657803db9670f52a88919719a8627f082c0f656",
+    "titleId": "RISETRIAD",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "salsa64",
+   "name": "Salsa64",
+   "author": "ricowp81",
+   "version": "0.2.16",
+   "category": "retro",
+   "tagline": "A Nintendo 64 emulator built around the Cell.",
+   "description": "A Nintendo 64 emulator that spreads its work across the PPE, SPEs and RSX. Work in progress. Use your own game dumps.",
+   "tags": [
+    "n64",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.95,
+   "downloads": 6389,
+   "updated": "2026-11-02",
+   "accent": "D86B38",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.2.16",
+     "notes": "Preview release. Conker's Bad Fur Day can now be finished: the Great Mighty Poo sings again and the last chapter no longer goes black. FIFA 99 no longer hangs… Español abajo. Conker's Bad Fur Day:. The Great Mighty Poo opens his…"
+    }
+   ],
+   "media": {
+    "cover": "art/salsa64/cover.jpg?v=ef5becd8",
+    "banner": "art/salsa64/banner.jpg?v=99b33e00",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/ricowp81/Salsa64/releases/download/v0.2.16/salsa64.pkg",
+    "sha256": "2c65b653a1b64c4d0ffe94ac4921a52c4a08d0091a9ae13872dfc16cefe38267",
+    "titleId": "SLSA00064",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "salsads",
    "name": "SalsaDS",
    "author": "ricowp81",
@@ -498,7 +1710,7 @@
     "HEN"
    ],
    "sizeMB": 2.76,
-   "downloads": 1230,
+   "downloads": 1236,
    "updated": "2026-11-11",
    "accent": "D86B36",
    "featured": false,
@@ -522,6 +1734,166 @@
    }
   },
   {
+   "id": "savesync",
+   "name": "SaveSync",
+   "author": "Ganitzsh",
+   "version": "0.1.0",
+   "category": "tools",
+   "tagline": "Move saves between RPCS3 and a real PS3.",
+   "description": "Exports console saves to your computer and turns RPCS3 saves into signed PS3 saves, using the screen or a web page on your network.",
+   "tags": [
+    "saves",
+    "rpcs3"
+   ],
+   "compat": [
+    "CFW"
+   ],
+   "sizeMB": 0.77,
+   "downloads": 156,
+   "updated": "2026-04-30",
+   "accent": "7B98D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.0",
+     "notes": "First public release of SaveSync — a PSL1GHT homebrew that scans PS3 savedata and round-trips RPCS3 saves into properly-signed PS3 saves (and back), running on… Drilldown TV UI built on tiny3d. Games view groups by titleid…"
+    }
+   ],
+   "media": {
+    "cover": "art/savesync/cover.jpg?v=99ee7fc3",
+    "banner": "art/savesync/banner.jpg?v=c3e44ef6",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Ganitzsh/ps3-savesync/releases/download/v0.1.0/savesync.gnpdrm.pkg",
+    "sha256": "ef70405cec6f9ebb8f224ad270e4c424a63fefbf4445992c1c8cf20821af45d0",
+    "titleId": "NP0SVSYNC",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "tee-media-player",
+   "name": "TEE Media Player",
+   "author": "TheErsysEnding",
+   "version": "0.0.2",
+   "category": "tools",
+   "tagline": "Video, music and pictures, with VP9 and HEVC.",
+   "description": "A media player with its own VP9 and HEVC decoders running on the SPEs, and a gallery for videos, music and pictures.",
+   "tags": [
+    "media",
+    "video",
+    "music"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.91,
+   "downloads": 91,
+   "updated": "2026-12-04",
+   "accent": "6468D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.0.2",
+     "notes": "TEE Media Player PS3 V0.0.2 - a gallery like a phone's. Gallery: videos, music and pictures from /devhdd0/TEEmediaplayer/ (video/, audio/, bilder/), watched. live - files copied by FTP appear after at most 1.3 s, new ones with a…"
+    }
+   ],
+   "media": {
+    "cover": "art/tee-media-player/cover.jpg?v=2d8f786d",
+    "banner": "art/tee-media-player/banner.jpg?v=3de9ec9c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/TheErsysEnding/TEE-Media-Player-PS3/releases/download/v0.0.2/TEE-Media-Player-PS3-V0.0.2.pkg",
+    "sha256": "1bbb52130a90c2c45e2d50c13ebcf90dbf13d35a6bcee217c52c44ffb43366ef",
+    "titleId": "TEEM00001",
+    "appVer": "00.02"
+   }
+  },
+  {
+   "id": "tyrquake",
+   "name": "TyrQuake",
+   "author": "stingziz0u",
+   "version": "1.6.1",
+   "category": "games",
+   "tagline": "The original Quake, running natively.",
+   "description": "A native PS3 port of TyrQuake, a maintained branch of the Quake source release. See the project page for which game files it needs.",
+   "tags": [
+    "shooter",
+    "quake"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 19.85,
+   "downloads": 110,
+   "updated": "2026-10-28",
+   "accent": "5376D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6.1",
+     "notes": "Fucked up the log system, now it should be fixed, so your PS3's HDD won't blow up. my bad. edit: Confirmed to be fixed, thanks to eidosage for pointing this out!"
+    }
+   ],
+   "media": {
+    "cover": "art/tyrquake/cover.jpg?v=ad9f1c8f",
+    "banner": "art/tyrquake/banner.jpg?v=75edd481",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/tyrquakecell/releases/download/v1.6.1/TyrQuake.pkg",
+    "sha256": "b3881ced94f58381a8d3889d4228fe357e435e405d4ad3c4421cb90fc1e0ae9c",
+    "titleId": "TYRQ00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "vice4ps3",
+   "name": "VICE4PS3",
+   "author": "theheroGAC",
+   "version": "1.00",
+   "category": "retro",
+   "tagline": "Commodore 64 emulator based on VICE.",
+   "description": "A native Commodore 64 emulator based on VICE 3.3, with PAL and NTSC modes and the common disk and tape formats.",
+   "tags": [
+    "c64",
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 9.57,
+   "downloads": 40,
+   "updated": "2026-11-07",
+   "accent": "484BD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "First Release."
+    }
+   ],
+   "media": {
+    "cover": "art/vice4ps3/cover.jpg?v=5db111e9",
+    "banner": "art/vice4ps3/banner.jpg?v=7b00719f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/VICE4PS3/releases/download/1.00/VICE4PS3.pkg",
+    "sha256": "60112e2431d67c168a66f5a30d680d27244ec589a1d140fed7965220bb873ac0",
+    "titleId": "VICEP3001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "webman-mod",
    "name": "webMAN MOD",
    "author": "aldostools",
@@ -539,7 +1911,7 @@
     "HEN"
    ],
    "sizeMB": 13.83,
-   "downloads": 1044871,
+   "downloads": 1045303,
    "updated": "2026-10-10",
    "accent": "4E6FD8",
    "featured": true,
@@ -559,6 +1931,87 @@
     "url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg",
     "sha256": "cc2c226e3f8e9ed4291f46b0c70376abc51f7e5f0954033ed7ef9b6111880c8e",
     "titleId": "UPDWEBMOD",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "webvideocaster",
+   "name": "Web Video Caster Receiver",
+   "author": "opassoca",
+   "version": "2.9.0",
+   "category": "tools",
+   "tagline": "Cast videos from your phone to the PS3.",
+   "description": "An unofficial DLNA receiver that makes the PS3 appear as a cast target in Web Video Caster.",
+   "tags": [
+    "cast",
+    "dlna",
+    "video"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.6,
+   "downloads": 0,
+   "updated": "2026-11-07",
+   "accent": "F4983D",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.9.0",
+     "notes": "Atualizador pelo GitHub. Pkg ainda NAO testado no PS3. wvc-sha256: df44416b66559b601a80799da2a71b09bdc4dcef8f08e83d56674241b90974b1."
+    }
+   ],
+   "media": {
+    "cover": "art/webvideocaster/cover.jpg?v=59b91402",
+    "banner": "art/webvideocaster/banner.jpg?v=c6e28d6c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/opassoca/webvideocaster-ps3/releases/download/v2.9.0/WebVideoCasterReceiver-2.9.0-ps3.pkg",
+    "sha256": "df44416b66559b601a80799da2a71b09bdc4dcef8f08e83d56674241b90974b1",
+    "titleId": "WVCR00001",
+    "appVer": "02.63"
+   }
+  },
+  {
+   "id": "yamagi-quake2",
+   "name": "Yamagi Quake II",
+   "author": "stingziz0u",
+   "version": "1.3",
+   "category": "games",
+   "tagline": "Quake II with hardware rendering.",
+   "description": "A native port of Yamagi Quake II with an RSX renderer and both official mission packs built in. Bring your own Quake II game data.",
+   "tags": [
+    "shooter",
+    "quake"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.38,
+   "downloads": 109,
+   "updated": "2026-10-13",
+   "accent": "9DD891",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.3",
+     "notes": "fixes. fixed \"the game crashed during level loading\" (syserror: unable to allocate ... bytes). after a long session with many map changes and save loads, memory got… the world model of each map now gets its own memory straight…"
+    }
+   ],
+   "media": {
+    "cover": "art/yamagi-quake2/cover.jpg?v=faa7c9df",
+    "banner": "art/yamagi-quake2/banner.jpg?v=2a2b9d23",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/yamagiquake2-ps3/releases/download/v1.3/quake2ps3-1.3.pkg",
+    "sha256": "084a07df27765770461bd6382cb3d8991a2515fd2eec4cb0b613fc10af96ae25",
+    "titleId": "QUAKE2PS3",
     "appVer": "01.00"
    }
   }

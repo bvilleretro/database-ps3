@@ -1,0 +1,18 @@
+{
+ "name": "CELL-8",
+ "author": "ryanradder11",
+ "category": "retro",
+ "tagline": "A small CHIP-8 emulator.",
+ "description": "A CHIP-8 emulator with a ROM menu that scans the hard drive and USB drives.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "chip8",
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "ryanradder11/CELL-8",
+ "asset": "Cell-8.pkg"
+}

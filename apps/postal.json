@@ -1,0 +1,19 @@
+{
+ "name": "POSTAL",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "The 1997 isometric shooter, from its source release.",
+ "description": "A native port built on the POSTAL source code released by Running With Scissors. Mature content. See the project page for the game files it needs.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "classic",
+  "mature"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/POSTAL-PS3",
+ "asset": "postal-ps3-*.pkg"
+}

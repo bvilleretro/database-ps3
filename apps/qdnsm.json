@@ -1,0 +1,19 @@
+{
+ "name": "qDNSm",
+ "author": "Tha14",
+ "category": "system",
+ "tagline": "Change DNS servers in seconds.",
+ "description": "A plugin that switches the console DNS from the XMB. It edits network settings and restarts the connection.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "dns",
+  "network",
+  "plugin"
+ ],
+ "requires": [],
+ "repo": "Tha14/qDNSm",
+ "asset": "qDNSm-Installer.pkg"
+}

@@ -1,0 +1,19 @@
+{
+ "name": "IRISMAN",
+ "author": "aldostools",
+ "category": "tools",
+ "tagline": "Backup manager and file tool.",
+ "description": "A fork of Iris Manager by aldostools for managing backups of your own games, with file management and support for many custom firmware versions.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "manager",
+  "files",
+  "backup"
+ ],
+ "requires": [],
+ "repo": "aldostools/IRISMAN",
+ "asset": "IRISMAN_*[0-9].pkg"
+}

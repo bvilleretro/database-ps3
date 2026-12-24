@@ -1,0 +1,18 @@
+{
+ "name": "Yamagi Quake II",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "Quake II with hardware rendering.",
+ "description": "A native port of Yamagi Quake II with an RSX renderer and both official mission packs built in. Bring your own Quake II game data.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "quake"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/yamagiquake2-ps3",
+ "asset": "quake2ps3-*.pkg"
+}

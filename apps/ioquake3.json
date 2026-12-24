@@ -1,0 +1,19 @@
+{
+ "name": "ioQuake3",
+ "author": "Mayo1970",
+ "category": "games",
+ "tagline": "Quake III Arena on the PS3.",
+ "description": "A port of ioQuake3 with bots, online and LAN play, rumble and USB keyboard and mouse support. Game files are not included: you need your own copy of Quake III Arena.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "quake",
+  "online"
+ ],
+ "requires": [],
+ "repo": "Mayo1970/IoQuake3-PS3",
+ "asset": "ioquake3_ps3.pkg"
+}

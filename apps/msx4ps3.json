@@ -1,0 +1,18 @@
+{
+ "name": "MSX4PS3",
+ "author": "theheroGAC",
+ "category": "retro",
+ "tagline": "MSX, MSX2 and MSX2+ emulator.",
+ "description": "An MSX family emulator built on the fMSX core, with the open-source C-BIOS included.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "msx",
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "theheroGAC/MSX4PS3",
+ "asset": "MSX4PS3.pkg"
+}

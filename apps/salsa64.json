@@ -1,0 +1,18 @@
+{
+ "name": "Salsa64",
+ "author": "ricowp81",
+ "category": "retro",
+ "tagline": "A Nintendo 64 emulator built around the Cell.",
+ "description": "A Nintendo 64 emulator that spreads its work across the PPE, SPEs and RSX. Work in progress. Use your own game dumps.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "n64",
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "ricowp81/Salsa64",
+ "asset": "salsa64.pkg"
+}

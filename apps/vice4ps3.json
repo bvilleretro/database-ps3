@@ -1,0 +1,18 @@
+{
+ "name": "VICE4PS3",
+ "author": "theheroGAC",
+ "category": "retro",
+ "tagline": "Commodore 64 emulator based on VICE.",
+ "description": "A native Commodore 64 emulator based on VICE 3.3, with PAL and NTSC modes and the common disk and tape formats.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "c64",
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "theheroGAC/VICE4PS3",
+ "asset": "VICE4PS3.pkg"
+}

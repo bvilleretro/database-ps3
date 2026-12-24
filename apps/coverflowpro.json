@@ -1,0 +1,18 @@
+{
+ "name": "Cover Flow Pro",
+ "author": "Swaggheavyy",
+ "category": "tools",
+ "tagline": "Your games on a 3D shelf of covers.",
+ "description": "A launcher that shows your PS1, PS2 and PS3 games as covers and cases.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "launcher",
+  "covers"
+ ],
+ "requires": [],
+ "repo": "Swaggheavyy/CoverFlowPro",
+ "asset": "coverflowpro.pkg"
+}

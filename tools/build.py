@@ -44,7 +44,7 @@ def main():
         if a["package"]["titleId"] in seen: problems.append(f"{a['id']}: uses the same app ID as {seen[a['package']['titleId']]}, so only one can be installed at a time")
         seen[a["package"]["titleId"]] = a["id"]
     for d in (set(os.listdir(f"{ROOT}/art")) if os.path.isdir(f"{ROOT}/art") else set()) - set(apps): shutil.rmtree(f"{ROOT}/art/{d}")
-    os.makedirs(f"{ROOT}/cache", exist_ok=True); save_json(CACHE, {k: v for k, v in cache.items() if k in apps}); save_json(f"{ROOT}/catalog.json", {"schema": 1, "name": "BVille Retro", "packages": out})
+    os.makedirs(f"{ROOT}/cache", exist_ok=True); save_json(CACHE, {k: v for k, v in cache.items() if k in apps}); save_json(f"{ROOT}/catalog.json", {"schema": 1, "name": "BvilleRetro", "packages": out})
     report = f"{len(out)} of {len(apps)} apps listed.\n" + "".join(f"- {p}\n" for p in problems); print(report)
     if os.environ.get("GITHUB_STEP_SUMMARY"): open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(report)
 if __name__ == "__main__": main()

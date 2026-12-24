@@ -1,0 +1,18 @@
+{
+ "name": "Grid Siege",
+ "author": "daedra000",
+ "category": "games",
+ "tagline": "Top-down zombie survival with co-op and versus.",
+ "description": "Survive growing waves with combos that unlock weapons, plus barrels, barricades and mines. Solo, co-op and split-screen versus, with original art and arenas.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "survival",
+  "coop"
+ ],
+ "requires": [],
+ "repo": "daedra000/gridsiege-ps3",
+ "asset": "gridsiege*.pkg"
+}

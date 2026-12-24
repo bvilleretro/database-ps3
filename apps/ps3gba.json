@@ -1,0 +1,19 @@
+{
+ "name": "ps3gba",
+ "author": "Khoxle21",
+ "category": "retro",
+ "tagline": "Game Boy Advance for up to four players.",
+ "description": "Split the screen into up to four Game Boy Advance games, each with its own controller and save, linked by a virtual cable for trading and battling.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "gba",
+  "emulator",
+  "multiplayer"
+ ],
+ "requires": [],
+ "repo": "Khoxle21/ps3gba",
+ "asset": "ps3gba-*.pkg"
+}

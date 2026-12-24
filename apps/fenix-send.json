@@ -1,0 +1,19 @@
+{
+ "name": "Fenix Send to PS",
+ "author": "rhntn",
+ "category": "tools",
+ "tagline": "Send files to the PS3 from a browser.",
+ "description": "Scan a QR code or open an address on your phone or computer and send files to the console over your local network.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "transfer",
+  "files",
+  "network"
+ ],
+ "requires": [],
+ "repo": "rhntn/FenixSendToPS",
+ "asset": "Fenix-Send-to-PS-PS3-*.pkg"
+}

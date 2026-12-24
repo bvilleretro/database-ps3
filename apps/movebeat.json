@@ -1,0 +1,18 @@
+{
+ "name": "MoveBeat",
+ "author": "Sessim",
+ "category": "games",
+ "tagline": "Rhythm game for two PS Move controllers.",
+ "description": "Slash blocks to the music using two PS Move controllers and the PlayStation Eye camera. Experimental, with maps from BeatSaver.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "rhythm",
+  "move"
+ ],
+ "requires": [],
+ "repo": "Sessim/movebeat-ps3",
+ "asset": "movebeat.pkg"
+}

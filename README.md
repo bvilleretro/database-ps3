@@ -1,4 +1,4 @@
-# BVille Retro PS3 catalogue
+# BvilleRetro PS3 catalogue
 
 The app list behind **Crossflow**, a homebrew store for the PlayStation 3. There is no server: this repository is the database, and packages stay with the people who made them.
 

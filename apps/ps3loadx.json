@@ -1,0 +1,18 @@
+{
+ "name": "PS3LoadX",
+ "author": "bucanero",
+ "category": "tools",
+ "tagline": "Run homebrew sent over the network.",
+ "description": "Loads SELF files sent from a computer, starts apps from USB or the hard drive, and installs apps from a zip file.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "developer",
+  "loader"
+ ],
+ "requires": [],
+ "repo": "bucanero/ps3loadx",
+ "asset": "ps3loadx.pkg"
+}

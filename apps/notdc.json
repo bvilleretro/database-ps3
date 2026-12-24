@@ -1,0 +1,18 @@
+{
+ "name": "NotDC",
+ "author": "Mayo1970",
+ "category": "retro",
+ "tagline": "A Dreamcast emulator, work in progress.",
+ "description": "A Sega Dreamcast emulator. You need a Dreamcast boot file and your own game dumps; check the project page for compatibility.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "dreamcast",
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "Mayo1970/NotDC-PS3",
+ "asset": "notdc_ps3.pkg"
+}

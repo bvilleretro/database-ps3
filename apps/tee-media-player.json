@@ -1,0 +1,19 @@
+{
+ "name": "TEE Media Player",
+ "author": "TheErsysEnding",
+ "category": "tools",
+ "tagline": "Video, music and pictures, with VP9 and HEVC.",
+ "description": "A media player with its own VP9 and HEVC decoders running on the SPEs, and a gallery for videos, music and pictures.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "media",
+  "video",
+  "music"
+ ],
+ "requires": [],
+ "repo": "TheErsysEnding/TEE-Media-Player-PS3",
+ "asset": "TEE-Media-Player-PS3-V*[0-9].pkg"
+}

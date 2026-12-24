@@ -1,0 +1,19 @@
+{
+ "name": "Moonlight",
+ "author": "v9hotend",
+ "category": "tools",
+ "tagline": "Stream PC games to your PS3.",
+ "description": "An unofficial Moonlight client that plays games from a PC running Sunshine, with hardware video decoding and up to four controllers.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "streaming",
+  "pc",
+  "games"
+ ],
+ "requires": [],
+ "repo": "v9hotend/moonlight-ps3",
+ "asset": "moonlight-ps3.pkg"
+}

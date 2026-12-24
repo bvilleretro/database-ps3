@@ -1,0 +1,17 @@
+{
+ "name": "SaveSync",
+ "author": "Ganitzsh",
+ "category": "tools",
+ "tagline": "Move saves between RPCS3 and a real PS3.",
+ "description": "Exports console saves to your computer and turns RPCS3 saves into signed PS3 saves, using the screen or a web page on your network.",
+ "compat": [
+  "CFW"
+ ],
+ "tags": [
+  "saves",
+  "rpcs3"
+ ],
+ "requires": [],
+ "repo": "Ganitzsh/ps3-savesync",
+ "asset": "savesync.gnpdrm.pkg"
+}

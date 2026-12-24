@@ -1,0 +1,19 @@
+{
+ "name": "OpenArena",
+ "author": "Mayo1970",
+ "category": "games",
+ "tagline": "Free arena shooter on the ioQuake3 engine.",
+ "description": "The OpenArena build of the PS3 ioQuake3 port, with bots and online or LAN play. Game files are not included; get the free OpenArena data and follow the project instructions.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "arena",
+  "online"
+ ],
+ "requires": [],
+ "repo": "Mayo1970/IoQuake3-PS3",
+ "asset": "ioquake3_oa_ps3.pkg"
+}

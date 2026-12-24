@@ -1,0 +1,18 @@
+{
+ "name": "Resonant",
+ "author": "daedra000",
+ "category": "tools",
+ "tagline": "Plex music player.",
+ "description": "Sign in with your Plex account and play music from your own or shared servers, in 1080p.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "music",
+  "plex"
+ ],
+ "requires": [],
+ "repo": "daedra000/Resonant-PS3",
+ "asset": "Resonant-*.pkg"
+}

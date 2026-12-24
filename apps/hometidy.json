@@ -1,0 +1,20 @@
+{
+ "name": "HomeTidy",
+ "author": "orenatobr",
+ "category": "tools",
+ "tagline": "Sort and tidy the webMAN game list.",
+ "description": "Sorts the webMAN game list, marks finished games on their covers and updates covers.",
+ "compat": [
+  "CFW"
+ ],
+ "tags": [
+  "webman",
+  "covers",
+  "organise"
+ ],
+ "requires": [
+  "webman-mod"
+ ],
+ "repo": "orenatobr/hometidy-ps3",
+ "asset": "hometidy_ps3_*.pkg"
+}

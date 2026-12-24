@@ -1,0 +1,18 @@
+{
+ "name": "Hexahedron",
+ "author": "markxma1",
+ "category": "games",
+ "tagline": "A 3D dice-rolling puzzle game.",
+ "description": "Dice fall into a well; roll one face with every move and clear groups of matching numbers. Inspired by the PSP homebrew Hexaxis XXI.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "puzzle",
+  "dice"
+ ],
+ "requires": [],
+ "repo": "markxma1/hexahedron",
+ "asset": "HEXAHEDRON-ps3.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "ps3vecx",
+ "author": "tbwcjw",
+ "category": "retro",
+ "tagline": "Vectrex emulator with overlays.",
+ "description": "A PS3 port of the vecx Vectrex emulator. Note: deleting it from the XMB also removes your carts and overlays.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "vectrex",
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "tbwcjw/ps3vecx",
+ "asset": "ps3vecX_*.pkg"
+}
