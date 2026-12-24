@@ -1,0 +1,17 @@
+{
+ "name": "PSU Manager",
+ "author": "khant735",
+ "category": "tools",
+ "tagline": "Manage PS2 save files.",
+ "description": "Extract and manage PSU save files.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "saves"
+ ],
+ "requires": [],
+ "repo": "khant735/PS3-PSU-Manager",
+ "asset": "ps*psumanager*.pkg"
+}

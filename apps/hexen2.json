@@ -1,0 +1,18 @@
+{
+ "name": "Hammer of Thyrion",
+ "author": "annonymous4004",
+ "category": "games",
+ "tagline": "Hexen II source port.",
+ "description": "A port of Hammer of Thyrion. Game files are not included: you need your own copy.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "shooter",
+  "port"
+ ],
+ "requires": [],
+ "repo": "annonymous4004/Hexen-II---Hammer-of-Thyrion---PS3-Port",
+ "asset": "glhexen**.pkg"
+}

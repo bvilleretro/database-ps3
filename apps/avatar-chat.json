@@ -1,0 +1,17 @@
+{
+ "name": "Avatar Chat",
+ "author": "hmderdoc",
+ "category": "tools",
+ "tagline": "Chat with avatars.",
+ "description": "An early avatar chat app.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "chat"
+ ],
+ "requires": [],
+ "repo": "hmderdoc/avatar_chat_ps3",
+ "asset": "avatar_chat_ps*_v*-alpha.**.pkg"
+}

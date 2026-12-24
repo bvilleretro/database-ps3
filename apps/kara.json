@@ -1,0 +1,17 @@
+{
+ "name": "Kara",
+ "author": "lmirel",
+ "category": "games",
+ "tagline": "A karaoke game.",
+ "description": "Sing along with songs you add.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "music"
+ ],
+ "requires": [],
+ "repo": "lmirel/ps3_kara",
+ "asset": "UP*-KARA**.pkg"
+}

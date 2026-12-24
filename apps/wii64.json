@@ -1,0 +1,18 @@
+{
+ "name": "Wii64",
+ "author": "MauroArgentino",
+ "category": "retro",
+ "tagline": "Early N64 emulator proof of concept.",
+ "description": "A very old, experimental Mupen64 port. Expect problems.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator",
+  "n64"
+ ],
+ "requires": [],
+ "repo": "MauroArgentino/wii64-ps3",
+ "asset": "Wii*-alpha_*HEN*.pkg"
+}

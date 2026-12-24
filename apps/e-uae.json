@@ -1,0 +1,18 @@
+{
+ "name": "E-UAE",
+ "author": "crystalct",
+ "category": "retro",
+ "tagline": "An Amiga emulator.",
+ "description": "Runs Amiga software you supply.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator",
+  "amiga"
+ ],
+ "requires": [],
+ "repo": "crystalct/E-UAE-PS3",
+ "asset": "e-uae-*-ps*_r**.pkg"
+}

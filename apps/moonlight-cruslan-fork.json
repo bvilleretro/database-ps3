@@ -1,0 +1,17 @@
+{
+ "name": "Moonlight 1080p",
+ "author": "vortigauntlet",
+ "category": "tools",
+ "tagline": "Game streaming with 1080p60 and surround.",
+ "description": "A Moonlight client that streams games from your PC.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "streaming"
+ ],
+ "requires": [],
+ "repo": "vortigauntlet/PS3-Moonlight",
+ "asset": "Moonlight-PS**.pkg"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "CellTV",
+ "author": "icyreimu",
+ "category": "tools",
+ "tagline": "IPTV player.",
+ "description": "Plays M3U and Xtream playlists you provide.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video"
+ ],
+ "requires": [],
+ "repo": "icyreimu/CellTV",
+ "asset": "CellTV.pkg"
+}

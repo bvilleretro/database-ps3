@@ -1,0 +1,17 @@
+{
+ "name": "PicoDrive",
+ "author": "theheroGAC",
+ "category": "retro",
+ "tagline": "Mega Drive, Mega CD and 32X emulator.",
+ "description": "A fast Sega 16-bit emulator. Bring your own games.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "theheroGAC/picodrive-PS3",
+ "asset": "PicoDrive.pkg"
+}

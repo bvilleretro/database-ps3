@@ -1,0 +1,18 @@
+{
+ "name": "FAKE-08",
+ "author": "h2ug",
+ "category": "retro",
+ "tagline": "Play PICO-8 carts on PS3.",
+ "description": "An open source PICO-8 compatible player. Bring your own carts.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator",
+  "pico8"
+ ],
+ "requires": [],
+ "repo": "h2ug/fake-08-ps3",
+ "asset": "FAKE-08-PS3.pkg"
+}

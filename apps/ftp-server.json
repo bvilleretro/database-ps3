@@ -1,0 +1,17 @@
+{
+ "name": "FTP Server",
+ "author": "ErikPshat",
+ "category": "tools",
+ "tagline": "A simple FTP server.",
+ "description": "Move files to and from the console over your network.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "ftp"
+ ],
+ "requires": [],
+ "repo": "ErikPshat/blackb0x-FTP-v1.2",
+ "asset": "ftpserver_**.pkg"
+}

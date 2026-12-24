@@ -1,0 +1,17 @@
+{
+ "name": "Dino Run",
+ "author": "IvanPashaev",
+ "category": "games",
+ "tagline": "The offline dinosaur game.",
+ "description": "A C remake of the browser runner.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "arcade"
+ ],
+ "requires": [],
+ "repo": "IvanPashaev/Chrome-Dino-game-ripoff-ps3",
+ "asset": "ChromeDinoPS**.pkg"
+}

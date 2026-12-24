@@ -1,0 +1,17 @@
+{
+ "name": "CellCraft",
+ "author": "0xagvz",
+ "category": "games",
+ "tagline": "A Minecraft Java server on PS3.",
+ "description": "Hosts a server that PC players can join.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "server"
+ ],
+ "requires": [],
+ "repo": "0xagvz/CellCraft",
+ "asset": "CellCraft-offline.pkg"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "GamePad Test",
+ "author": "ErikPshat",
+ "category": "tools",
+ "tagline": "Test your controller.",
+ "description": "Shows every button and stick of a connected controller.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "controller"
+ ],
+ "requires": [],
+ "repo": "ErikPshat/GamePad-Test",
+ "asset": "gamepadtest.pkg"
+}

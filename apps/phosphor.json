@@ -1,0 +1,17 @@
+{
+ "name": "Phosphor",
+ "author": "kachisoft",
+ "category": "tools",
+ "tagline": "Switch video standards.",
+ "description": "A small utility for switching between TV video standards.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video"
+ ],
+ "requires": [],
+ "repo": "kachisoft/Phosphor-PS3",
+ "asset": "Phosphor-PS*-v**.pkg"
+}

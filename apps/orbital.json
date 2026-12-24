@@ -1,0 +1,17 @@
+{
+ "name": "Orbital",
+ "author": "Erob19qw3e",
+ "category": "games",
+ "tagline": "A small space game.",
+ "description": "An original homebrew game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "arcade"
+ ],
+ "requires": [],
+ "repo": "Erob19qw3e/Orbital-ps3",
+ "asset": "Orbital-PS*-v**.pkg"
+}

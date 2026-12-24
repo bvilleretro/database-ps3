@@ -1,0 +1,17 @@
+{
+ "name": "Ultimate TicTacToe",
+ "author": "romangarms",
+ "category": "games",
+ "tagline": "Tic-tac-toe inside tic-tac-toe.",
+ "description": "A simple board game with a twist.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "puzzle"
+ ],
+ "requires": [],
+ "repo": "romangarms/UltimateTicTacToePS3",
+ "asset": "XXYYYY-TEST*-XXXXXXXXXXXXXXXX*.pkg"
+}

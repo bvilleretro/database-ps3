@@ -1,0 +1,17 @@
+{
+ "name": "Couch",
+ "author": "lucasdaddiego",
+ "category": "tools",
+ "tagline": "A living room dashboard.",
+ "description": "Time, weather and more on your TV.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "dashboard"
+ ],
+ "requires": [],
+ "repo": "lucasdaddiego/couch",
+ "asset": "Couch-v**.pkg"
+}

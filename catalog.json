@@ -19,7 +19,7 @@
     "HEN"
    ],
    "sizeMB": 1.55,
-   "downloads": 63,
+   "downloads": 64,
    "updated": "2026-12-08",
    "accent": "D88036",
    "featured": false,
@@ -59,7 +59,7 @@
     "HEN"
    ],
    "sizeMB": 4.15,
-   "downloads": 169,
+   "downloads": 170,
    "updated": "2020-05-16",
    "accent": "D836D8",
    "featured": false,
@@ -101,7 +101,7 @@
     "HEN"
    ],
    "sizeMB": 5.97,
-   "downloads": 2352575,
+   "downloads": 2354689,
    "updated": "2026-10-17",
    "accent": "36D8A1",
    "featured": true,
@@ -141,7 +141,7 @@
     "HEN"
    ],
    "sizeMB": 6.88,
-   "downloads": 347071,
+   "downloads": 347117,
    "updated": "2025-02-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -165,6 +165,45 @@
    }
   },
   {
+   "id": "avatar-chat",
+   "name": "Avatar Chat",
+   "author": "hmderdoc",
+   "version": "0.3.0-alpha.2",
+   "category": "tools",
+   "tagline": "Chat with avatars.",
+   "description": "An early avatar chat app.",
+   "tags": [
+    "chat"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.89,
+   "downloads": 55,
+   "updated": "2026-11-03",
+   "accent": "7254E0",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.3.0-alpha.2",
+     "notes": "No keyboard opened on Triangle or Cross (alpha.1 of 0.3). The. system dialog request could end with nothing shown and no fallback,. and while it was pending every key was swallowed. The built-in pad. keyboard is now the default…"
+    }
+   ],
+   "media": {
+    "cover": "art/avatar-chat/cover.jpg?v=efeca015",
+    "banner": "art/avatar-chat/banner.jpg?v=6ca563aa",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/hmderdoc/avatar_chat_ps3/releases/download/v0.3.0-alpha.2/avatar_chat_ps3_v0.3.0-alpha.2.pkg",
+    "sha256": "810a6324b2fe6d4d1977c89b5a5c1049a38c29c3e70652d80231649836b83303",
+    "titleId": "AVCH00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "barulandia",
    "name": "Barulandia",
    "author": "jmgk77",
@@ -180,7 +219,7 @@
     "HEN"
    ],
    "sizeMB": 3.85,
-   "downloads": 352,
+   "downloads": 353,
    "updated": "2020-11-15",
    "accent": "D86E36",
    "featured": false,
@@ -204,46 +243,6 @@
    }
   },
   {
-   "id": "cclesteps3",
-   "name": "Celeste Classic",
-   "author": "darekus",
-   "version": "1.2.1",
-   "category": "games",
-   "tagline": "The original PICO-8 climb on PS3.",
-   "description": "A PS3 port of ccleste, the free PICO-8 original by Maddy Thorson and Noel Berry.",
-   "tags": [
-    "platform",
-    "classic"
-   ],
-   "compat": [
-    "CFW",
-    "HEN"
-   ],
-   "sizeMB": 13.45,
-   "downloads": 799,
-   "updated": "2026-12-09",
-   "accent": "FF8361",
-   "featured": false,
-   "requires": [],
-   "changelog": [
-    {
-     "v": "1.2.1",
-     "notes": "Novo visual para o capítulo dois! Agora em HD! New look for chapter two! Now in HD!"
-    }
-   ],
-   "media": {
-    "cover": "art/cclesteps3/cover.jpg?v=89a3258b",
-    "banner": "art/cclesteps3/banner.jpg?v=829987f6",
-    "shots": []
-   },
-   "package": {
-    "url": "https://github.com/darekus/cclesteps3/releases/download/v1.2.1/celeste-classic-ps3.pkg",
-    "sha256": "e6c0bfb5033f0926845392a54a9e495c09eee41a364a3ee864eb3ea843af55c8",
-    "titleId": "CCLE00001",
-    "appVer": "01.00"
-   }
-  },
-  {
    "id": "cell-8",
    "name": "CELL-8",
    "author": "ryanradder11",
@@ -260,7 +259,7 @@
     "HEN"
    ],
    "sizeMB": 0.16,
-   "downloads": 59,
+   "downloads": 61,
    "updated": "2026-09-13",
    "accent": "B0D88F",
    "featured": false,
@@ -300,7 +299,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 1864,
+   "downloads": 1871,
    "updated": "2026-09-11",
    "accent": "46BDD8",
    "featured": false,
@@ -324,10 +323,49 @@
    }
   },
   {
+   "id": "cellcraft",
+   "name": "CellCraft",
+   "author": "0xagvz",
+   "version": "0.1.0",
+   "category": "games",
+   "tagline": "A Minecraft Java server on PS3.",
+   "description": "Hosts a server that PC players can join.",
+   "tags": [
+    "server"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.63,
+   "downloads": 56,
+   "updated": "2026-10-16",
+   "accent": "9DBBEE",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.0",
+     "notes": "Assets:. CellCraft-offline.pkg - for offline-mode servers (no Mojang auth). CellCraft-online.pkg - for premium accounts (Mojang auth)."
+    }
+   ],
+   "media": {
+    "cover": "art/cellcraft/cover.jpg?v=98a9d544",
+    "banner": "art/cellcraft/banner.jpg?v=b8af3565",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/0xagvz/CellCraft/releases/download/v0.1.0/CellCraft-offline.pkg",
+    "sha256": "55b3a0df600f603e20d2a570979cd4360ce93818112977be7fcb097d32dd1ba1",
+    "titleId": "CELLCRAFT",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "cellgram",
    "name": "CellGram",
    "author": "AcidGunner",
-   "version": "0.2",
+   "version": "0.3",
    "category": "tools",
    "tagline": "An unofficial Telegram client.",
    "description": "Read and send Telegram messages from the console.",
@@ -339,16 +377,16 @@
     "CFW",
     "HEN"
    ],
-   "sizeMB": 0.27,
-   "downloads": 3,
+   "sizeMB": 0.28,
+   "downloads": 11,
    "updated": "2026-12-24",
    "accent": "3636D8",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "0.2",
-     "notes": "Second version release. Supports logging via QR-Code. Loads media-content (PNG/JPEG only for now), changed PARAM.SFO Category from HG to CB, now has a settings…"
+     "v": "0.3",
+     "notes": "Changes:. Added Emojis partial support. Using XMB Button icons from imagefont.bin in console's memory. Fixed some bugs. Can now exit from XMB via Settings menu."
     }
    ],
    "media": {
@@ -357,10 +395,49 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/AcidGunner/CellGram/releases/download/v0.2/CellGram.pkg",
-    "sha256": "a7de0f9b28a1d26dab6d0b6a6662e6f5597785d5ff64b9bbda1343b0274d9c37",
+    "url": "https://github.com/AcidGunner/CellGram/releases/download/v0.3/CellGram.pkg",
+    "sha256": "cc57d8c77aa07f24ab639b47a9dfcb256c440e4fa22c63062c3bcffa013793b2",
     "titleId": "CELLGRAM0",
-    "appVer": "00.20"
+    "appVer": "00.30"
+   }
+  },
+  {
+   "id": "celltv",
+   "name": "CellTV",
+   "author": "icyreimu",
+   "version": "0.2.1",
+   "category": "tools",
+   "tagline": "IPTV player.",
+   "description": "Plays M3U and Xtream playlists you provide.",
+   "tags": [
+    "video"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.92,
+   "downloads": 5,
+   "updated": "2026-12-24",
+   "accent": "586ED8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.2.1",
+     "notes": "Fixes leftovers of the playback bar in the black strips of widescreen films. First version published on GitHub. The README explains how to install it and add your channels."
+    }
+   ],
+   "media": {
+    "cover": "art/celltv/cover.jpg?v=b7aa1477",
+    "banner": "art/celltv/banner.jpg?v=78221682",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/icyreimu/CellTV/releases/download/v0.2.1/CellTV.pkg",
+    "sha256": "3ab91c132d625d7b7f62ba2292f8f2b82c2044cd094bca78d7deef5c89a7f756",
+    "titleId": "CLTV00001",
+    "appVer": "01.00"
    }
   },
   {
@@ -380,7 +457,7 @@
     "CFW"
    ],
    "sizeMB": 1.02,
-   "downloads": 204,
+   "downloads": 205,
    "updated": "2026-11-17",
    "accent": "7B9CD8",
    "featured": false,
@@ -420,7 +497,7 @@
     "HEN"
    ],
    "sizeMB": 2.27,
-   "downloads": 133,
+   "downloads": 134,
    "updated": "2022-06-30",
    "accent": "4E6FD8",
    "featured": false,
@@ -444,6 +521,84 @@
    }
   },
   {
+   "id": "chrome-dino",
+   "name": "Dino Run",
+   "author": "IvanPashaev",
+   "version": "tag-1",
+   "category": "games",
+   "tagline": "The offline dinosaur game.",
+   "description": "A C remake of the browser runner.",
+   "tags": [
+    "arcade"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.2,
+   "downloads": 7,
+   "updated": "2026-10-25",
+   "accent": "FFFF69",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "tag-1",
+     "notes": "ported all game."
+    }
+   ],
+   "media": {
+    "cover": "art/chrome-dino/cover.jpg?v=4a4d1afe",
+    "banner": "art/chrome-dino/banner.jpg?v=01d854df",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/IvanPashaev/Chrome-Dino-game-ripoff-ps3/releases/download/tag-1/ChromeDinoPS3.pkg",
+    "sha256": "f409a9fb8269a6af4a878f97d5702f09c1a154d2b05071efde9d0da18e2feb02",
+    "titleId": "CDGR00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "couch",
+   "name": "Couch",
+   "author": "lucasdaddiego",
+   "version": "0.6.0",
+   "category": "tools",
+   "tagline": "A living room dashboard.",
+   "description": "Time, weather and more on your TV.",
+   "tags": [
+    "dashboard"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.46,
+   "downloads": 116,
+   "updated": "2026-10-31",
+   "accent": "3983D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.6.0",
+     "notes": "Tested on the author's PS3 Super Slim (HFW 4.93 + PS3HEN). The pkg attached here is the exact file that ran on that console. What changed since 0.5.1. Economía, a new page. The indicators of the Argentine economy in one tile…"
+    }
+   ],
+   "media": {
+    "cover": "art/couch/cover.jpg?v=ec3a7a97",
+    "banner": "art/couch/banner.jpg?v=cb3d444c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/lucasdaddiego/couch/releases/download/v0.6.0/Couch-v0.6.0.pkg",
+    "sha256": "729fde46d5ebd1b4220bcce5e3368c6c29ca232a326faf872fe25bfc6718b3ab",
+    "titleId": "COUC00001",
+    "appVer": "00.51"
+   }
+  },
+  {
    "id": "coverflowpro",
    "name": "Cover Flow Pro",
    "author": "Swaggheavyy",
@@ -460,7 +615,7 @@
     "HEN"
    ],
    "sizeMB": 3.93,
-   "downloads": 5,
+   "downloads": 6,
    "updated": "2026-12-07",
    "accent": "5173D8",
    "featured": false,
@@ -484,46 +639,6 @@
    }
   },
   {
-   "id": "crispy-doom",
-   "name": "Crispy Doom",
-   "author": "stingziz0u",
-   "version": "1.6",
-   "category": "games",
-   "tagline": "Classic Doom with sharper edges.",
-   "description": "A port of Crispy Doom, which keeps the original feel while adding a higher resolution and modern comforts. Bring the data files from your own copy of Doom.",
-   "tags": [
-    "shooter",
-    "source port"
-   ],
-   "compat": [
-    "CFW",
-    "HEN"
-   ],
-   "sizeMB": 5.72,
-   "downloads": 470,
-   "updated": "2026-11-26",
-   "accent": "D89045",
-   "featured": true,
-   "requires": [],
-   "changelog": [
-    {
-     "v": "1.6",
-     "notes": "Music packs: recorded soundtracks (such as the SC-55 packs of sc55.duke4.net) play instead of the MIDI. They go in the game's USRDIR/music-packs/ (made by the… Each song is found by its original MIDI (the pack's .cfg, its file…"
-    }
-   ],
-   "media": {
-    "cover": "art/crispy-doom/cover.jpg?v=1aae4c30",
-    "banner": "art/crispy-doom/banner.jpg?v=5d1b9ed8",
-    "shots": []
-   },
-   "package": {
-    "url": "https://github.com/stingziz0u/crispycell/releases/download/1.6/CrispyDoom-1.6.pkg",
-    "sha256": "a62b830211af50145cb93ee29d869f6f333b8a72cfdca8ef2742a0317071037f",
-    "titleId": "CRISPDOOM",
-    "appVer": "01.00"
-   }
-  },
-  {
    "id": "crt-toolset",
    "name": "CRT Toolset",
    "author": "Gabarsolon",
@@ -539,7 +654,7 @@
     "CFW"
    ],
    "sizeMB": 0.36,
-   "downloads": 596,
+   "downloads": 603,
    "updated": "2026-11-21",
    "accent": "5376D8",
    "featured": false,
@@ -579,7 +694,7 @@
     "HEN"
    ],
    "sizeMB": 0.68,
-   "downloads": 85,
+   "downloads": 86,
    "updated": "2026-07-02",
    "accent": "D84936",
    "featured": false,
@@ -618,7 +733,7 @@
     "HEN"
    ],
    "sizeMB": 19.24,
-   "downloads": 259,
+   "downloads": 262,
    "updated": "2026-11-25",
    "accent": "4CB9D8",
    "featured": false,
@@ -658,7 +773,7 @@
     "HEN"
    ],
    "sizeMB": 0.16,
-   "downloads": 7,
+   "downloads": 8,
    "updated": "2026-12-21",
    "accent": "97D8AF",
    "featured": false,
@@ -682,6 +797,46 @@
    }
   },
   {
+   "id": "e-uae",
+   "name": "E-UAE",
+   "author": "crystalct",
+   "version": "0.8.29r11",
+   "category": "retro",
+   "tagline": "An Amiga emulator.",
+   "description": "Runs Amiga software you supply.",
+   "tags": [
+    "emulator",
+    "amiga"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.26,
+   "downloads": 571,
+   "updated": "2020-05-23",
+   "accent": "3B63D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.8.29r11",
+     "notes": "Addess Caps Image support (files .ips)."
+    }
+   ],
+   "media": {
+    "cover": "art/e-uae/cover.jpg?v=994f1c2c",
+    "banner": "art/e-uae/banner.jpg?v=f4fba70c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/crystalct/E-UAE-PS3/releases/download/v0.8.29_r11/e-uae-0.8.29-ps3_r11.pkg",
+    "sha256": "9fa308b05a835b50c9fd70513e5dcf0a270d376b4556a92c570645fd108e9d2b",
+    "titleId": "EUAE00829",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "ecellwolf",
    "name": "ECellWolf",
    "author": "stingziz0u",
@@ -698,7 +853,7 @@
     "HEN"
    ],
    "sizeMB": 2.36,
-   "downloads": 162,
+   "downloads": 165,
    "updated": "2026-12-06",
    "accent": "3636D8",
    "featured": false,
@@ -738,7 +893,7 @@
     "HEN"
    ],
    "sizeMB": 4.07,
-   "downloads": 184,
+   "downloads": 187,
    "updated": "2026-11-29",
    "accent": "3A8BE8",
    "featured": false,
@@ -778,7 +933,7 @@
     "HEN"
    ],
    "sizeMB": 2.79,
-   "downloads": 287,
+   "downloads": 290,
    "updated": "2026-10-24",
    "accent": "5AABD8",
    "featured": false,
@@ -818,7 +973,7 @@
     "HEN"
    ],
    "sizeMB": 42.71,
-   "downloads": 208,
+   "downloads": 209,
    "updated": "2026-10-17",
    "accent": "FF8C3F",
    "featured": false,
@@ -861,7 +1016,7 @@
     "HEN"
    ],
    "sizeMB": 25.61,
-   "downloads": 5296,
+   "downloads": 5306,
    "updated": "2026-12-23",
    "accent": "5CA4D8",
    "featured": false,
@@ -885,42 +1040,42 @@
    }
   },
   {
-   "id": "fallout-ce",
-   "name": "Fallout Community Edition",
-   "author": "akinozgen",
-   "version": "0.1.0",
-   "category": "games",
-   "tagline": "The first Fallout, running natively.",
-   "description": "A PS3 port of the Fallout Community Edition engine. You need the game files from your own copy of Fallout.",
+   "id": "fake-08",
+   "name": "FAKE-08",
+   "author": "h2ug",
+   "version": "0.2-ps3",
+   "category": "retro",
+   "tagline": "Play PICO-8 carts on PS3.",
+   "description": "An open source PICO-8 compatible player. Bring your own carts.",
    "tags": [
-    "rpg",
-    "classic"
+    "emulator",
+    "pico8"
    ],
    "compat": [
     "CFW",
     "HEN"
    ],
-   "sizeMB": 1.16,
-   "downloads": 161,
-   "updated": "2026-08-04",
-   "accent": "D84636",
+   "sizeMB": 1.28,
+   "downloads": 21,
+   "updated": "2026-12-19",
+   "accent": "D83661",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "0.1.0",
-     "notes": "Native PS3 homebrew port of Fallout 1, built on. Fallout Community Edition. No CFW required — PS3HEN is enough. Also runs under RPCS3. These packages contain no game data. You need a legal copy of Fallout 1. (GOG / Steam / Epic)…"
+     "v": "0.2-ps3",
+     "notes": "Second release of FAKE-08 for the PlayStation 3. Celeste Classic 2 works now, games run at the right speed on a real PS3, and there's a settings menu. Which file? Download FAKE-08-PS3.pkg and install it with your package…"
     }
    ],
    "media": {
-    "cover": "art/fallout-ce/cover.jpg?v=b5dd9cb2",
-    "banner": "art/fallout-ce/banner.jpg?v=4aba863b",
+    "cover": "art/fake-08/cover.jpg?v=b80f677a",
+    "banner": "art/fake-08/banner.jpg?v=828822a9",
     "shots": []
    },
    "package": {
-    "url": "https://github.com/akinozgen/fallout1-ce-ps3/releases/download/v0.1.0/fallout1-ce-ps3-hen.pkg",
-    "sha256": "1ecd40184028e4659afa9f4af1840a081c63b45afcf06120a3c129132c3cb1c7",
-    "titleId": "FALL1CE00",
+    "url": "https://github.com/h2ug/fake-08-ps3/releases/download/v0.2-ps3/FAKE-08-PS3.pkg",
+    "sha256": "126a2e6f5fed7bb0c671bea9eb90a6e7c02b964f4109a9216b4daf25862e614f",
+    "titleId": "FAKE00008",
     "appVer": "01.00"
    }
   },
@@ -942,7 +1097,7 @@
     "HEN"
    ],
    "sizeMB": 6.58,
-   "downloads": 35,
+   "downloads": 36,
    "updated": "2026-12-16",
    "accent": "FD843F",
    "featured": false,
@@ -981,7 +1136,7 @@
     "HEN"
    ],
    "sizeMB": 0.8,
-   "downloads": 2937,
+   "downloads": 2954,
    "updated": "2026-09-11",
    "accent": "427EE3",
    "featured": false,
@@ -1021,7 +1176,7 @@
     "HEN"
    ],
    "sizeMB": 4.1,
-   "downloads": 412,
+   "downloads": 423,
    "updated": "2026-11-21",
    "accent": "7936D8",
    "featured": false,
@@ -1061,7 +1216,7 @@
     "HEN"
    ],
    "sizeMB": 0.97,
-   "downloads": 6,
+   "downloads": 7,
    "updated": "2026-11-13",
    "accent": "3FFE95",
    "featured": false,
@@ -1085,6 +1240,45 @@
    }
   },
   {
+   "id": "ftp-server",
+   "name": "FTP Server",
+   "author": "ErikPshat",
+   "version": "1.2",
+   "category": "tools",
+   "tagline": "A simple FTP server.",
+   "description": "Move files to and from the console over your network.",
+   "tags": [
+    "ftp"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.48,
+   "downloads": 757,
+   "updated": "2021-10-14",
+   "accent": "6DAAD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2",
+     "notes": "A threaded, multi-connection FTP server for the Playstation 3. Fixed auto-exiting when using the PS3 Remote Control instead of a gampad. Removed leading \"/\" from roots. Fixed multiple transfer connection issues for filezilla…"
+    }
+   ],
+   "media": {
+    "cover": "art/ftp-server/cover.jpg?v=2bdede6b",
+    "banner": "art/ftp-server/banner.jpg?v=2da059b2",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/ErikPshat/blackb0x-FTP-v1.2/releases/download/v1.2/ftpserver_12.pkg",
+    "sha256": "3ad41bd9c22c4aa545ead6aeb9b096d30127295e3845b8ccdfcc05ce801b7925",
+    "titleId": "BB0011111",
+    "appVer": "01.20"
+   }
+  },
+  {
    "id": "game-orbit",
    "name": "PS3 Game Orbit",
    "author": "SpeedVash",
@@ -1101,7 +1295,7 @@
     "HEN"
    ],
    "sizeMB": 8.31,
-   "downloads": 56,
+   "downloads": 57,
    "updated": "2026-11-10",
    "accent": "6FA8FF",
    "featured": false,
@@ -1125,6 +1319,45 @@
    }
   },
   {
+   "id": "gamepad-test",
+   "name": "GamePad Test",
+   "author": "ErikPshat",
+   "version": "1.0",
+   "category": "tools",
+   "tagline": "Test your controller.",
+   "description": "Shows every button and stick of a connected controller.",
+   "tags": [
+    "controller"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.42,
+   "downloads": 39360,
+   "updated": "2021-02-06",
+   "accent": "6FA8FF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/gamepad-test/cover.jpg?v=344b1b43",
+    "banner": "art/gamepad-test/banner.jpg?v=1c116656",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/ErikPshat/GamePad-Test/releases/download/v1.0/gamepadtest.pkg",
+    "sha256": "939dc21dae64fb82ffd9fbcb2686c526c9cd45a2d4e5bcca1dca5e712b5fbfcc",
+    "titleId": "GMPADTEST",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "gamesync",
    "name": "GameSync",
    "author": "pepasjc",
@@ -1141,7 +1374,7 @@
     "HEN"
    ],
    "sizeMB": 2.92,
-   "downloads": 5,
+   "downloads": 6,
    "updated": "2026-12-11",
    "accent": "4B5DD8",
    "featured": false,
@@ -1181,7 +1414,7 @@
     "HEN"
    ],
    "sizeMB": 5.03,
-   "downloads": 5968,
+   "downloads": 5993,
    "updated": "2026-10-13",
    "accent": "61E138",
    "featured": false,
@@ -1221,7 +1454,7 @@
     "HEN"
    ],
    "sizeMB": 28.95,
-   "downloads": 12,
+   "downloads": 13,
    "updated": "2026-11-04",
    "accent": "D8A461",
    "featured": false,
@@ -1261,7 +1494,7 @@
     "HEN"
    ],
    "sizeMB": 0.83,
-   "downloads": 117,
+   "downloads": 124,
    "updated": "2026-10-28",
    "accent": "D83F50",
    "featured": false,
@@ -1285,6 +1518,46 @@
    }
   },
   {
+   "id": "hexen2",
+   "name": "Hammer of Thyrion",
+   "author": "annonymous4004",
+   "version": "release",
+   "category": "games",
+   "tagline": "Hexen II source port.",
+   "description": "A port of Hammer of Thyrion. Game files are not included: you need your own copy.",
+   "tags": [
+    "shooter",
+    "port"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.4,
+   "downloads": 10,
+   "updated": "2026-12-20",
+   "accent": "D89F6A",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "release",
+     "notes": "The first release of a native PS3 port of Hexen II , based on Hammer of Thyrion (uHexen2 1.5.9) and built with the open PS3 SDK (PSL1GHT). Highlights. Hexen II and Portal of Praevus. The original game and the mission pack, with…"
+    }
+   ],
+   "media": {
+    "cover": "art/hexen2/cover.jpg?v=f2b53f0f",
+    "banner": "art/hexen2/banner.jpg?v=de281b9c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/annonymous4004/Hexen-II---Hammer-of-Thyrion---PS3-Port/releases/download/release/glhexen2.pkg",
+    "sha256": "72e75cbd6509e7b8a092f20fd4bfc524e3c368edf8f9f491de225c35f94669ef",
+    "titleId": "HEXEN2PS3",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "hometidy",
    "name": "HomeTidy",
    "author": "orenatobr",
@@ -1301,7 +1574,7 @@
     "CFW"
    ],
    "sizeMB": 1.46,
-   "downloads": 324,
+   "downloads": 325,
    "updated": "2026-12-07",
    "accent": "36D877",
    "featured": false,
@@ -1344,7 +1617,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 517,
+   "downloads": 525,
    "updated": "2026-12-23",
    "accent": "D84F44",
    "featured": false,
@@ -1384,7 +1657,7 @@
     "HEN"
    ],
    "sizeMB": 1.72,
-   "downloads": 301,
+   "downloads": 303,
    "updated": "2026-11-19",
    "accent": "D83B36",
    "featured": false,
@@ -1426,7 +1699,7 @@
     "HEN"
    ],
    "sizeMB": 24.35,
-   "downloads": 633927,
+   "downloads": 636137,
    "updated": "2024-02-27",
    "accent": "3693D8",
    "featured": false,
@@ -1465,7 +1738,7 @@
     "CFW"
    ],
    "sizeMB": 5.32,
-   "downloads": 884,
+   "downloads": 892,
    "updated": "2026-12-17",
    "accent": "50A4D8",
    "featured": true,
@@ -1505,7 +1778,7 @@
     "HEN"
    ],
    "sizeMB": 6.06,
-   "downloads": 3,
+   "downloads": 4,
    "updated": "2026-12-23",
    "accent": "6944D8",
    "featured": false,
@@ -1529,6 +1802,45 @@
    }
   },
   {
+   "id": "kara",
+   "name": "Kara",
+   "author": "lmirel",
+   "version": "0.2",
+   "category": "games",
+   "tagline": "A karaoke game.",
+   "description": "Sing along with songs you add.",
+   "tags": [
+    "music"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.77,
+   "downloads": 7440,
+   "updated": "2020-05-24",
+   "accent": "FFCF3F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.2",
+     "notes": "jukebox mode (random playback of all videos). ordered tracks (alphabetically). mic volume control w/ save/restore to settings file."
+    }
+   ],
+   "media": {
+    "cover": "art/kara/cover.jpg?v=5896c17e",
+    "banner": "art/kara/banner.jpg?v=1f78a00b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/lmirel/ps3_kara/releases/download/v0.2/UP0001-KARA01010_00-1010101010101010.pkg",
+    "sha256": "6abb0c1225388d60cb214742ca79532ff91a797cc85403e2a1a8854f4a7082a9",
+    "titleId": "KARA01010",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "larry-magic-scarf",
    "name": "Larry with a Magic Scarf",
    "author": "AcidGunner",
@@ -1545,7 +1857,7 @@
     "HEN"
    ],
    "sizeMB": 14.76,
-   "downloads": 103,
+   "downloads": 104,
    "updated": "2025-11-27",
    "accent": "D88736",
    "featured": false,
@@ -1585,7 +1897,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 7161,
+   "downloads": 7168,
    "updated": "2026-01-04",
    "accent": "FF583F",
    "featured": false,
@@ -1625,7 +1937,7 @@
     "HEN"
    ],
    "sizeMB": 5.3,
-   "downloads": 10,
+   "downloads": 11,
    "updated": "2026-12-11",
    "accent": "D89D9A",
    "featured": false,
@@ -1664,7 +1976,7 @@
     "HEN"
    ],
    "sizeMB": 11.85,
-   "downloads": 285974,
+   "downloads": 286635,
    "updated": "2022-01-02",
    "accent": "4184D8",
    "featured": false,
@@ -1706,7 +2018,7 @@
     "HEN"
    ],
    "sizeMB": 16.96,
-   "downloads": 274242,
+   "downloads": 274612,
    "updated": "2022-01-02",
    "accent": "EE813B",
    "featured": false,
@@ -1730,6 +2042,45 @@
    }
   },
   {
+   "id": "moonlight-cruslan-fork",
+   "name": "Moonlight 1080p",
+   "author": "vortigauntlet",
+   "version": "2.0.0",
+   "category": "tools",
+   "tagline": "Game streaming with 1080p60 and surround.",
+   "description": "A Moonlight client that streams games from your PC.",
+   "tags": [
+    "streaming"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.9,
+   "downloads": 149,
+   "updated": "2026-10-06",
+   "accent": "9CB1D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.0.0",
+     "notes": "A new look for Moonlight PS3. The streaming engine is unchanged from 1.4.0. PCs are cards. Each saved PC is a glass card with a status pill (Ready, Not paired, Playing a game), plus Add PC and a Settings card. Triangle opens…"
+    }
+   ],
+   "media": {
+    "cover": "art/moonlight-cruslan-fork/cover.jpg?v=44189ee9",
+    "banner": "art/moonlight-cruslan-fork/banner.jpg?v=c6c27c04",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/vortigauntlet/PS3-Moonlight/releases/download/v2.0.0/Moonlight-PS3-2.0.0.pkg",
+    "sha256": "928d9643c2942cd50d3ef37ccf4a32ad319928651a3ce1a8eaa1c11f3b881099",
+    "titleId": "MNLT00001",
+    "appVer": "02.00"
+   }
+  },
+  {
    "id": "moonlight",
    "name": "Moonlight",
    "author": "v9hotend",
@@ -1747,7 +2098,7 @@
     "HEN"
    ],
    "sizeMB": 1.01,
-   "downloads": 6,
+   "downloads": 7,
    "updated": "2026-12-14",
    "accent": "5173D8",
    "featured": false,
@@ -1787,7 +2138,7 @@
     "HEN"
    ],
    "sizeMB": 1.48,
-   "downloads": 123,
+   "downloads": 124,
    "updated": "2026-10-20",
    "accent": "D84782",
    "featured": false,
@@ -1829,7 +2180,7 @@
     "HEN"
    ],
    "sizeMB": 7.63,
-   "downloads": 52,
+   "downloads": 53,
    "updated": "2026-12-20",
    "accent": "3863E2",
    "featured": false,
@@ -1869,7 +2220,7 @@
     "HEN"
    ],
    "sizeMB": 5.4,
-   "downloads": 133,
+   "downloads": 134,
    "updated": "2026-11-01",
    "accent": "3690D8",
    "featured": false,
@@ -1911,7 +2262,7 @@
     "HEN"
    ],
    "sizeMB": 31.73,
-   "downloads": 7221,
+   "downloads": 7228,
    "updated": "2024-08-09",
    "accent": "8E9FD8",
    "featured": false,
@@ -1935,47 +2286,6 @@
    }
   },
   {
-   "id": "nblood",
-   "name": "Blood (NBlood)",
-   "author": "stingziz0u",
-   "version": "1.1.2",
-   "category": "games",
-   "tagline": "Blood and Cryptic Passage.",
-   "description": "A native port of NBlood that plays Blood and Cryptic Passage. You need the game files from your own copy.",
-   "tags": [
-    "shooter",
-    "classic",
-    "mature"
-   ],
-   "compat": [
-    "CFW",
-    "HEN"
-   ],
-   "sizeMB": 4.31,
-   "downloads": 313,
-   "updated": "2026-12-06",
-   "accent": "D83D36",
-   "featured": false,
-   "requires": [],
-   "changelog": [
-    {
-     "v": "1.1.2",
-     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
-    }
-   ],
-   "media": {
-    "cover": "art/nblood/cover.jpg?v=c04f22bb",
-    "banner": "art/nblood/banner.jpg?v=a3ca3e3d",
-    "shots": []
-   },
-   "package": {
-    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/nblood-ps3-1.1.2.pkg",
-    "sha256": "83459daec1e30b486e4ba94f857342e1fc3089e511f048fec7b31307c64241b5",
-    "titleId": "NBLOODPS3",
-    "appVer": "01.00"
-   }
-  },
-  {
    "id": "neon-lounge",
    "name": "Neon Lounge",
    "author": "richard1222",
@@ -1992,7 +2302,7 @@
     "HEN"
    ],
    "sizeMB": 32.19,
-   "downloads": 36,
+   "downloads": 37,
    "updated": "2026-11-29",
    "accent": "D83664",
    "featured": false,
@@ -2032,7 +2342,7 @@
     "HEN"
    ],
    "sizeMB": 3.47,
-   "downloads": 4288,
+   "downloads": 4301,
    "updated": "2026-11-01",
    "accent": "D86136",
    "featured": false,
@@ -2072,7 +2382,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 179,
+   "downloads": 186,
    "updated": "2026-11-05",
    "accent": "D89470",
    "featured": false,
@@ -2113,7 +2423,7 @@
     "HEN"
    ],
    "sizeMB": 1.39,
-   "downloads": 301,
+   "downloads": 303,
    "updated": "2026-12-23",
    "accent": "5376D8",
    "featured": false,
@@ -2137,6 +2447,46 @@
    }
   },
   {
+   "id": "openlara",
+   "name": "OpenLara",
+   "author": "animekai",
+   "version": "1.0",
+   "category": "games",
+   "tagline": "Open engine for classic Tomb Raider.",
+   "description": "An experimental OpenLara port. Game files are not included: you need your own copy.",
+   "tags": [
+    "adventure",
+    "port"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.4,
+   "downloads": 64,
+   "updated": "2026-12-03",
+   "accent": "D8AA74",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "First Release, playable, must provide own files. Los assets no van dentro del PKG. Se instalan una vez en:. /devhdd0/game/OPENLARA0/USRDIR/data/. level/ TITLE.PHD, LEVEL1.PHD, GYM.PHD, LEVEL2.PHD, ... audio/ pistas .ogg…"
+    }
+   ],
+   "media": {
+    "cover": "art/openlara/cover.jpg?v=68523ffa",
+    "banner": "art/openlara/banner.jpg?v=978b4eb6",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/animekai/OpenLara-PS3-Port/releases/download/v1.0/OpenLara_PS3_v0.1_1203-1707.pkg",
+    "sha256": "ed0d66f42e9bed8421513661aba7bd4e2779ed88cd8abb412271a819fbb43ec6",
+    "titleId": "OPENLARA0",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "openmohaa",
    "name": "iOpenMoHAA",
    "author": "kadorna1",
@@ -2152,7 +2502,7 @@
     "HEN"
    ],
    "sizeMB": 7.79,
-   "downloads": 86,
+   "downloads": 87,
    "updated": "2026-11-05",
    "accent": "A0BAD8",
    "featured": false,
@@ -2176,6 +2526,45 @@
    }
   },
   {
+   "id": "orbital",
+   "name": "Orbital",
+   "author": "Erob19qw3e",
+   "version": "orbital2",
+   "category": "games",
+   "tagline": "A small space game.",
+   "description": "An original homebrew game.",
+   "tags": [
+    "arcade"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.71,
+   "downloads": 55,
+   "updated": "2026-10-17",
+   "accent": "6C6CD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "orbital2",
+     "notes": "Multiplayer is now next level 1 - 2 !!!"
+    }
+   ],
+   "media": {
+    "cover": "art/orbital/cover.jpg?v=b2707513",
+    "banner": "art/orbital/banner.jpg?v=2a6e278b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Erob19qw3e/Orbital-ps3/releases/download/orbital2/Orbital-PS3-v0.28.pkg",
+    "sha256": "fc32a8ae1fe40724ffdc0f7a1ef696f879d77091acbfab62c60b3375585f2fca",
+    "titleId": "P3ORBIT01",
+    "appVer": "01.28"
+   }
+  },
+  {
    "id": "pce4ps3",
    "name": "PCE4PS3",
    "author": "theheroGAC",
@@ -2192,7 +2581,7 @@
     "HEN"
    ],
    "sizeMB": 5.74,
-   "downloads": 398,
+   "downloads": 399,
    "updated": "2026-11-15",
    "accent": "6CA7D8",
    "featured": false,
@@ -2233,7 +2622,7 @@
     "HEN"
    ],
    "sizeMB": 6.75,
-   "downloads": 46,
+   "downloads": 48,
    "updated": "2026-11-26",
    "accent": "79A2D8",
    "featured": false,
@@ -2257,6 +2646,124 @@
    }
   },
   {
+   "id": "pcsx-rearmed",
+   "name": "PCSX ReARMed",
+   "author": "Calyps0man",
+   "version": "PSXONPS3",
+   "category": "retro",
+   "tagline": "An unofficial PlayStation emulator fork.",
+   "description": "A PCSX fork for the PS3. Use discs you own.",
+   "tags": [
+    "emulator",
+    "ps1"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.46,
+   "downloads": 1487,
+   "updated": "2026-11-11",
+   "accent": "5376D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "PSXONPS3",
+     "notes": "Detailed release notes are on the main page. New name and added support for LibCrypt games + new menu for memory cards. Fixed some issues with Need For Speed and hardware self-check bugs."
+    }
+   ],
+   "media": {
+    "cover": "art/pcsx-rearmed/cover.jpg?v=b247d397",
+    "banner": "art/pcsx-rearmed/banner.jpg?v=a28de47f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Calyps0man/pcsx_rearmed_for_ps3/releases/download/PSXONPS3/psxonps3-0.4-build139.pkg",
+    "sha256": "05b56cdcd5820295733cc1826e0b835d5dd87e5cd7cc89463ce1ad9cdd761f7b",
+    "titleId": "PCSR00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "phosphor",
+   "name": "Phosphor",
+   "author": "kachisoft",
+   "version": "1.0.0",
+   "category": "tools",
+   "tagline": "Switch video standards.",
+   "description": "A small utility for switching between TV video standards.",
+   "tags": [
+    "video"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.13,
+   "downloads": 6,
+   "updated": "2026-12-14",
+   "accent": "87D8A6",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.0",
+     "notes": "[!WARNING]. USE AT YOUR OWN RISK! Phosphor PS3 directly modifies the PlayStation 3 system registry (/devflash2/etc/xRegistry.sys), specifically the /setting/display/tvSystem entry. Modifying system files carries inherent risks…"
+    }
+   ],
+   "media": {
+    "cover": "art/phosphor/cover.jpg?v=3b5e1e62",
+    "banner": "art/phosphor/banner.jpg?v=ff708c41",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/kachisoft/Phosphor-PS3/releases/download/v1.0.0/Phosphor-PS3-v1.0.0.pkg",
+    "sha256": "d4e42e3244a4d1ce860773280a081f44dfa1f2be4b141068bb732e2eb94814ac",
+    "titleId": "PHSP00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "picodrive",
+   "name": "PicoDrive",
+   "author": "theheroGAC",
+   "version": "1.02-PS3",
+   "category": "retro",
+   "tagline": "Mega Drive, Mega CD and 32X emulator.",
+   "description": "A fast Sega 16-bit emulator. Bring your own games.",
+   "tags": [
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.91,
+   "downloads": 376,
+   "updated": "2026-10-31",
+   "accent": "36B6D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.02-PS3",
+     "notes": "Add left analog stick support,. remove slow filters/scalers,. improve Sega CD BIOS detection."
+    }
+   ],
+   "media": {
+    "cover": "art/picodrive/cover.jpg?v=ca768268",
+    "banner": "art/picodrive/banner.jpg?v=06fde0f2",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/picodrive-PS3/releases/download/1.02-PS3/PicoDrive.pkg",
+    "sha256": "01069c6a5cae1f673e0a2299a5178b7d4b1826fc25f55745af0716a36611b4c9",
+    "titleId": "PICO00001",
+    "appVer": "01.02"
+   }
+  },
+  {
    "id": "pkg-manager",
    "name": "PKG Manager",
    "author": "HunterBowTen",
@@ -2273,7 +2780,7 @@
     "HEN"
    ],
    "sizeMB": 6.37,
-   "downloads": 1988,
+   "downloads": 2170,
    "updated": "2026-12-23",
    "accent": "94ADD8",
    "featured": false,
@@ -2313,7 +2820,7 @@
     "HEN"
    ],
    "sizeMB": 0.32,
-   "downloads": 308,
+   "downloads": 311,
    "updated": "2026-12-06",
    "accent": "CAF849",
    "featured": false,
@@ -2354,7 +2861,7 @@
     "HEN"
    ],
    "sizeMB": 1.37,
-   "downloads": 782,
+   "downloads": 790,
    "updated": "2026-12-06",
    "accent": "D83636",
    "featured": false,
@@ -2394,7 +2901,7 @@
     "HEN"
    ],
    "sizeMB": 2.41,
-   "downloads": 201,
+   "downloads": 202,
    "updated": "2026-11-18",
    "accent": "7CA3D8",
    "featured": false,
@@ -2434,7 +2941,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 150,
+   "downloads": 154,
    "updated": "2026-11-23",
    "accent": "DEC637",
    "featured": false,
@@ -2473,7 +2980,7 @@
     "CFW"
    ],
    "sizeMB": 3.73,
-   "downloads": 148,
+   "downloads": 151,
    "updated": "2026-11-08",
    "accent": "85A0D8",
    "featured": false,
@@ -2512,7 +3019,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 3759,
+   "downloads": 3767,
    "updated": "2026-10-29",
    "accent": "47D88E",
    "featured": false,
@@ -2553,7 +3060,7 @@
     "HEN"
    ],
    "sizeMB": 3.18,
-   "downloads": 371,
+   "downloads": 376,
    "updated": "2026-11-03",
    "accent": "6959D8",
    "featured": false,
@@ -2593,7 +3100,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 758,
+   "downloads": 760,
    "updated": "2020-08-03",
    "accent": "7CB5F6",
    "featured": false,
@@ -2633,7 +3140,7 @@
     "HEN"
    ],
    "sizeMB": 7.92,
-   "downloads": 730,
+   "downloads": 734,
    "updated": "2026-12-10",
    "accent": "3863E2",
    "featured": false,
@@ -2674,7 +3181,7 @@
     "HEN"
    ],
    "sizeMB": 0.6,
-   "downloads": 4,
+   "downloads": 5,
    "updated": "2026-12-07",
    "accent": "5B68D8",
    "featured": false,
@@ -2714,7 +3221,7 @@
     "HEN"
    ],
    "sizeMB": 0.97,
-   "downloads": 72,
+   "downloads": 74,
    "updated": "2026-11-09",
    "accent": "6FA8FF",
    "featured": false,
@@ -2738,43 +3245,42 @@
    }
   },
   {
-   "id": "ps3xhumed",
-   "name": "PS3Xhumed",
-   "author": "stingziz0u",
-   "version": "1.1.2",
-   "category": "games",
-   "tagline": "Powerslave, from PCExhumed.",
-   "description": "A native port of PCExhumed, which plays Powerslave. You need the game files from your own copy.",
+   "id": "psu-manager",
+   "name": "PSU Manager",
+   "author": "khant735",
+   "version": "stage6v-phase2-run-6…",
+   "category": "tools",
+   "tagline": "Manage PS2 save files.",
+   "description": "Extract and manage PSU save files.",
    "tags": [
-    "shooter",
-    "classic"
+    "saves"
    ],
    "compat": [
     "CFW",
     "HEN"
    ],
-   "sizeMB": 3.25,
-   "downloads": 153,
-   "updated": "2026-12-06",
-   "accent": "D88E36",
+   "sizeMB": 3.04,
+   "downloads": 110,
+   "updated": "2026-11-15",
+   "accent": "3663D8",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "1.1.2",
-     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
+     "v": "stage6v-phase2-run-6…",
+     "notes": "Phase 15 six-scene 30-second browser row interaction isolation: shell, background+text, icons+text, combined rows, full UI and reference. Experimental test…"
     }
    ],
    "media": {
-    "cover": "art/ps3xhumed/cover.jpg?v=1ffdde75",
-    "banner": "art/ps3xhumed/banner.jpg?v=3512c791",
+    "cover": "art/psu-manager/cover.jpg?v=f3956c35",
+    "banner": "art/psu-manager/banner.jpg?v=0ccf8b1f",
     "shots": []
    },
    "package": {
-    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/ps3xhumed-1.1.2.pkg",
-    "sha256": "d85ac57eeb4a64869409d10c37a0c01ab74e938f6b3d076540a444dd308347f9",
-    "titleId": "PS3XHUMED",
-    "appVer": "01.00"
+    "url": "https://github.com/khant735/PS3-PSU-Manager/releases/download/stage6v-phase2-run-61/ps3psumanager.pkg",
+    "sha256": "6862b7416c73eb27f1928c4b0feae93d453ef0c596b162b0bba62ade0940037a",
+    "titleId": "PSU000001",
+    "appVer": "01.64"
    }
   },
   {
@@ -2796,7 +3302,7 @@
     "PS1"
    ],
    "sizeMB": 0.88,
-   "downloads": 129,
+   "downloads": 131,
    "updated": "2026-11-10",
    "accent": "445DD8",
    "featured": false,
@@ -2836,7 +3342,7 @@
     "HEN"
    ],
    "sizeMB": 7.63,
-   "downloads": 101,
+   "downloads": 103,
    "updated": "2026-11-08",
    "accent": "567ED8",
    "featured": false,
@@ -2877,7 +3383,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 3657,
+   "downloads": 3662,
    "updated": "2026-12-18",
    "accent": "D8585F",
    "featured": false,
@@ -2917,7 +3423,7 @@
     "HEN"
    ],
    "sizeMB": 0.71,
-   "downloads": 24,
+   "downloads": 25,
    "updated": "2026-12-15",
    "accent": "5283D8",
    "featured": false,
@@ -2957,7 +3463,7 @@
     "HEN"
    ],
    "sizeMB": 21.77,
-   "downloads": 9,
+   "downloads": 13,
    "updated": "2026-12-24",
    "accent": "D87C36",
    "featured": false,
@@ -2981,47 +3487,6 @@
    }
   },
   {
-   "id": "redneck-rampage",
-   "name": "Redneck Rampage",
-   "author": "stingziz0u",
-   "version": "1.1.2",
-   "category": "games",
-   "tagline": "Redneck Rampage on the NBlood source tree.",
-   "description": "Plays Redneck Rampage and its add-on. You need the game files from your own copy.",
-   "tags": [
-    "shooter",
-    "classic",
-    "mature"
-   ],
-   "compat": [
-    "CFW",
-    "HEN"
-   ],
-   "sizeMB": 4.45,
-   "downloads": 183,
-   "updated": "2026-12-06",
-   "accent": "D88636",
-   "featured": false,
-   "requires": [],
-   "changelog": [
-    {
-     "v": "1.1.2",
-     "notes": "Suckin' Grits on Route 66 loads again. Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in… Route 66's files no longer need to…"
-    }
-   ],
-   "media": {
-    "cover": "art/redneck-rampage/cover.jpg?v=584ce743",
-    "banner": "art/redneck-rampage/banner.jpg?v=bc358179",
-    "shots": []
-   },
-   "package": {
-    "url": "https://github.com/stingziz0u/nblood-ps3/releases/download/1.1.2/redneck-ps3-1.1.2.pkg",
-    "sha256": "9cbbe77a40963ab73cfef592fc960551315da754132f33609dca0fe1811ee827",
-    "titleId": "REDNECKRM",
-    "appVer": "01.00"
-   }
-  },
-  {
    "id": "renpy-player",
    "name": "Ren'Py Player",
    "author": "mohasi",
@@ -3038,7 +3503,7 @@
     "HEN"
    ],
    "sizeMB": 0.3,
-   "downloads": 687,
+   "downloads": 692,
    "updated": "2026-09-11",
    "accent": "D88A67",
    "featured": false,
@@ -3078,7 +3543,7 @@
     "HEN"
    ],
    "sizeMB": 3.99,
-   "downloads": 58,
+   "downloads": 60,
    "updated": "2026-11-02",
    "accent": "6DA1D8",
    "featured": false,
@@ -3102,6 +3567,46 @@
    }
   },
   {
+   "id": "retrorsx",
+   "name": "RetroRSX",
+   "author": "HunterBowTen",
+   "version": "0.1.84",
+   "category": "retro",
+   "tagline": "Unofficial RetroArch builds.",
+   "description": "Builds of upstream RetroArch for the PS3. Bring your own games.",
+   "tags": [
+    "emulator",
+    "retroarch"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 10.46,
+   "downloads": 44,
+   "updated": "2026-12-23",
+   "accent": "5376D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.84",
+     "notes": "RetroRSX no longer freezes while it updates your game lists, games have colour icons, and the menu tells you when a new version is out. full: the menu and all 43 cores. Best for most people. portable: the menu only. Download the…"
+    }
+   ],
+   "media": {
+    "cover": "art/retrorsx/cover.jpg?v=3f7df924",
+    "banner": "art/retrorsx/banner.jpg?v=47830d2d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/HunterBowTen/retroarch-ps3/releases/download/v0.1.84/retrorsx-0.1.84-portable.pkg",
+    "sha256": "a4e4ad11cfbfab83ae3eb5d8fded47e8143226948c77a6cef2b87ebb7d47e49c",
+    "titleId": "RRSX00001",
+    "appVer": "01.84"
+   }
+  },
+  {
    "id": "rise-of-the-triad",
    "name": "Rise of the Triad",
    "author": "stingziz0u",
@@ -3118,7 +3623,7 @@
     "HEN"
    ],
    "sizeMB": 31.75,
-   "downloads": 88,
+   "downloads": 89,
    "updated": "2026-10-26",
    "accent": "D86A36",
    "featured": false,
@@ -3158,7 +3663,7 @@
     "HEN"
    ],
    "sizeMB": 12.63,
-   "downloads": 14,
+   "downloads": 16,
    "updated": "2026-11-26",
    "accent": "366DD8",
    "featured": false,
@@ -3197,7 +3702,7 @@
     "HEN"
    ],
    "sizeMB": 1.87,
-   "downloads": 15,
+   "downloads": 16,
    "updated": "2026-11-26",
    "accent": "90ADD8",
    "featured": false,
@@ -3237,7 +3742,7 @@
     "HEN"
    ],
    "sizeMB": 3.95,
-   "downloads": 6405,
+   "downloads": 6422,
    "updated": "2026-11-02",
    "accent": "D86B38",
    "featured": false,
@@ -3276,7 +3781,7 @@
     "HEN"
    ],
    "sizeMB": 2.76,
-   "downloads": 1244,
+   "downloads": 1248,
    "updated": "2026-11-11",
    "accent": "D86B36",
    "featured": false,
@@ -3315,7 +3820,7 @@
     "CFW"
    ],
    "sizeMB": 0.77,
-   "downloads": 157,
+   "downloads": 159,
    "updated": "2026-04-30",
    "accent": "7B98D8",
    "featured": false,
@@ -3354,7 +3859,7 @@
     "HEN"
    ],
    "sizeMB": 1.05,
-   "downloads": 98236,
+   "downloads": 98546,
    "updated": "2020-04-21",
    "accent": "5173D8",
    "featured": false,
@@ -3394,7 +3899,7 @@
     "HEN"
    ],
    "sizeMB": 3.94,
-   "downloads": 799,
+   "downloads": 810,
    "updated": "2026-10-19",
    "accent": "36D874",
    "featured": false,
@@ -3418,6 +3923,46 @@
    }
   },
   {
+   "id": "srb2kart",
+   "name": "SRB2 Kart",
+   "author": "Mayo1970",
+   "version": "1.0",
+   "category": "games",
+   "tagline": "Kart racing fan game engine.",
+   "description": "A port of the SRB2 Kart engine. Game data is not included.",
+   "tags": [
+    "racing",
+    "port"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.53,
+   "downloads": 44,
+   "updated": "2026-12-24",
+   "accent": "D84236",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "First release. Place your srb2 files inside /devhdd0/data/srb2kart/. Please check this if you run into issues."
+    }
+   ],
+   "media": {
+    "cover": "art/srb2kart/cover.jpg?v=c5469277",
+    "banner": "art/srb2kart/banner.jpg?v=48808c07",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Mayo1970/srb2k-ps3/releases/download/1.0/srb2kart_ps3.pkg",
+    "sha256": "267f6a74dbeed3ea573e10c30170e5a6789b5c83188a64fc3bcb8a9efed179fe",
+    "titleId": "KARTPS300",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "tee-benchmark",
    "name": "TEE Benchmark",
    "author": "TheErsysEnding",
@@ -3434,7 +3979,7 @@
     "HEN"
    ],
    "sizeMB": 2.5,
-   "downloads": 90,
+   "downloads": 92,
    "updated": "2026-11-22",
    "accent": "D88059",
    "featured": false,
@@ -3475,7 +4020,7 @@
     "HEN"
    ],
    "sizeMB": 3.91,
-   "downloads": 92,
+   "downloads": 95,
    "updated": "2026-12-04",
    "accent": "6468D8",
    "featured": false,
@@ -3515,7 +4060,7 @@
     "HEN"
    ],
    "sizeMB": 0.42,
-   "downloads": 295,
+   "downloads": 298,
    "updated": "2026-10-01",
    "accent": "366BD8",
    "featured": false,
@@ -3555,7 +4100,7 @@
     "HEN"
    ],
    "sizeMB": 1.97,
-   "downloads": 2148,
+   "downloads": 2159,
    "updated": "2026-12-16",
    "accent": "D8A436",
    "featured": false,
@@ -3595,7 +4140,7 @@
     "HEN"
    ],
    "sizeMB": 1.78,
-   "downloads": 254,
+   "downloads": 257,
    "updated": "2026-11-22",
    "accent": "804ED8",
    "featured": false,
@@ -3635,7 +4180,7 @@
     "HEN"
    ],
    "sizeMB": 0.17,
-   "downloads": 497,
+   "downloads": 500,
    "updated": "2026-09-11",
    "accent": "FD973F",
    "featured": false,
@@ -3659,42 +4204,41 @@
    }
   },
   {
-   "id": "tyrquake",
-   "name": "TyrQuake",
-   "author": "stingziz0u",
-   "version": "1.6.1",
+   "id": "tictactoe",
+   "name": "Ultimate TicTacToe",
+   "author": "romangarms",
+   "version": "1.6.0",
    "category": "games",
-   "tagline": "The original Quake, running natively.",
-   "description": "A native PS3 port of TyrQuake, a maintained branch of the Quake source release. See the project page for which game files it needs.",
+   "tagline": "Tic-tac-toe inside tic-tac-toe.",
+   "description": "A simple board game with a twist.",
    "tags": [
-    "shooter",
-    "quake"
+    "puzzle"
    ],
    "compat": [
     "CFW",
     "HEN"
    ],
-   "sizeMB": 19.85,
-   "downloads": 111,
-   "updated": "2026-10-28",
-   "accent": "5376D8",
+   "sizeMB": 50.6,
+   "downloads": 27,
+   "updated": "2024-07-26",
+   "accent": "44D83D",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "1.6.1",
-     "notes": "Fucked up the log system, now it should be fixed, so your PS3's HDD won't blow up. my bad. edit: Confirmed to be fixed, thanks to eidosage for pointing this out!"
+     "v": "1.6.0",
+     "notes": "Requires CFW and DEX mode. DEX mode is a pretty simple toggle for most people running CFW, but make sure to do your research to do it correctly! It's entirely… Installs no problem, shows on XMB. When attempting to launch the…"
     }
    ],
    "media": {
-    "cover": "art/tyrquake/cover.jpg?v=ad9f1c8f",
-    "banner": "art/tyrquake/banner.jpg?v=75edd481",
+    "cover": "art/tictactoe/cover.jpg?v=0b016a72",
+    "banner": "art/tictactoe/banner.jpg?v=c78386e3",
     "shots": []
    },
    "package": {
-    "url": "https://github.com/stingziz0u/tyrquakecell/releases/download/v1.6.1/TyrQuake.pkg",
-    "sha256": "b3881ced94f58381a8d3889d4228fe357e435e405d4ad3c4421cb90fc1e0ae9c",
-    "titleId": "TYRQ00001",
+    "url": "https://github.com/romangarms/UltimateTicTacToePS3/releases/download/v1.6.0/XXYYYY-TEST11111_00-XXXXXXXXXXXXXXXX.pkg",
+    "sha256": "3b027e0d61865b39a807fb68731664654b31ae00b35c3496f8af27dfc0fcde94",
+    "titleId": "TEST11111",
     "appVer": "01.00"
    }
   },
@@ -3715,7 +4259,7 @@
     "HEN"
    ],
    "sizeMB": 4.48,
-   "downloads": 69,
+   "downloads": 79,
    "updated": "2026-12-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -3755,7 +4299,7 @@
     "HEN"
    ],
    "sizeMB": 9.57,
-   "downloads": 41,
+   "downloads": 43,
    "updated": "2026-11-07",
    "accent": "484BD8",
    "featured": false,
@@ -3795,7 +4339,7 @@
     "HEN"
    ],
    "sizeMB": 0.15,
-   "downloads": 148,
+   "downloads": 149,
    "updated": "2026-08-20",
    "accent": "A991D8",
    "featured": false,
@@ -3836,8 +4380,8 @@
     "CFW",
     "HEN"
    ],
-   "sizeMB": 13.83,
-   "downloads": 1046658,
+   "sizeMB": 14.53,
+   "downloads": 1047529,
    "updated": "2026-10-10",
    "accent": "4E6FD8",
    "featured": true,
@@ -3845,7 +4389,7 @@
    "changelog": [
     {
      "v": "1.47.50",
-     "notes": "Updated slaunch MOD based on the improvements included in slaunch-480i-crt by @morphiswin. PS3 load time for xmb, games and temperature pages improved by @HunterBowTen 1445 / Also suggested cache static files 1446. Added…"
+     "notes": "Added webMAN MOD Fan Control edition by @amaralhdaniel to Addons menu. Added support for RetroRSX. Updated slaunch MOD based on the improvements included in slaunch-480i-crt by @morphiswin. PS3 load time for xmb, games and…"
     }
    ],
    "media": {
@@ -3855,7 +4399,7 @@
    },
    "package": {
     "url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg",
-    "sha256": "cc2c226e3f8e9ed4291f46b0c70376abc51f7e5f0954033ed7ef9b6111880c8e",
+    "sha256": "a40713cc110665e9727e6d4650d5c020477a9efe1f8b3f608debe0515fc938eb",
     "titleId": "UPDWEBMOD",
     "appVer": "01.00"
    }
@@ -3878,7 +4422,7 @@
     "HEN"
    ],
    "sizeMB": 1.6,
-   "downloads": 1,
+   "downloads": 2,
    "updated": "2026-11-07",
    "accent": "F4983D",
    "featured": false,
@@ -3902,6 +4446,46 @@
    }
   },
   {
+   "id": "wii64",
+   "name": "Wii64",
+   "author": "MauroArgentino",
+   "version": "1.0.4",
+   "category": "retro",
+   "tagline": "Early N64 emulator proof of concept.",
+   "description": "A very old, experimental Mupen64 port. Expect problems.",
+   "tags": [
+    "emulator",
+    "n64"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.69,
+   "downloads": 3400,
+   "updated": "2020-05-14",
+   "accent": "3656D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.4",
+     "notes": "Funcionamiento en consola."
+    }
+   ],
+   "media": {
+    "cover": "art/wii64/cover.jpg?v=0bb5630f",
+    "banner": "art/wii64/banner.jpg?v=5f4d5d80",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/MauroArgentino/wii64-ps3/releases/download/1.0.4/Wii64-1.0.4-alpha_3.55HEN.pkg",
+    "sha256": "d6eed4c722b3d5128ed6300284f8820c91ee293c24d5b713c6244aad48c66cd4",
+    "titleId": "NPJA00001",
+    "appVer": "01.04"
+   }
+  },
+  {
    "id": "wiistation",
    "name": "PCSX-ReARMed",
    "author": "Jayglass1",
@@ -3918,7 +4502,7 @@
     "HEN"
    ],
    "sizeMB": 9.79,
-   "downloads": 54,
+   "downloads": 55,
    "updated": "2026-10-30",
    "accent": "FFFF69",
    "featured": false,
@@ -3958,7 +4542,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 111,
+   "downloads": 113,
    "updated": "2026-10-13",
    "accent": "9DD891",
    "featured": false,
@@ -3982,6 +4566,45 @@
    }
   },
   {
+   "id": "yo-player-psl1ght",
+   "name": "Yo! Player (PSL1GHT)",
+   "author": "RSX-CAT",
+   "version": "0.1.0-alpha.1",
+   "category": "tools",
+   "tagline": "A PSL1GHT video player.",
+   "description": "A PSL1GHT port of Yo! Player.",
+   "tags": [
+    "video"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.56,
+   "downloads": 2,
+   "updated": "2026-08-20",
+   "accent": "D84336",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.0-alpha.1",
+     "notes": "Diagnostic alpha for real-PS3 validation of the PSL1GHT port. Restores the Video / streaming-service XMB category (AT). Advertises process and SDK revision 3.30 for modern firmware libraries. Writes pre-library boot markers to…"
+    }
+   ],
+   "media": {
+    "cover": "art/yo-player-psl1ght/cover.jpg?v=15bb1e85",
+    "banner": "art/yo-player-psl1ght/banner.jpg?v=d89ab562",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/RSX-CAT/yo-player-psl1ght/releases/download/v0.1.0-alpha.1/yo-player-psl1ght.gnpdrm.pkg",
+    "sha256": "066f694bbcacb874b9584e6f04d7ec3600ba50429d030219b2c5a5c094f56b02",
+    "titleId": "YOPSL0001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "yo-player",
    "name": "Yo! Player",
    "author": "mohasi",
@@ -3998,7 +4621,7 @@
     "HEN"
    ],
    "sizeMB": 0.4,
-   "downloads": 1741,
+   "downloads": 1755,
    "updated": "2026-09-11",
    "accent": "D84336",
    "featured": false,
@@ -4019,6 +4642,46 @@
     "sha256": "7c1b1e62c9b13e0c99c72545e483fb3333f176971a2abf0e58ddb3e906fc9472",
     "titleId": "YOPLAYER1",
     "appVer": "01.91"
+   }
+  },
+  {
+   "id": "zluncher",
+   "name": "ZLuncher",
+   "author": "z330",
+   "version": "1.3.0",
+   "category": "tools",
+   "tagline": "Game launcher for webMAN MOD.",
+   "description": "A front end for the games already on your drive.",
+   "tags": [
+    "launcher",
+    "webman"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 7.75,
+   "downloads": 1,
+   "updated": "2026-12-21",
+   "accent": "4AAAD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.3.0",
+     "notes": "Auto-launch: detect failed webMAN mounts, don't exit to the XMB when auto-play could not be queued, ignore repeat launch presses, and only auto-play systems… Quick launch: Start in the grid, or X / on-screen button in game…"
+    }
+   ],
+   "media": {
+    "cover": "art/zluncher/cover.jpg?v=1d850618",
+    "banner": "art/zluncher/banner.jpg?v=71ffcb42",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/z330/zluncher/releases/download/v1.3.0/ZLuncher-1.3.0.pkg",
+    "sha256": "ecc935694666f93f93219801570a30152f6e3af7625f03d3c66f66331bd18e9c",
+    "titleId": "ZLUN00001",
+    "appVer": "01.30"
    }
   }
  ]

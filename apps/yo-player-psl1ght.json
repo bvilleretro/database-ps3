@@ -1,0 +1,17 @@
+{
+ "name": "Yo! Player (PSL1GHT)",
+ "author": "RSX-CAT",
+ "category": "tools",
+ "tagline": "A PSL1GHT video player.",
+ "description": "A PSL1GHT port of Yo! Player.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video"
+ ],
+ "requires": [],
+ "repo": "RSX-CAT/yo-player-psl1ght",
+ "asset": "yo-player-psl*ght.gnpdrm*.pkg"
+}
