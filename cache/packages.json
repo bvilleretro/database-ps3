@@ -12,7 +12,7 @@
    "tag": "v2.4.0",
    "date": "2026-10-17",
    "notes": "### Added\r\n\r\n* Manage Dreamcast Virtual Memory Card images (VMU)\r\n  - Supports `.BIN` and external formats (`.DCM`, `.VMU`)\r\n  - List, import, export, and delete DC saves inside VMU images\r\n  - Import/Export - Supported formats: `.VMI/VMS`, `.DCI`\r\n* Render PS2 3D icons properly (PS2 VMCs)\r\n* [Apollo Patch Engine v3.0.0](https://github.com/bucanero/apollo-lib)\r\n  - MGS Peace Walker decryption support for PSP saves.\r\n  - Fletcher-16 and Fletcher-32 checksums.\r\n  - New `[SW:]`, `[BSD:]`, `[LE:]` and `[BE:]` title prefixes, which can be combined.\r\n  - Save Wizard lines inside BSD scripts.\r\n  - Fix Several BSD byte-order bugs.\r\n  - Fix MicroPython `struct.pack_into` bug on 32-bit targets.\r\n  - Parser fixes for tabs and for unreadable `set pointer` arguments.\r\n* Custom save decryption support\r\n  - Dead or Alive 5\r\n  - Dead or Alive 5 Ultimate / Last Round\r\n* Custom checksum support\r\n  - Dead Space 3\r\n  - Dragon Ball Xenoverse\r\n\r\n### Fixed\r\n\r\n* Fixed PSP saves listing.\r\n* PS2 single save format fixes. (AR Max, CodeBreaker, PSU, XPS)\r\n* Fixed minor PS1 memcard issues.\r\n* Fixed a bug when reloading a virtual memcard after an update.\r\n\r\n### Misc\r\n\r\n* Add missing translation strings\r\n* Use mbedTLS library for cryptographic operations (AES, HMAC, SHA1, SHA256)\r\n  - Remove polarSSL dependency",
-   "downloads": 2354690
+   "downloads": 2354764
   }
  },
  "chiaki-ng": {
@@ -188,7 +188,7 @@
    "tag": "v0.0.5",
    "date": "2026-11-11",
    "notes": "**Experimental preview.** SalsaDS is not at full speed in every game yet, and you will see graphics and audio glitches. Tested on a real PS3 with HEN; CFW is untested.\n\n## What's new in v0.0.5\n\n- **Smoother pacing with 3D on the SPEs.** The PS3 now waits for the previous frame's flip after emulating the next one instead of before. In Sonic Rush Adventure, heavy scenes go from a locked 30 to 41-42 frames per second and light scenes stay at 60, on a real PS3.\n- **New experimental package, «SalsaDS RSX».** It draws the 3D on the PS3's GPU (the RSX) with 2x HD by default, and sends every scene that does not fit in the frame, or that the RSX cannot draw exactly like the DS, to the SPEs on its own. It is faster in heavy 3D scenes (Sonic Rush Adventure at about 50-56 frames per second on a real PS3), but it is still being tuned.\n- **Mario Kart DS: no more light lines on the track,** and Pokémon HeartGold's map no longer shows gaps between polygons (the edge rule of full-size polygons was corrected). Checked on a real PS3.\n- **Screens no longer swap for a single frame** in Metroid Prime Hunters (intro and menus) and Sonic Rush Adventure (intro, \"Press START\"): the top/bottom swap is now taken from the frame that was actually delivered. Checked on a real PS3.\n- **Plants vs. Zombies** no longer jumps into stale code after \"Start Adventure\" (JIT code pages were not invalidated on some overlay writes); it now starts and plays on a real PS3.\n- **Pokémon HeartGold:** saving and continuing a game works without the \"communication error\" (a minimal local Wi-Fi setup was missing).\n- **Faster ARM9 I/O paths:** block DMA, direct I/O from the recompiler, cheaper math registers and fewer ARM7 cache flushes.\n\nFiles you can create in `/dev_hdd0/salsads/` to go back to the previous behavior if a game misbehaves: `flip-temprano` (old frame pacing), `r3d-aristas-rc1` (old polygon edge rule), `pantallas-swap-anterior` (old screen swap), `dma-lento` and `es-lenta` (old ARM9 I/O paths), `vram7-vaciar-siempre` (old ARM7 flush). For «SalsaDS RSX»: `3d-spe` (3D on the SPEs) and `3d-rsx-1x` (native resolution instead of 2x HD). The ones from v0.0.4 still work.\n\n## Known issues\n\n- Scenes with a lot of 3D in Metroid Prime Hunters and Super Mario 64 DS can still drop below 60 fps: the limit there is the main DS CPU (ARM9).\n- Saving in Pokémon takes longer than on a real DS (around 15 seconds).\n- «SalsaDS RSX» is experimental: some scenes fall back to the SPEs at native resolution, and edge marking is not drawn on the RSX by default (HeartGold uses the SPEs for those frames).\n\n## How to use\n\n1. Install `salsads-v0.0.5-preview.pkg` (it replaces v0.0.4; it shows up as «SalsaDS» and draws the 3D on the SPEs at native resolution). This is the most tested option.\n2. Optional: also install `salsads-rsx-v0.0.5-preview.pkg` («SalsaDS RSX», experimental: 3D on the RSX with 2x HD). Both can be installed together and share the same folder and saves.\n3. Copy your own decrypted `.nds` dumps, with any name, to `/dev_hdd0/salsads/`.\n4. Open SalsaDS: pick a game with the D-pad or left stick (L1/R1 change page), X opens it, O quits SalsaDS.\n5. In game, hold SELECT + START for one second to return to the game list.\n\nIf something fails, please open an issue with your firmware (HEN or CFW and version), which package you used, and the file `/dev_hdd0/salsads/nucleo.log`.\n\nSHA-256 of `salsads-v0.0.5-preview.pkg`: `030991e19add9726d6fb35159fe92ec0caf768651d182135ae8a0f86f9564440`\n\nSHA-256 of `salsads-rsx-v0.0.5-preview.pkg`: `52cdd6e572ad2e1495475981d45d4d143df0578ed810713ca5d194ffcde369f7`\n\n---\n\n**Resumen en español:** ritmo nuevo con el 3D en los SPE (Sonic Rush Adventure en escenas pesadas pasa de 30 a 41-42 cuadros por segundo); nuevo paquete experimental «SalsaDS RSX» con el 3D en el RSX y HD 2× por omisión (lo que no cabe o no se ve igual va a los SPE; Sonic a 50-56); Mario Kart DS sin líneas claras en la pista y HeartGold sin huecos en el mapa; pantallas que ya no se cruzan un cuadro en Metroid y Sonic; Plants vs. Zombies ya arranca y se juega; HeartGold guarda y continúa sin «error de comunicación»; E/S del ARM9 más rápida. Problemas conocidos: escenas con mucho 3D en Metroid y SM64DS aún bajan de 60 por la CPU (ARM9); guardar en Pokémon tarda ~15 s; «SalsaDS RSX» es experimental.\n",
-   "downloads": 1248
+   "downloads": 1249
   }
  },
  "webman-mod": {
@@ -204,7 +204,7 @@
    "tag": "1.47.50",
    "date": "2026-10-10",
    "notes": "# What's new?\r\n❄️ Added webMAN MOD Fan Control edition by @amaralhdaniel to Addons menu  \r\n👾 Added support for RetroRSX\r\n📺 Updated slaunch MOD based on the improvements included in slaunch-480i-crt by @morphiswin\r\n🌡️ PS3 load time for xmb, games and temperature pages improved by @HunterBowTen #1445 / Also suggested cache static files #1446🆕\r\n🥇 Added detection for PS3HEN LV1 (Frameshift implementation by @aomsin2526 & @sagemono)🆕\r\n🐞 Fixed regression setting 0644 permissions to files uploaded to /dev_blind using FTP server (Thanks @Joonie86)\r\n📦 Added 3 new local Addons in wMM Update: one installs ps3-updatelist.txt and 2 for boot_plugins.txt to load wmm lite or full\r\n📚 Added more PS3 homebrews to webMAN MOD Update menu. Added 3 new sub-menus: Managers, Media Players, Tools.\r\n⏳ Added a wait of 15 seconds before apply the in-game fan speed increment in PS3HEN.\r\n⌚ Added support for custom DATE_URL in LANG_xx.TXT. Fixed `zone` parameter in online date.php\r\n👾 Added support for launching N64 roms from wm_proxy with webMAN MOD unloaded\r\n🐞 Fixed the way the in-game increment in the manual fan speed is applied in PS3HEN\r\n🐞 Fixed mounting ROMS in .zip, .rar, 7z format. BTW salsa64 0.2.15v by @kadorna1 now supports these formats.\r\n0️⃣ New \"unload\" option in /setup.ps3 -> Media XMB to mount games using wm_proxy. wMM is unloaded after mapping wm_proxy.\r\n🎮 Added SELECT+START to /pad.html and up to 4 configurable virtual combos\r\n🎮 Added salsa64, PPSSPP PS3, scummVM, NotDC, UAE4ALL2 HD PS3, pSNES, pNES, pGEN, pFBNEO to update menu\r\n~~⭐ Improved FTP server upload/download performance using code by IA~~ (reverted due FTP transfers resulted to be slower)\r\n🎉 N64 support using salsa64 0.2.9 or later: Scan & launch N64 games from XMB. Thanks @ricowp8\r\n📦 Added PKG installer and Virtual PAD buttons to web GUI side menu for PC/mobile.\r\n🩹 Fixed noBD patch not static on 28nm superslims (Thanks @aomsin2526) #1413\r\n⛔ Fixed various network issues on noBT #1328 (Thanks @rbrit32)\r\n🫣 PS3MAPI peek/poke fix for qCFW by @W0lf4llo #1415\r\n📁 Added new Emulators submenu in Update webMAN MOD menu \r\n🛜 Various fixes for /netstatus.ps3 command #1414 (Thanks @rbrit32 for the reports)\r\n🔢 New web command `/fps.ps3` to toggle VshFpsCounter plugin\r\n🕐 Added links to access `/pad.html`, `/oc.html` and toggle VshFpsCounter plugin from `/cpursx.ps3` \r\n🖼️ Added support for `<rom-name>.ICON0.PNG` as optional media file to be used as XMB icon when a ROM is mounted\r\n⚙️ Show webMAN MOD version in `/setup.ps3`\r\n🔧 Updated **gx** configs from @kamilb880 repository\r\n🎮 pad.html now takes remote IP address from current URL\r\n\r\nThanks to @aomsin2526 and @Evilnat for the new LV1 offsets for overclocking on-demand.\r\n<hr>\r\n💡 <b>If you like webMAN MOD, then feel free to contribute with a *small donation</font>*, I'd really appreciate it!<BR>\r\n&nbsp;  &nbsp; &nbsp; <a href=\"https://www.paypal.me/aldostools\">paypal.me/aldostools</a> or <a href=\"https://donate.aldostools.org\">donate.aldostools.org</a> (Funds are mainly to cover the high server costs)</b><br>\r\n<br>\r\n<a href=\"http://ps3.aldostools.org/links.html\"><b>Download:</b></a> <a href=\"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg\">Covers Pack [PS3]</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg\">Covers Pack [PSX/PS2]</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_CE.pkg\">Retro Arch CE</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/tag/Launchers\">Launchers</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/tag/Addons\">Addons</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/tag/Themes\">Themes</a>  &bull; <a href=\"https://github.com/aldostools/webMAN-MOD/wiki\">Wiki</a> &bull; <a href=\"https://github.com/aldostools/resources\">More</a>\r\n",
-   "downloads": 1047539
+   "downloads": 1047610
   }
  },
  "cell-8": {
@@ -380,7 +380,7 @@
    "tag": "4.91",
    "date": "2024-02-27",
    "notes": "![Current](https://img.shields.io/github/v/release/aldostools/IRISMAN?label=Current%20Release) ![Downloads](https://img.shields.io/github/downloads/aldostools/IRISMAN/total?logo=github&label=GitHub%20Downloads)\r\n\r\n🎱 Support for CFW/HFW 4.91\r\n🐍 Includes latest Mamba 8.4 (20230307) with support for 4.91 PEX \r\n🎥 Updated exFAT Manager 0.12 🆕\r\n🎥 Includes deank's Movian M7 7.0.2\r\n\r\n\r\n<hr>\r\n💡 <b>If you like IRISMAN, then feel free to contribute with a *small donation</font>*, I'd really appreciate it!<BR>\r\n&nbsp;  &nbsp; &nbsp; <a href=\"https://www.paypal.me/aldostools\">https://www.paypal.me/aldostools</a> (Funds are mainly to cover the high server costs)</b><br>\r\n",
-   "downloads": 636141
+   "downloads": 636248
   }
  },
  "lbp-patcher": {
@@ -668,7 +668,7 @@
    "tag": "v0.2.16",
    "date": "2026-11-02",
    "notes": "**Preview release.** Conker's Bad Fur Day can now be finished: the Great Mighty Poo sings again and the last chapter no longer goes black. FIFA 99 no longer hangs after a match, the Donkey Kong 64 rap has its music back, and Dr. Mario 64 no longer shows a white background. Salsa64 is a Nintendo 64 emulator for the PlayStation 3 (homebrew, HEN or CFW), built around the Cell.\n\n*Español abajo.*\n\n## Fixed\n\n- **Conker's Bad Fur Day:**\n  - The Great Mighty Poo opens his mouth again when you enter Sweet Melody straight from the Chapters menu (#3). The game started the song, but our emulated CPU, faster per instruction than the real one, made the game give up on it before the sound thread had started it.\n  - After the elevator at the end of Heist, the cutscene and the vault are drawn again instead of a black screen with lines (#68). From there on the game uses another variant of its graphics microcode, which Salsa64 now recognises by its code instead of its name.\n  - In the fight in the vault, the models no longer flicker in and out (#68). The starfield seen through the airlock is drawn one star at a time and filled the graphics output; that buffer is larger now, with no extra memory use.\n- **FIFA 99:**\n  - The screen no longer stays black after a match when you choose Continue (#69). An emulator copy of the last menu frame overwrote a block of the game's memory when the match started.\n  - The picture no longer shakes up and down in the menus and during matches (#69). Resident Evil 2 and the Rogue Squadron menus use the same video mode and should stop shaking too.\n- **Donkey Kong 64:** the DK Rap intro has its music from the start, in sync with the lyrics (#51).\n- **Dr. Mario 64:** the bottle and the panels are no longer white (#62, a 0.2.15 regression). LEGO Racers keeps its fix from 0.2.15.\n\nEach fix can be turned off with a file in `/dev_hdd0/salsa64/` if a game misbehaves: `conker-musica-vieja`, `conker-ucode-viejo`, `espejo-pisa-otras`, `vi-escalado-campos`, `dk64-musica-vieja` and `alfa-fragmento`.\n\n## Known issues\n\n- Dr. Mario 64: the pills are not visible while they fall into the bottle.\n- Vigilante 8: 2nd Offense: some characters and missiles still look wrong.\n- The Powerpuff Girls: Chemical X-traction: character models are invisible.\n- GoldenEye 007 and Perfect Dark still drop to about 45–50 fps in the heaviest scenes (CPU).\n\nThe full list is in [CHANGELOG.md](https://github.com/ricowp81/Salsa64/blob/main/CHANGELOG.md).\n\n## Install\n\nInstall `salsa64.pkg` (or `salsa64-v0.2.16.pkg`, the same file) with Package Manager, or let webMAN MOD update it. Use your own game backups.\n\n---\n\n## Español\n\n**Versión preliminar.** Conker's Bad Fur Day ya se puede terminar: el Great Mighty Poo vuelve a cantar y el último capítulo ya no queda en negro. FIFA 99 ya no se cuelga después de un partido, el rap de Donkey Kong 64 recupera su música y Dr. Mario 64 ya no sale con fondo blanco.\n\n### Corregido\n\n- **Conker's Bad Fur Day:**\n  - El Great Mighty Poo vuelve a abrir la boca al entrar a Sweet Melody directo desde Chapters (#3). El juego arrancaba la canción, pero nuestro CPU emulado, más rápido por instrucción que el real, hacía que el juego la diera por perdida antes de que el hilo de sonido la empezara.\n  - Después del ascensor del final de Heist, la cinemática y la bóveda vuelven a verse en lugar de una pantalla negra con líneas (#68). Desde ahí el juego usa otra variante de su microcódigo gráfico, que Salsa64 ahora reconoce por su código y no por su nombre.\n  - En la pelea de la bóveda, los modelos ya no aparecen y desaparecen (#68). El cielo de estrellas que se ve por la escotilla se dibuja estrella por estrella y llenaba la salida gráfica; ese espacio ahora es mayor, sin usar más memoria.\n- **FIFA 99:**\n  - La pantalla ya no queda en negro al darle a «Continue» después de un partido (#69). Una copia del último cuadro del menú pisaba un bloque de memoria del juego al empezar el partido.\n  - La imagen ya no vibra en los menús ni en los partidos (#69). Resident Evil 2 y los menús de Rogue Squadron usan el mismo modo de video y también deberían dejar de vibrar.\n- **Donkey Kong 64:** la intro del DK Rap tiene su música desde el principio, sincronizada con la letra (#51).\n- **Dr. Mario 64:** el frasco y los paneles ya no salen en blanco (#62, regresión de la 0.2.15). LEGO Racers conserva su arreglo de la 0.2.15.\n\nCada arreglo se puede apagar con un archivo en `/dev_hdd0/salsa64/` si un juego se porta mal: `conker-musica-vieja`, `conker-ucode-viejo`, `espejo-pisa-otras`, `vi-escalado-campos`, `dk64-musica-vieja` y `alfa-fragmento`.\n\n### Problemas conocidos\n\n- Dr. Mario 64: las píldoras no se ven mientras caen al frasco.\n- Vigilante 8: 2nd Offense: algunos personajes y misiles todavía se ven mal.\n- The Powerpuff Girls: Chemical X-traction: los modelos de los personajes no se ven.\n- GoldenEye 007 y Perfect Dark todavía bajan a unos 45–50 cuadros en las escenas más pesadas (CPU).\n\n### Instalación\n\nInstala `salsa64.pkg` (o `salsa64-v0.2.16.pkg`, el mismo archivo) con Package Manager o deja que webMAN MOD lo actualice. Usa tus propios respaldos.\n",
-   "downloads": 6422
+   "downloads": 6424
   }
  },
  "savesync": {
@@ -796,7 +796,7 @@
    "tag": "r6.4",
    "date": "2025-02-23",
    "notes": "## Added\r\n\r\n- Upgraded networking code to use cURL library + polarSSL (HTTPS support w/ TLS 1.2)\r\n- Added webMan Mod plugin option (won't load Artemis plugin and will rely on wMM)\r\n- Create application folders if needed\r\n\r\n## Fixed\r\n\r\n- Fixed crash when sorting `.ncl` cheat files with invalid codes\r\n\r\n## Misc\r\n\r\n- Update offline cheat database with latest codes\r\n- Removed illegal characters from `.ncl` cheat files\r\n- Removed `mod/Haxxxen` plugin",
-   "downloads": 347117
+   "downloads": 347119
   }
  },
  "barulandia": {
@@ -844,7 +844,7 @@
    "tag": "v0.3",
    "date": "2026-12-24",
    "notes": "Changes:\r\n- Added Emojis partial support.\r\n- Using XMB Button icons from `imagefont.bin` in console's memory.\r\n- Fixed some bugs.\r\n- Can now exit from XMB via Settings menu.",
-   "downloads": 11
+   "downloads": 12
   }
  },
  "crt-toolset": {
@@ -860,7 +860,7 @@
    "tag": "v1.6.1",
    "date": "2026-11-21",
    "notes": "# CRT Toolset v1.6.1: SCART RGB DVD fix\n\nEverything in v1.6.0 (single-SD-family 240p/288p, HDMI custom resolutions)\nplus a new menu, **SCART RGB DVD fix**.\n\n## What it does\n\nOn a SCART RGB setup, the PS3's native DVD and Blu-ray player switches the AV\nMULTI output from RGB to component video, so the picture turns green or purple.\nThis release bundles the plugin that fixes it and lets you turn it on from the\napp.\n\n- **Load now until reboot:** installs the plugin into `/dev_hdd0/plugins/` and\n  loads it into a free VSH slot. Nothing is unloaded.\n- **Load at every boot:** adds or removes the plugin's line in\n  `/dev_hdd0/boot_plugins.txt`. The original list is saved once as\n  `boot_plugins.txt.crt-backup`, the new list is read back, and the original is\n  restored if the readback differs.\n- **About / credits.**\n\nSet Video Output to **AV MULTI / SCART with RGB**. Play a DVD or Blu-ray from\nthe XMB; the plugin keeps the output RGB. HDMI is not affected.\n\n## Credit\n\nThe fix is **RGB DVD Patch for PS3** (`disc_rgb_fix` 2.1.3) by **WeebLabs**,\nMIT licence: https://github.com/WeebLabs/RGB-DVD-Patch-for-PS3. It is included\nunmodified (SHA-256\n`aff98e5da5b8d0826ab1e9e645d51e7bfd37ffb1027903056b60d7a6f13b1ca1`) with its\nlicence text (`WeebLabs-LICENSE.txt` in the app's USRDIR). All credit for the\nmechanism and plugin goes to them. This project only adds the menu and the boot\noption.\n\n## Validation\n\n- PROVEN (owner, Evilnat 4.93, SCART RGB, DVD): picture correct, both loaded at\n  runtime and loaded from `boot_plugins.txt` after a reboot. Log lines\n  `REWRITE: DVD-start batch kept RGB` and `send result 0x74`.\n- CLAIMED (plugin author): written and tested on Evilnat 4.92 + Cobra 8.5. The\n  plugin checks the exact VSH send wrapper and does nothing if it differs;\n  the same bytes were found in the 4.93 VSH.\n- UNKNOWN: Blu-ray on 4.93, other firmware, other CFW.\n\n## Build\n\n`python -B tools/build_ps3_app.py --sd-timing-fix` -> `CRT-Toolset-1.6.1.pkg`,\nAPP_VER 01.82, in-app `1.6.1`.\n\nSHA-256: `1609ff9a6b620b1142f8ccd9bba08e2ac2f9db48e452351fa355150b310841c1`\n\n## If the console fails to boot after adding a plugin\n\nStart Recovery Mode and choose Restart System. On Evilnat this boots without\nplugins. Then remove the line from `boot_plugins.txt` (or restore\n`boot_plugins.txt.crt-backup`).\n",
-   "downloads": 603
+   "downloads": 604
   }
  },
  "dragonfly-quake": {
@@ -1020,7 +1020,7 @@
    "tag": "v0.9.8",
    "date": "2026-12-23",
    "notes": "First alpha of JellyPS3, an unofficial native Jellyfin client for PS3 consoles with HEN or a custom firmware (CFW).\r\n\r\n**It was only used on one PS3 with HEN, on a wired network.** CFW, Wi-Fi and picture subtitles (Blu-ray, DVD) were never tried on a console. Reports are welcome.\r\n\r\n## What it does\r\n\r\n- Sign-in with Quick Connect or a password, over HTTPS (TLS 1.2 and 1.3)\r\n- Home page, libraries, series by season, search, posters\r\n- H.264 films up to 1080p, 30 pictures a second and 20 Mbit/s played without conversion; the server converts the rest\r\n- Pause, seeking, resuming where you stopped, shared with your other Jellyfin apps\r\n- Choice of audio track and subtitles\r\n- Next episode by itself; intros and credits skipped, with a server plugin such as Intro Skipper\r\n- English and French\r\n\r\n## Installing\r\n\r\n1. Download the `.pkg` and copy it to the root of a FAT32 USB drive.\r\n2. With HEN, enable HEN first. Then Package Manager > Install Package Files.\r\n3. Start JellyPS3 from the Game column.\r\n\r\nButtons, known limits and help: [installation guide](https://github.com/HulkHogan6262/JellyPS3/blob/v0.9.8/docs/INSTALL.md).\r\nThe session is kept unencrypted on the console's disk: sign out before lending or selling it.\r\n\r\nNot affiliated with, endorsed by or supported by Jellyfin or Sony Interactive Entertainment.\r\n",
-   "downloads": 4
+   "downloads": 5
   }
  },
  "larry-magic-scarf": {
@@ -1068,7 +1068,7 @@
    "tag": "1.41",
    "date": "2022-01-02",
    "notes": "Add : On dump BR functions, it checks if sys_storage_read succeeded. See notes (1).\r\nAdd : Toggle in \"Settings/Blu-Ray dumper\" to disable/enable the check on sys_storage_read.\r\nAdd : Toggle in \"Settings/Blu-Ray dumper\" to add an embedded 3k3y header inside the iso.\r\nRemove : Disc key 3k3y header. See note (2).\r\nAdd : A result screen is displayed just after the dumping process finished.\r\nFix : IRD build, sometimes the iso header length was too big.\r\nAdd : Decrypt EDAT/SDAT.\r\nFix : JB md5 check, it removes the ultimate dot from filename. See: https://www.psx-place.com/threads/34448\r\nAdd : Dump files for redump.org. It generates the same files as GetKey-r2-GameOS.\r\nFix : Freeze when creating directory inside ntfs/exFAT devices. (bug introduced in v1.39)\r\nAdd : DynaRec by IngPereira and DeanK. Tested with ps3sx https://github.com/Zarh/ps3sx\r\nFix : Issue with IRD build on region hashes and Data2.\r\nAdd : TranslateMGZ, it's a tools to translate ManaGunZ with LibreTranslate API.\r\nAdd : Flow3D setting to align game boxes.\r\nAdd : Flow3D setting to adjust gap between game boxes.\r\nChange : Flow3D, I increased the zoom of the selected game case (press L3).\r\nFix : Square picture 320x320 used by webMAN MOD and sman in XMB won't be stretched anymore.\r\nAdd : PS3 hdd unlock by 3141card. Go to Setting>System>Hdd0 unlock.\r\n\r\nNotes:\r\n(1) This is mostly for damaged disc, some sectors might be unreadable because of scratches.\r\nIt will try to read the damaged sector 30 times. You can change the amount of attempts in settings.\r\nIf it's still no readable, the process will stop or continue according to what is set in settings.\r\n(2) I removed it because I don't see the point of having this file alone, I didn't find any tool using it.\r\nTo have a backup with an embedded 3k3y header go to \"Settings/Blu-Ray dumper\" and enable \"Include 3k3y header\".\r\n\r\nSpecial Note about IRD database:\r\n- The database won't accept upload of ird made by a version older than 1.41.\r\n- You can download IRD on : http://ps3ird.free.fr\r\n\r\nMD5:\r\n7693629675c2f4d3f8986bae1c314903  FileManager_v1.41.pkg\r\n046cb58d5bd59cbfda7dc7f4e214c3cb  ManaGunZ_v1.41.pkg\r\n",
-   "downloads": 286635
+   "downloads": 286644
   }
  },
  "managunz": {
@@ -1084,7 +1084,7 @@
    "tag": "1.41",
    "date": "2022-01-02",
    "notes": "Add : On dump BR functions, it checks if sys_storage_read succeeded. See notes (1).\r\nAdd : Toggle in \"Settings/Blu-Ray dumper\" to disable/enable the check on sys_storage_read.\r\nAdd : Toggle in \"Settings/Blu-Ray dumper\" to add an embedded 3k3y header inside the iso.\r\nRemove : Disc key 3k3y header. See note (2).\r\nAdd : A result screen is displayed just after the dumping process finished.\r\nFix : IRD build, sometimes the iso header length was too big.\r\nAdd : Decrypt EDAT/SDAT.\r\nFix : JB md5 check, it removes the ultimate dot from filename. See: https://www.psx-place.com/threads/34448\r\nAdd : Dump files for redump.org. It generates the same files as GetKey-r2-GameOS.\r\nFix : Freeze when creating directory inside ntfs/exFAT devices. (bug introduced in v1.39)\r\nAdd : DynaRec by IngPereira and DeanK. Tested with ps3sx https://github.com/Zarh/ps3sx\r\nFix : Issue with IRD build on region hashes and Data2.\r\nAdd : TranslateMGZ, it's a tools to translate ManaGunZ with LibreTranslate API.\r\nAdd : Flow3D setting to align game boxes.\r\nAdd : Flow3D setting to adjust gap between game boxes.\r\nChange : Flow3D, I increased the zoom of the selected game case (press L3).\r\nFix : Square picture 320x320 used by webMAN MOD and sman in XMB won't be stretched anymore.\r\nAdd : PS3 hdd unlock by 3141card. Go to Setting>System>Hdd0 unlock.\r\n\r\nNotes:\r\n(1) This is mostly for damaged disc, some sectors might be unreadable because of scratches.\r\nIt will try to read the damaged sector 30 times. You can change the amount of attempts in settings.\r\nIf it's still no readable, the process will stop or continue according to what is set in settings.\r\n(2) I removed it because I don't see the point of having this file alone, I didn't find any tool using it.\r\nTo have a backup with an embedded 3k3y header go to \"Settings/Blu-Ray dumper\" and enable \"Include 3k3y header\".\r\n\r\nSpecial Note about IRD database:\r\n- The database won't accept upload of ird made by a version older than 1.41.\r\n- You can download IRD on : http://ps3ird.free.fr\r\n\r\nMD5:\r\n7693629675c2f4d3f8986bae1c314903  FileManager_v1.41.pkg\r\n046cb58d5bd59cbfda7dc7f4e214c3cb  ManaGunZ_v1.41.pkg\r\n",
-   "downloads": 274612
+   "downloads": 274623
   }
  },
  "multiman-mod": {
@@ -1260,7 +1260,7 @@
    "tag": "v0.5.2",
    "date": "2020-04-21",
    "notes": "v0.5.2 - fix ntfs and ex/fat mount/unmount on both USB ports",
-   "downloads": 98546
+   "downloads": 98558
   }
  },
  "spotify-ps3": {
@@ -1276,7 +1276,7 @@
    "tag": "v1.0.0",
    "date": "2026-10-19",
    "notes": "Spotify Connect receiver for PS3 (title ID SPPS30000).\r\n\r\n- Pick \"PS3\" in the Spotify app's device list to play on the console\r\n- Music player with focus mode and the phone's queue as Up Next\r\n- Synced lyrics (Spotify, LRCLIB fallback); Triangle toggles\r\n- 96/160/320 kbps quality, Sign out in Settings\r\n\r\nInstall: copy the .pkg to the PS3 and install it from Package Manager.",
-   "downloads": 810
+   "downloads": 811
   }
  },
  "tee-benchmark": {
@@ -1404,7 +1404,7 @@
    "tag": "v2.5.3",
    "date": "2026-12-23",
    "notes": "### Changes\n\n* Fixed \"The list's licence is not valid\" stopping some downloads. If a list has text in place of a licence, the title now downloads.\n* If no licence is found, PKG Manager tells you the game may not start without one.\n\n### Install\n\nTo update on PS3, open **Settings → System → Software update** and follow the on-screen instructions.\n\nFor a fresh install, download `PKGManager.pkg` from Assets below.\n\n- **PS3** — Copy the package to the root of a FAT32 USB drive or to `/dev_hdd0/packages/`. On the XMB, select **Game → Package Manager → Install Package Files** and choose the package. Launch PKG Manager from **Network**.\n- **RPCS3** — Choose **File → Install Packages/Raps/Edats** and select the package.\n\n### Desktop apps (Linux, Windows, macOS)\n\nThe same app for computers, to browse the lists and download packages to the computer (it installs nothing; copy the packages to the PS3 yourself). Vanilla: no keys and no lists set up. Each archive has a README.txt.\n\n- `PKGManager-2.5.3-linux-x86_64.tar.gz`\n- `PKGManager-2.5.3-macos-arm64.zip`\n- `PKGManager-2.5.3-windows-x86_64.zip`\n\n### Source code\n\nThe complete corresponding source for this package is the tag [v2.5.3](https://github.com/HunterBowTen/ps3-pkg-manager/tree/v2.5.3) (GPL-3.0-or-later; licences and attribution in NOTICE and licenses/).\n",
-   "downloads": 2170
+   "downloads": 2171
   }
  },
  "ps3mio": {
@@ -1884,7 +1884,7 @@
    "tag": "v1.2.1",
    "date": "2026-12-09",
    "notes": "Novo visual para o capítulo dois! Agora em HD!\r\nNew look for chapter two! Now in HD!\r\n",
-   "downloads": 814
+   "downloads": 815
   }
  },
  "crispy-doom": {
@@ -1900,7 +1900,7 @@
    "tag": "1.6",
    "date": "2026-11-26",
    "notes": "Music packs: recorded soundtracks (such as the SC-55 packs of [sc55.duke4.net](https://sc55.duke4.net/)) play instead of the MIDI. They go in the game's USRDIR/music-packs/ (made by the PKG) or in /dev_hdd0/data/crispycell/music/ (shared by the four games). Each pack can be in a folder of its own (doom1/, doom2/...).\r\nEach song is found by its original MIDI (the pack's .cfg, its file name, or the song's name inside the file name). A song no pack has plays as MIDI, so a Doom II level with only the Doom pack still has music.\r\nOgg Vorbis, MP3 and FLAC, with loop tags (LOOP_START/LOOP_END, LOOPSTART/LOOPLENGTH).\r\nOptions > Crispness > Audible > Music now goes OPL > each SoundFont > PACK + OPL / PACK + SoundFont, switchable while playing. The songs the pack lacks play on the synth chosen before it.\r\nThe log shows the memory in use after each SoundFont or song (mem) and what the packs have (musicpack).",
-   "downloads": 471
+   "downloads": 472
   }
  },
  "fallout-ce": {
@@ -1916,7 +1916,7 @@
    "tag": "v0.1.0",
    "date": "2026-08-04",
    "notes": "# Fallout 1 (CE Port) for PlayStation 3\r\n\r\nNative PS3 homebrew port of Fallout 1, built on\r\n[Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce).\r\nNo CFW required — PS3HEN is enough. Also runs under RPCS3.\r\n\r\n**These packages contain no game data.** You need a legal copy of Fallout 1\r\n(GOG / Steam / Epic) and must copy its files onto the console after installing.\r\n\r\n## Files\r\n\r\n| File | Target |\r\n|------|--------|\r\n| `fallout1-ce-ps3-hen.pkg` | Real PS3 (PS3HEN) |\r\n| `fallout1-ce-ps3-rpcs3.pkg` | RPCS3 emulator |\r\n\r\nVerify downloads against `SHA256SUMS.txt`.\r\n\r\n## Installing\r\n\r\n**Real console (PS3HEN):**\r\n\r\n1. Copy `fallout1-ce-ps3-hen.pkg` to the root of a FAT32 USB drive.\r\n2. On the console, open Package Installer and install it.\r\n3. Copy your game files (see below), then launch **Fallout 1 (CE Port)**.\r\n\r\n**RPCS3:**\r\n\r\n1. `File → Install Packages`, select `fallout1-ce-ps3-rpcs3.pkg`.\r\n2. Copy your game files into RPCS3's virtual drive at the same path, then boot\r\n   the title.\r\n\r\n## Game data\r\n\r\nCopy these from the root of your PC installation of Fallout 1 into:\r\n\r\n```\r\n/dev_hdd0/game/FALL1CE00/USRDIR/\r\n    ├── MASTER.DAT\r\n    ├── CRITTER.DAT\r\n    ├── DATA/\r\n    └── fallout.cfg      (optional)\r\n```\r\n\r\nOn a real console use FTP or a USB drive; under RPCS3 copy directly into its\r\n`dev_hdd0` folder. Filename case does not matter. Saves are written to\r\n`DATA/SAVEGAME/` in the same directory.\r\n\r\nIf the game starts and exits immediately, the data is not in this directory.\r\n\r\n## Controls\r\n\r\n| Input | Action |\r\n|-------|--------|\r\n| Left stick | Cursor |\r\n| Right stick | Scroll map |\r\n| ✕ | Left click (action / move) |\r\n| ○ | Right click (cycle cursor mode) |\r\n| R2 (hold) | 3× cursor speed |\r\n| R1 | Cycle weapon mode |\r\n| L1 | Swap active hand |\r\n| L2 | End turn (combat) |\r\n| Square | Inventory |\r\n| Triangle | Character screen |\r\n| D-pad ↑ / ↓ | PIP-Boy / Skilldex |\r\n| D-pad ← / → | Enter combat / End combat |\r\n| Start / Select | Game menu / Automap |\r\n\r\nText fields (character name, save description, the \"Tell me about\" dialogue\r\nfield) open the PS3 on-screen keyboard automatically, pre-filled with the\r\ncurrent value. A USB keyboard and mouse also work if you prefer.\r\n\r\n## Notes\r\n\r\n- Renders at the game's native 640×480; the hi-res patch is not supported.\r\n- Movies, audio, speech and saves all work.\r\n- Under RPCS3, keep the log level low (`Log` → Fatal/Success) for long sessions.\r\n",
-   "downloads": 166
+   "downloads": 167
   }
  },
  "fbneo-rl": {
@@ -1932,7 +1932,7 @@
    "tag": "v2.30",
    "date": "2021-04-28",
    "notes": "",
-   "downloads": 22583
+   "downloads": 22584
   }
  },
  "nblood": {
@@ -1948,7 +1948,7 @@
    "tag": "1.1.2",
    "date": "2026-12-06",
    "notes": "Suckin' Grits on Route 66 loads again\r\n\r\n-Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in addons/route66. now an add-on's or a mod's own folder always comes first, and USRDIR last. all four games.\r\n-Route 66's files no longer need to be renamed: with GAME66.CON in addons/route66 the launcher uses it as the script, and TILESA66.ART / TILESB66.ART are read in place of TILES009.ART / TILES023.ART. the renamed way (its own GAME.CON, TILES009.ART, TILES023.ART) still works. its maps go in addons/route66/ROUTE66/.",
-   "downloads": 316
+   "downloads": 317
   }
  },
  "ps3xhumed": {
@@ -1964,7 +1964,7 @@
    "tag": "1.1.2",
    "date": "2026-12-06",
    "notes": "Suckin' Grits on Route 66 loads again\r\n\r\n-Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in addons/route66. now an add-on's or a mod's own folder always comes first, and USRDIR last. all four games.\r\n-Route 66's files no longer need to be renamed: with GAME66.CON in addons/route66 the launcher uses it as the script, and TILESA66.ART / TILESB66.ART are read in place of TILES009.ART / TILES023.ART. the renamed way (its own GAME.CON, TILES009.ART, TILES023.ART) still works. its maps go in addons/route66/ROUTE66/.",
-   "downloads": 155
+   "downloads": 156
   }
  },
  "redneck-rampage": {
@@ -1980,7 +1980,7 @@
    "tag": "1.1.2",
    "date": "2026-12-06",
    "notes": "Suckin' Grits on Route 66 loads again\r\n\r\n-Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in addons/route66. now an add-on's or a mod's own folder always comes first, and USRDIR last. all four games.\r\n-Route 66's files no longer need to be renamed: with GAME66.CON in addons/route66 the launcher uses it as the script, and TILESA66.ART / TILESB66.ART are read in place of TILES009.ART / TILES023.ART. the renamed way (its own GAME.CON, TILES009.ART, TILES023.ART) still works. its maps go in addons/route66/ROUTE66/.",
-   "downloads": 184
+   "downloads": 185
   }
  },
  "tyrquake": {
@@ -1996,7 +1996,7 @@
    "tag": "v1.6.1",
    "date": "2026-10-28",
    "notes": "Fucked up the log system, now it should be fixed, so your PS3's HDD won't blow up. my bad\r\n\r\nedit: Confirmed to be fixed, thanks to eidosage for pointing this out!",
-   "downloads": 112
+   "downloads": 113
   }
  }
 }
