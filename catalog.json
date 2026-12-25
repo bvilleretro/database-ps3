@@ -19,7 +19,7 @@
     "HEN"
    ],
    "sizeMB": 12.39,
-   "downloads": 647,
+   "downloads": 651,
    "updated": "2026-12-04",
    "accent": "6E36D8",
    "featured": false,
@@ -59,7 +59,7 @@
     "HEN"
    ],
    "sizeMB": 5.74,
-   "downloads": 71,
+   "downloads": 47,
    "updated": "2026-12-24",
    "accent": "D83E36",
    "featured": false,
@@ -77,7 +77,7 @@
    },
    "package": {
     "url": "https://github.com/jpolo1224/3dland-ps3/releases/download/1.1/3dland.pkg",
-    "sha256": "3ab4a351b2444ce37b7a2ea337cb7ad03455737363d27b29f338a317dcc7065c",
+    "sha256": "34bc82da002e7a59dbd63d34f165b7395a1042d457c734ee81f2289b316e243c",
     "titleId": "SM3LPS301",
     "appVer": "01.01"
    }
@@ -139,7 +139,7 @@
     "HEN"
    ],
    "sizeMB": 4.68,
-   "downloads": 16,
+   "downloads": 21,
    "updated": "2026-12-24",
    "accent": "D88936",
    "featured": false,
@@ -221,7 +221,7 @@
     "HEN"
    ],
    "sizeMB": 5.97,
-   "downloads": 2355002,
+   "downloads": 2355479,
    "updated": "2026-10-17",
    "accent": "36D8A1",
    "featured": true,
@@ -261,7 +261,7 @@
     "HEN"
    ],
    "sizeMB": 6.88,
-   "downloads": 347122,
+   "downloads": 347141,
    "updated": "2025-02-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -498,7 +498,7 @@
     "HEN"
    ],
    "sizeMB": 13.45,
-   "downloads": 819,
+   "downloads": 821,
    "updated": "2026-12-09",
    "accent": "FF8361",
    "featured": false,
@@ -578,7 +578,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 1873,
+   "downloads": 1874,
    "updated": "2026-09-11",
    "accent": "46BDD8",
    "featured": false,
@@ -618,7 +618,7 @@
     "HEN"
    ],
    "sizeMB": 0.68,
-   "downloads": 321,
+   "downloads": 322,
    "updated": "2026-12-16",
    "accent": "D83638",
    "featured": false,
@@ -736,7 +736,7 @@
     "HEN"
    ],
    "sizeMB": 1.92,
-   "downloads": 5,
+   "downloads": 6,
    "updated": "2026-12-24",
    "accent": "586ED8",
    "featured": false,
@@ -895,7 +895,7 @@
     "HEN"
    ],
    "sizeMB": 6.44,
-   "downloads": 729,
+   "downloads": 730,
    "updated": "2026-11-27",
    "accent": "FFFF69",
    "featured": false,
@@ -934,7 +934,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 71,
+   "downloads": 72,
    "updated": "2026-11-26",
    "accent": "86A6D8",
    "featured": false,
@@ -974,7 +974,7 @@
     "HEN"
    ],
    "sizeMB": 36.77,
-   "downloads": 99,
+   "downloads": 78,
    "updated": "2026-12-24",
    "accent": "D83640",
    "featured": false,
@@ -992,7 +992,7 @@
    },
    "package": {
     "url": "https://github.com/jpolo1224/coopdx-ps3/releases/download/1.1/coopdx.pkg",
-    "sha256": "e4240556e4ec2e366d389b7a194587448ecbfe3258c29109ba35eb041b7382f7",
+    "sha256": "962d9dbf329fc3337b72e6e1147583890a468900914aa995cdd958b8b1bd7f38",
     "titleId": "COOPDX001",
     "appVer": "01.01"
    }
@@ -1132,7 +1132,7 @@
     "CFW"
    ],
    "sizeMB": 0.36,
-   "downloads": 606,
+   "downloads": 608,
    "updated": "2026-11-21",
    "accent": "5376D8",
    "featured": false,
@@ -1171,7 +1171,7 @@
     "HEN"
    ],
    "sizeMB": 1.53,
-   "downloads": 1600,
+   "downloads": 1603,
    "updated": "2026-11-21",
    "accent": "D8363F",
    "featured": false,
@@ -1211,7 +1211,7 @@
     "HEN"
    ],
    "sizeMB": 1.93,
-   "downloads": 119,
+   "downloads": 120,
    "updated": "2026-12-01",
    "accent": "D83640",
    "featured": false,
@@ -1447,7 +1447,7 @@
     "HEN"
    ],
    "sizeMB": 19.24,
-   "downloads": 262,
+   "downloads": 263,
    "updated": "2026-11-25",
    "accent": "4CB9D8",
    "featured": false,
@@ -1770,7 +1770,7 @@
     "HEN"
    ],
    "sizeMB": 25.61,
-   "downloads": 5306,
+   "downloads": 5310,
    "updated": "2026-12-23",
    "accent": "5CA4D8",
    "featured": false,
@@ -1810,7 +1810,7 @@
     "HEN"
    ],
    "sizeMB": 1.28,
-   "downloads": 21,
+   "downloads": 22,
    "updated": "2026-12-19",
    "accent": "D83661",
    "featured": false,
@@ -1890,7 +1890,7 @@
     "HEN"
    ],
    "sizeMB": 465.58,
-   "downloads": 22586,
+   "downloads": 22588,
    "updated": "2021-04-28",
    "accent": "D87636",
    "featured": false,
@@ -1970,7 +1970,7 @@
     "HEN"
    ],
    "sizeMB": 0.8,
-   "downloads": 2955,
+   "downloads": 2958,
    "updated": "2026-09-11",
    "accent": "427EE3",
    "featured": false,
@@ -2010,7 +2010,7 @@
     "HEN"
    ],
    "sizeMB": 4.1,
-   "downloads": 424,
+   "downloads": 426,
    "updated": "2026-11-21",
    "accent": "7936D8",
    "featured": false,
@@ -2129,7 +2129,7 @@
     "HEN"
    ],
    "sizeMB": 2.91,
-   "downloads": 1279,
+   "downloads": 1287,
    "updated": "2026-11-19",
    "accent": "366BD8",
    "featured": false,
@@ -2208,7 +2208,7 @@
     "HEN"
    ],
    "sizeMB": 0.42,
-   "downloads": 39360,
+   "downloads": 39531,
    "updated": "2021-02-06",
    "accent": "6FA8FF",
    "featured": false,
@@ -2288,7 +2288,7 @@
     "HEN"
    ],
    "sizeMB": 5.03,
-   "downloads": 5994,
+   "downloads": 6002,
    "updated": "2026-10-13",
    "accent": "61E138",
    "featured": false,
@@ -2368,7 +2368,7 @@
     "HEN"
    ],
    "sizeMB": 5.11,
-   "downloads": 4071,
+   "downloads": 4077,
    "updated": "2026-11-15",
    "accent": "D8D18C",
    "featured": false,
@@ -2570,7 +2570,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 525,
+   "downloads": 526,
    "updated": "2026-12-23",
    "accent": "D84F44",
    "featured": false,
@@ -2610,7 +2610,7 @@
     "HEN"
    ],
    "sizeMB": 1.72,
-   "downloads": 303,
+   "downloads": 305,
    "updated": "2026-11-19",
    "accent": "D83B36",
    "featured": false,
@@ -2652,7 +2652,7 @@
     "HEN"
    ],
    "sizeMB": 24.35,
-   "downloads": 636609,
+   "downloads": 637436,
    "updated": "2024-02-27",
    "accent": "3693D8",
    "featured": false,
@@ -2692,7 +2692,7 @@
     "HEN"
    ],
    "sizeMB": 2.89,
-   "downloads": 1023,
+   "downloads": 1026,
    "updated": "2026-10-19",
    "accent": "369FD8",
    "featured": false,
@@ -2731,7 +2731,7 @@
     "CFW"
    ],
    "sizeMB": 5.32,
-   "downloads": 895,
+   "downloads": 896,
    "updated": "2026-12-17",
    "accent": "50A4D8",
    "featured": true,
@@ -2810,7 +2810,7 @@
     "HEN"
    ],
    "sizeMB": 1.88,
-   "downloads": 47,
+   "downloads": 48,
    "updated": "2026-11-16",
    "accent": "3DB5F7",
    "featured": false,
@@ -2889,7 +2889,7 @@
     "HEN"
    ],
    "sizeMB": 26.07,
-   "downloads": 200,
+   "downloads": 203,
    "updated": "2026-12-06",
    "accent": "3874D8",
    "featured": false,
@@ -2969,7 +2969,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 7169,
+   "downloads": 7171,
    "updated": "2026-01-04",
    "accent": "FF583F",
    "featured": false,
@@ -3009,7 +3009,7 @@
     "HEN"
    ],
    "sizeMB": 9.55,
-   "downloads": 174,
+   "downloads": 176,
    "updated": "2026-12-06",
    "accent": "D88E44",
    "featured": false,
@@ -3088,7 +3088,7 @@
     "HEN"
    ],
    "sizeMB": 11.85,
-   "downloads": 286678,
+   "downloads": 286722,
    "updated": "2022-01-02",
    "accent": "4184D8",
    "featured": false,
@@ -3127,7 +3127,7 @@
     "HEN"
    ],
    "sizeMB": 170.87,
-   "downloads": 404,
+   "downloads": 409,
    "updated": "2026-12-20",
    "accent": "EE813B",
    "featured": false,
@@ -3169,7 +3169,7 @@
     "HEN"
    ],
    "sizeMB": 16.96,
-   "downloads": 274661,
+   "downloads": 274854,
    "updated": "2022-01-02",
    "accent": "EE813B",
    "featured": false,
@@ -3248,7 +3248,7 @@
     "HEN"
    ],
    "sizeMB": 3.68,
-   "downloads": 3302,
+   "downloads": 3305,
    "updated": "2026-11-07",
    "accent": "E53F39",
    "featured": false,
@@ -3288,7 +3288,7 @@
     "HEN"
    ],
    "sizeMB": 0.7,
-   "downloads": 1767,
+   "downloads": 1776,
    "updated": "2026-11-16",
    "accent": "DE4237",
    "featured": false,
@@ -3327,7 +3327,7 @@
     "HEN"
    ],
    "sizeMB": 0.9,
-   "downloads": 149,
+   "downloads": 150,
    "updated": "2026-10-06",
    "accent": "9CB1D8",
    "featured": false,
@@ -3447,7 +3447,7 @@
     "HEN"
    ],
    "sizeMB": 8.18,
-   "downloads": 73,
+   "downloads": 75,
    "updated": "2026-12-22",
    "accent": "3863E2",
    "featured": false,
@@ -3571,7 +3571,7 @@
     "HEN"
    ],
    "sizeMB": 31.73,
-   "downloads": 7229,
+   "downloads": 7230,
    "updated": "2024-08-09",
    "accent": "8E9FD8",
    "featured": false,
@@ -3612,7 +3612,7 @@
     "HEN"
    ],
    "sizeMB": 4.31,
-   "downloads": 317,
+   "downloads": 318,
    "updated": "2026-12-06",
    "accent": "D83D36",
    "featured": false,
@@ -3652,7 +3652,7 @@
     "HEN"
    ],
    "sizeMB": 9.41,
-   "downloads": 826,
+   "downloads": 830,
    "updated": "2026-11-28",
    "accent": "438CD8",
    "featured": false,
@@ -3732,7 +3732,7 @@
     "HEN"
    ],
    "sizeMB": 3.74,
-   "downloads": 675,
+   "downloads": 679,
    "updated": "2026-12-22",
    "accent": "E0BC58",
    "featured": false,
@@ -3759,7 +3759,7 @@
    "id": "nfs4",
    "name": "NFS High Stakes port",
    "author": "Buyukcaglar",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "category": "games",
    "tagline": "High Stakes, running natively.",
    "description": "High Stakes, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
@@ -3772,15 +3772,15 @@
     "HEN"
    ],
    "sizeMB": 4.32,
-   "downloads": 107,
-   "updated": "2026-12-24",
+   "downloads": 123,
+   "updated": "2026-12-25",
    "accent": "D83C36",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "1.0.2",
-     "notes": "v1.0.2 of the native port of Need for Speed: High Stakes (Road Challenge in Europe), with the Modern. Patch v0.1.0, for Windows, PlayStation 3 and PS Vita. It installs over v1.0 or v1.0.1 and keeps the game files and. saves. The…"
+     "v": "1.0.3",
+     "notes": "v1.0.3 of the native port of Need for Speed: High Stakes (Road Challenge in Europe), with the Modern. Patch v0.1.0, for Windows, PlayStation 3 and PS Vita. It installs over any earlier version and keeps the game files and. saves…"
     }
    ],
    "media": {
@@ -3789,10 +3789,10 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.2/NFS4-v1.0.2-PS3-NFS400001-nodata.pkg",
-    "sha256": "4ce2050624716955a4886749bb727cb3f136f16225c8225b8bc990daa88602b7",
+    "url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.3/NFS4-v1.0.3-PS3-NFS400001-nodata.pkg",
+    "sha256": "3ad5ded4fbbadf4339e7afac803285e47cb7ede216141c30afdeffff16f142ea",
     "titleId": "NFS400001",
-    "appVer": "01.02"
+    "appVer": "01.03"
    }
   },
   {
@@ -3812,7 +3812,7 @@
     "HEN"
    ],
    "sizeMB": 2.92,
-   "downloads": 47,
+   "downloads": 48,
    "updated": "2026-12-20",
    "accent": "8DBAD8",
    "featured": false,
@@ -3852,7 +3852,7 @@
     "HEN"
    ],
    "sizeMB": 4.92,
-   "downloads": 78,
+   "downloads": 86,
    "updated": "2026-12-24",
    "accent": "D8AB61",
    "featured": false,
@@ -3892,7 +3892,7 @@
     "HEN"
    ],
    "sizeMB": 2.99,
-   "downloads": 675,
+   "downloads": 676,
    "updated": "2026-12-15",
    "accent": "D84536",
    "featured": false,
@@ -3932,7 +3932,7 @@
     "HEN"
    ],
    "sizeMB": 3.47,
-   "downloads": 4302,
+   "downloads": 4305,
    "updated": "2026-11-01",
    "accent": "D86136",
    "featured": false,
@@ -4051,7 +4051,7 @@
     "HEN"
    ],
    "sizeMB": 6.48,
-   "downloads": 387,
+   "downloads": 308,
    "updated": "2026-12-24",
    "accent": "D84136",
    "featured": false,
@@ -4069,7 +4069,7 @@
    },
    "package": {
     "url": "https://github.com/jpolo1224/nsmbw-ps3/releases/download/1.1/nsmbw.pkg",
-    "sha256": "6fc74b85377bb0995045d5ce5353795c4edd5fd0508e1576218096de1ce9fe60",
+    "sha256": "42b9c8fcd54e3bad0d3d60c86f3c4b8dadc4839d4bb46d31ef71149a39536e77",
     "titleId": "NSMBPS301",
     "appVer": "01.01"
    }
@@ -4449,7 +4449,7 @@
     "HEN"
    ],
    "sizeMB": 2.46,
-   "downloads": 84,
+   "downloads": 85,
    "updated": "2026-10-30",
    "accent": "D8367D",
    "featured": false,
@@ -4528,7 +4528,7 @@
     "HEN"
    ],
    "sizeMB": 1.76,
-   "downloads": 117,
+   "downloads": 119,
    "updated": "2026-11-28",
    "accent": "36AFD8",
    "featured": false,
@@ -4646,7 +4646,7 @@
     "HEN"
    ],
    "sizeMB": 1.96,
-   "downloads": 350,
+   "downloads": 351,
    "updated": "2026-11-02",
    "accent": "FFFF69",
    "featured": false,
@@ -4686,7 +4686,7 @@
     "HEN"
    ],
    "sizeMB": 6.37,
-   "downloads": 2185,
+   "downloads": 2235,
    "updated": "2026-12-23",
    "accent": "94ADD8",
    "featured": false,
@@ -4726,7 +4726,7 @@
     "HEN"
    ],
    "sizeMB": 0.32,
-   "downloads": 311,
+   "downloads": 312,
    "updated": "2026-12-06",
    "accent": "CAF849",
    "featured": false,
@@ -4767,7 +4767,7 @@
     "HEN"
    ],
    "sizeMB": 1.37,
-   "downloads": 790,
+   "downloads": 792,
    "updated": "2026-12-06",
    "accent": "D83636",
    "featured": false,
@@ -4807,7 +4807,7 @@
     "HEN"
    ],
    "sizeMB": 2.41,
-   "downloads": 203,
+   "downloads": 205,
    "updated": "2026-11-18",
    "accent": "7CA3D8",
    "featured": false,
@@ -4847,7 +4847,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 156,
+   "downloads": 157,
    "updated": "2026-11-23",
    "accent": "DEC637",
    "featured": false,
@@ -4886,7 +4886,7 @@
     "CFW"
    ],
    "sizeMB": 3.73,
-   "downloads": 152,
+   "downloads": 153,
    "updated": "2026-11-08",
    "accent": "85A0D8",
    "featured": false,
@@ -4925,7 +4925,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 3767,
+   "downloads": 3773,
    "updated": "2026-10-29",
    "accent": "47D88E",
    "featured": false,
@@ -5003,7 +5003,7 @@
     "HEN"
    ],
    "sizeMB": 3.18,
-   "downloads": 376,
+   "downloads": 379,
    "updated": "2026-11-03",
    "accent": "6959D8",
    "featured": false,
@@ -5405,7 +5405,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 3664,
+   "downloads": 3666,
    "updated": "2026-12-18",
    "accent": "D8585F",
    "featured": false,
@@ -5564,7 +5564,7 @@
     "HEN"
    ],
    "sizeMB": 21.77,
-   "downloads": 13,
+   "downloads": 14,
    "updated": "2026-12-24",
    "accent": "D87C36",
    "featured": false,
@@ -5605,7 +5605,7 @@
     "HEN"
    ],
    "sizeMB": 4.45,
-   "downloads": 185,
+   "downloads": 186,
    "updated": "2026-12-06",
    "accent": "D88636",
    "featured": false,
@@ -5765,7 +5765,7 @@
     "HEN"
    ],
    "sizeMB": 10.46,
-   "downloads": 45,
+   "downloads": 48,
    "updated": "2026-12-23",
    "accent": "5376D8",
    "featured": false,
@@ -5924,7 +5924,7 @@
     "HEN"
    ],
    "sizeMB": 1.87,
-   "downloads": 16,
+   "downloads": 17,
    "updated": "2026-11-26",
    "accent": "90ADD8",
    "featured": false,
@@ -5964,7 +5964,7 @@
     "HEN"
    ],
    "sizeMB": 3.95,
-   "downloads": 6427,
+   "downloads": 6430,
    "updated": "2026-11-02",
    "accent": "D86B38",
    "featured": false,
@@ -6161,7 +6161,7 @@
     "HEN"
    ],
    "sizeMB": 1.05,
-   "downloads": 98579,
+   "downloads": 98610,
    "updated": "2020-04-21",
    "accent": "5173D8",
    "featured": false,
@@ -6201,7 +6201,7 @@
     "HEN"
    ],
    "sizeMB": 4.79,
-   "downloads": 8,
+   "downloads": 17,
    "updated": "2026-12-24",
    "accent": "DE9F37",
    "featured": false,
@@ -6241,7 +6241,7 @@
     "HEN"
    ],
    "sizeMB": 5.5,
-   "downloads": 3408,
+   "downloads": 3410,
    "updated": "2025-06-23",
    "accent": "FFDF3F",
    "featured": false,
@@ -6281,7 +6281,7 @@
     "HEN"
    ],
    "sizeMB": 3.93,
-   "downloads": 558,
+   "downloads": 559,
    "updated": "2026-09-30",
    "accent": "3638D8",
    "featured": false,
@@ -6321,7 +6321,7 @@
     "HEN"
    ],
    "sizeMB": 3.94,
-   "downloads": 812,
+   "downloads": 815,
    "updated": "2026-10-19",
    "accent": "36D874",
    "featured": false,
@@ -6361,7 +6361,7 @@
     "HEN"
    ],
    "sizeMB": 2.53,
-   "downloads": 47,
+   "downloads": 53,
    "updated": "2026-12-24",
    "accent": "D84236",
    "featured": false,
@@ -6441,7 +6441,7 @@
     "HEN"
    ],
    "sizeMB": 2.5,
-   "downloads": 92,
+   "downloads": 93,
    "updated": "2026-11-22",
    "accent": "D88059",
    "featured": false,
@@ -6562,7 +6562,7 @@
     "HEN"
    ],
    "sizeMB": 1.97,
-   "downloads": 2162,
+   "downloads": 2167,
    "updated": "2026-12-16",
    "accent": "D8A436",
    "featured": false,
@@ -6761,7 +6761,7 @@
     "HEN"
    ],
    "sizeMB": 19.85,
-   "downloads": 114,
+   "downloads": 115,
    "updated": "2026-10-28",
    "accent": "5376D8",
    "featured": false,
@@ -6801,7 +6801,7 @@
     "HEN"
    ],
    "sizeMB": 4.48,
-   "downloads": 80,
+   "downloads": 83,
    "updated": "2026-12-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -6960,7 +6960,7 @@
     "HEN"
    ],
    "sizeMB": 14.84,
-   "downloads": 1047635,
+   "downloads": 1048071,
    "updated": "2026-10-10",
    "accent": "4E6FD8",
    "featured": true,
@@ -7199,7 +7199,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 113,
+   "downloads": 114,
    "updated": "2026-10-13",
    "accent": "9DD891",
    "featured": false,
@@ -7277,7 +7277,7 @@
     "HEN"
    ],
    "sizeMB": 0.67,
-   "downloads": 26,
+   "downloads": 27,
    "updated": "2026-10-19",
    "accent": "D84336",
    "featured": false,
