@@ -1,0 +1,18 @@
+{
+ "name": "SM64 DS port",
+ "author": "h2ug",
+ "category": "games",
+ "tagline": "Super Mario 64 DS, natively.",
+ "description": "An unofficial port. Game files are not included: you need your own cartridge dump.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "platform"
+ ],
+ "requires": [],
+ "repo": "h2ug/sm64ds-ps3",
+ "asset": "SM*DS-PS**.pkg"
+}

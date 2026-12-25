@@ -1,0 +1,18 @@
+{
+ "name": "Melee port",
+ "author": "Mayo1970",
+ "category": "games",
+ "tagline": "Melee, running natively.",
+ "description": "Melee, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "fighting"
+ ],
+ "requires": [],
+ "repo": "Mayo1970/melee-ps3",
+ "asset": "melee*.pkg"
+}

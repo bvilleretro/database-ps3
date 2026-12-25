@@ -3,6 +3,86 @@
  "name": "BvilleRetro",
  "packages": [
   {
+   "id": "2ship",
+   "name": "2 Ship 2 Harkinian",
+   "author": "theheroGAC",
+   "version": "1.01",
+   "category": "games",
+   "tagline": "Majora's Mask, running natively.",
+   "description": "Majora's Mask, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "adventure"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 12.39,
+   "downloads": 647,
+   "updated": "2026-12-04",
+   "accent": "6E36D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.01",
+     "notes": "Please read. Fixed various slowdown issues. Fixed video issues occurring with many NPCs. Fixed the English language. Other improvements."
+    }
+   ],
+   "media": {
+    "cover": "art/2ship/cover.jpg?v=9b801bca",
+    "banner": "art/2ship/banner.jpg?v=a27c6148",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/2ship2harkinian/releases/download/1.01/2Ship2Harkinian-PS3.pkg",
+    "sha256": "cc8953d86c7e8d31ec7e071fd3e07eed98c435d419cb0a326664907b700db85f",
+    "titleId": "SH2HPS300",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "3dland",
+   "name": "3D Land port",
+   "author": "jpolo1224",
+   "version": "1.1",
+   "category": "games",
+   "tagline": "Super Mario 3D Land on PS3.",
+   "description": "Super Mario 3D Land on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.74,
+   "downloads": 70,
+   "updated": "2026-12-24",
+   "accent": "D83E36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "Launch was rough on real PS3s, and the logs you sent are what fixed it. This version brings together everything that was fixed with your logs since launch… A stable 30 FPS in the first level in a player's test on a real PS3. The…"
+    }
+   ],
+   "media": {
+    "cover": "art/3dland/cover.jpg?v=be3d841b",
+    "banner": "art/3dland/banner.jpg?v=fd85ec6f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/jpolo1224/3dland-ps3/releases/download/1.1/3dland.pkg",
+    "sha256": "3ab4a351b2444ce37b7a2ea337cb7ad03455737363d27b29f338a317dcc7065c",
+    "titleId": "SM3LPS301",
+    "appVer": "01.01"
+   }
+  },
+  {
    "id": "amberlith",
    "name": "Amberlith",
    "author": "scarletnx",
@@ -39,6 +119,46 @@
     "url": "https://github.com/scarletnx/amberlith/releases/download/v1.31.0/amberlith-1.31.0.pkg",
     "sha256": "2dfd6fe57eea525c5c394a58f5128cd2814b9acfd200cdaf2cce62704f11ada8",
     "titleId": "AMBR00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "amnesia",
+   "name": "Amnesia: The Dark Descent port",
+   "author": "t3trati0n",
+   "version": "0.9-beta",
+   "category": "games",
+   "tagline": "The horror classic, in beta.",
+   "description": "The horror classic, in beta. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "horror"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.68,
+   "downloads": 14,
+   "updated": "2026-12-24",
+   "accent": "D88936",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.9-beta",
+     "notes": "The first release, if anyone checks this out and finds any bugs or issues, I'll address them and fix them in later releases."
+    }
+   ],
+   "media": {
+    "cover": "art/amnesia/cover.jpg?v=a3c1be55",
+    "banner": "art/amnesia/banner.jpg?v=1a7ba33f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/t3trati0n/amnesia-tdd-ps3/releases/download/v0.9-beta/amnesia-tdd-ps3-v0.9-beta.pkg",
+    "sha256": "2dda8444b550f0813570e25c471a1d986288eaa30f6ae1efad1246652caa2a4a",
+    "titleId": "AMNE00001",
     "appVer": "01.00"
    }
   },
@@ -101,7 +221,7 @@
     "HEN"
    ],
    "sizeMB": 5.97,
-   "downloads": 2354764,
+   "downloads": 2355002,
    "updated": "2026-10-17",
    "accent": "36D8A1",
    "featured": true,
@@ -141,7 +261,7 @@
     "HEN"
    ],
    "sizeMB": 6.88,
-   "downloads": 347119,
+   "downloads": 347122,
    "updated": "2025-02-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -204,6 +324,85 @@
    }
   },
   {
+   "id": "backrooms",
+   "name": "Backrooms: Fluorescent",
+   "author": "daedra000",
+   "version": "1.00",
+   "category": "games",
+   "tagline": "First-person horror in endless offices.",
+   "description": "Find the way out of each level and learn the rule that beats whatever hunts you.",
+   "tags": [
+    "horror",
+    "original"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 18.17,
+   "downloads": 0,
+   "updated": "2026-11-27",
+   "accent": "D8C788",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/backrooms/cover.jpg?v=c251ce87",
+    "banner": "art/backrooms/banner.jpg?v=979a6d96",
+    "shots": []
+   },
+   "package": {
+    "url": "https://dl.ps3.world/homebrewgames/backrooms-fluorescent-v1.00.pkg",
+    "sha256": "0c32d2331162f95a381ad80a70d40df3e18576294d81cee1dafbf641a0236519",
+    "titleId": "BKRM00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "badcba",
+   "name": "BadCBA",
+   "author": "SlabyLol",
+   "version": "latest",
+   "category": "tools",
+   "tagline": "Make custom boot sounds.",
+   "description": "Turns your MP3 files into custom boot audio.",
+   "tags": [
+    "audio"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.65,
+   "downloads": 2,
+   "updated": "2026-10-03",
+   "accent": "36D2D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "latest",
+     "notes": "Install: use BCBA00001folder.zip → copy to /devhdd0/game/BCBA00001/. 80029564 = bad PKG → use folder zip. 80029533 = bad EBOOT (fixed: fself -n required)."
+    }
+   ],
+   "media": {
+    "cover": "art/badcba/cover.jpg?v=9bf29173",
+    "banner": "art/badcba/banner.jpg?v=aaad7e5e",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/SlabyLol/BadCBA/releases/download/latest/BadCBA.pkg",
+    "sha256": "0a30c691937c4f6c61d83e4f4cc347d07713cdc8f61fd2f33fef29393bf2c892",
+    "titleId": "BCBA00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "barulandia",
    "name": "Barulandia",
    "author": "jmgk77",
@@ -243,6 +442,46 @@
    }
   },
   {
+   "id": "cannonball",
+   "name": "Cannonball",
+   "author": "theheroGAC",
+   "version": "1.01",
+   "category": "games",
+   "tagline": "The OutRun engine, rebuilt.",
+   "description": "The OutRun engine, rebuilt. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.22,
+   "downloads": 266,
+   "updated": "2026-12-04",
+   "accent": "D8368A",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.01",
+     "notes": "Issues with slowdowns and audio have been resolved; it is now smoother. Fixed audio bugs caused by CPU overload."
+    }
+   ],
+   "media": {
+    "cover": "art/cannonball/cover.jpg?v=e4baa747",
+    "banner": "art/cannonball/banner.jpg?v=a943bc85",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/Cannonball-PS3/releases/download/1.01/Cannonball_PS3.pkg",
+    "sha256": "3c820f4bf525c573a9d150d01c4f0cc819f191eb20b95198001ef9a06e16977b",
+    "titleId": "CNBLPS300",
+    "appVer": "01.05"
+   }
+  },
+  {
    "id": "cclesteps3",
    "name": "Celeste Classic",
    "author": "darekus",
@@ -259,7 +498,7 @@
     "HEN"
    ],
    "sizeMB": 13.45,
-   "downloads": 815,
+   "downloads": 819,
    "updated": "2026-12-09",
    "accent": "FF8361",
    "featured": false,
@@ -339,7 +578,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 1871,
+   "downloads": 1873,
    "updated": "2026-09-11",
    "accent": "46BDD8",
    "featured": false,
@@ -360,6 +599,46 @@
     "sha256": "73ad69cf264e432bf87bc9cbfafbfcf53e1b77f5d3de5a3f3fcf036336d0b114",
     "titleId": "CELSTRM01",
     "appVer": "01.91"
+   }
+  },
+  {
+   "id": "cellbandicoot",
+   "name": "CellBandicoot",
+   "author": "stingziz0u",
+   "version": "0.2",
+   "category": "games",
+   "tagline": "A work in progress platformer port.",
+   "description": "A work in progress platformer port. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.68,
+   "downloads": 321,
+   "updated": "2026-12-16",
+   "accent": "D83638",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.2",
+     "notes": "sorry for taking this long, i'm going through food poisoning (how fun) ever since I released 0.1, so I couldn't work on the project (or any for that matter)… fixes:. CONTINUE at the end of a bonus round no longer sends you back…"
+    }
+   ],
+   "media": {
+    "cover": "art/cellbandicoot/cover.jpg?v=45c97f62",
+    "banner": "art/cellbandicoot/banner.jpg?v=5e7091de",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/CellBandicoot/releases/download/0.2/cellbandicoot-0.2.pkg",
+    "sha256": "1c0b946f684259b648ed1d0953b3968dd8b6a362b70f0264848e3bbc465d2814",
+    "titleId": "CRASH1PS3",
+    "appVer": "01.00"
    }
   },
   {
@@ -418,7 +697,7 @@
     "HEN"
    ],
    "sizeMB": 0.28,
-   "downloads": 12,
+   "downloads": 13,
    "updated": "2026-12-24",
    "accent": "3636D8",
    "featured": false,
@@ -600,6 +879,125 @@
    }
   },
   {
+   "id": "conker",
+   "name": "Conker port",
+   "author": "MattyKen619",
+   "version": "2.0",
+   "category": "games",
+   "tagline": "Conker's Bad Fur Day on PS3.",
+   "description": "Conker's Bad Fur Day on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 6.44,
+   "downloads": 729,
+   "updated": "2026-11-27",
+   "accent": "FFFF69",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.0",
+     "notes": "Conker's Bad Fur Day for the PS3, version 2.0. Added:. 60FPS. 1080P. Texture Pack Support. Stereoscopic 3D. Anti-aliasing. Free camera. General fixes."
+    }
+   ],
+   "media": {
+    "cover": "art/conker/cover.jpg?v=4a4d1afe",
+    "banner": "art/conker/banner.jpg?v=01d854df",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/MattyKen619/Conker-PS3-Port/releases/download/2.0/ConkersBadFurDay_PS3_2.0.pkg",
+    "sha256": "33cb5a5f9a1d30ae02079456b3a38bb7872cbcc35bece398d9ce838253a6fee4",
+    "titleId": "CNKR00001",
+    "appVer": "02.00"
+   }
+  },
+  {
+   "id": "controller-tester",
+   "name": "Controller Tester",
+   "author": "richard1222",
+   "version": "1.00",
+   "category": "tools",
+   "tagline": "Check buttons, sticks and triggers.",
+   "description": "Live view of buttons, sticks, deadzones and triggers.",
+   "tags": [
+    "controller"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.16,
+   "downloads": 71,
+   "updated": "2026-11-26",
+   "accent": "86A6D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "Controller Tester v1.00 - by Richard (Saber). WHAT IT IS. Controller Tester is a diagnostic tool for your PS3 controllers. It draws a full controller on screen and shows you, live, exactly what your pad is doing… HOW IT WORKS…"
+    }
+   ],
+   "media": {
+    "cover": "art/controller-tester/cover.jpg?v=b987148e",
+    "banner": "art/controller-tester/banner.jpg?v=2069213e",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/richard1222/ControllerTester/releases/download/v1.00/ControllerTester-v1.00.pkg",
+    "sha256": "396f4e4dac5505b0a190a526a7a13a4312157fa4fbc310a20905dcd23e774f9d",
+    "titleId": "PADT00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "coopdx",
+   "name": "CoopDX",
+   "author": "jpolo1224",
+   "version": "1.1",
+   "category": "games",
+   "tagline": "Super Mario 64 with co-op.",
+   "description": "Super Mario 64 with co-op. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 36.77,
+   "downloads": 99,
+   "updated": "2026-12-24",
+   "accent": "D83640",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "This version brings together everything that was fixed with your reports since launch. Install it over 1.0, your save stays. Public lobbies work. The crash when other players are in your lobby is fixed. The on-screen keyboard has…"
+    }
+   ],
+   "media": {
+    "cover": "art/coopdx/cover.jpg?v=5d967883",
+    "banner": "art/coopdx/banner.jpg?v=1b9648c7",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/jpolo1224/coopdx-ps3/releases/download/1.1/coopdx.pkg",
+    "sha256": "e4240556e4ec2e366d389b7a194587448ecbfe3258c29109ba35eb041b7382f7",
+    "titleId": "COOPDX001",
+    "appVer": "01.01"
+   }
+  },
+  {
    "id": "couch",
    "name": "Couch",
    "author": "lucasdaddiego",
@@ -734,7 +1132,7 @@
     "CFW"
    ],
    "sizeMB": 0.36,
-   "downloads": 604,
+   "downloads": 606,
    "updated": "2026-11-21",
    "accent": "5376D8",
    "featured": false,
@@ -755,6 +1153,242 @@
     "sha256": "1609ff9a6b620b1142f8ccd9bba08e2ac2f9db48e452351fa355150b310841c1",
     "titleId": "PS240P001",
     "appVer": "01.82"
+   }
+  },
+  {
+   "id": "crtube",
+   "name": "CRTube",
+   "author": "patnog",
+   "version": "2.4.3",
+   "category": "tools",
+   "tagline": "A snappy YouTube player.",
+   "description": "A YouTube player for the PS3 with customisation and automatic aspect ratio.",
+   "tags": [
+    "video"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.53,
+   "downloads": 1600,
+   "updated": "2026-11-21",
+   "accent": "D8363F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.4.3",
+     "notes": "The service meru settings are more granular now, changing in 0.1 increments. During navigation both regular and crop to fill settings will show their respective test pattern, they are independent. During playback editing settings…"
+    }
+   ],
+   "media": {
+    "cover": "art/crtube/cover.jpg?v=3bec9b90",
+    "banner": "art/crtube/banner.jpg?v=d931fa5e",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/patnog/crtube/releases/download/v2.4.3/crtube.pkg",
+    "sha256": "2b646830f126e1e774122548def1fd321ad5aeed2ae32c82a1243bfa1a05577a",
+    "titleId": "CRTUBE001",
+    "appVer": "02.43"
+   }
+  },
+  {
+   "id": "cvs2",
+   "name": "Capcom vs. SNK 2 port",
+   "author": "ez2torta",
+   "version": "ps3-v0.3",
+   "category": "games",
+   "tagline": "The arcade fighter, natively.",
+   "description": "An unofficial port of the arcade fighter.",
+   "tags": [
+    "port",
+    "fighting"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.93,
+   "downloads": 119,
+   "updated": "2026-12-01",
+   "accent": "D83640",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "ps3-v0.3",
+     "notes": "Capcom vs. SNK 2 Millionaire Fighting 2001 (Naomi arcade, Japan) running natively on the PS3 (HEN/CFW), at the board's own 59.79 fps. Not an emulator. This release does not include the game. You need your own copy of the Naomi…"
+    }
+   ],
+   "media": {
+    "cover": "art/cvs2/cover.jpg?v=d5884dc1",
+    "banner": "art/cvs2/banner.jpg?v=1a2ccf8d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/ez2torta/cvs2-ps3/releases/download/ps3-v0.3/cvs2_arcade.pkg",
+    "sha256": "8345872221c3306efffc86ba40c99292a3da84b4215e29d2e362849e39d405f0",
+    "titleId": "CVS2NAT01",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "db-rebuilder",
+   "name": "Database Rebuilder",
+   "author": "Red-J",
+   "version": "1.0",
+   "category": "system",
+   "tagline": "Rebuild the PS3 database.",
+   "description": "Rebuilds the database after a reboot.",
+   "tags": [],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.13,
+   "downloads": 0,
+   "updated": "2018-01-21",
+   "accent": "6FA8FF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/db-rebuilder/cover.jpg?v=cc5d9ba1",
+    "banner": "art/db-rebuilder/banner.jpg?v=348a4b3e",
+    "shots": []
+   },
+   "package": {
+    "url": "https://raw.githubusercontent.com/Red-J/PS3-Database-Rebuilder/7e4d1907678805aa6aff53360ae5a61179654db9/DB_Rebuilder_by_Red-J_Installer.pkg",
+    "sha256": "2ca3327478f3e81a7a05bcd6413b450affb965d2113a5b9e2a46bf941d5043c7",
+    "titleId": "DBREBUILD",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "devilutionx",
+   "name": "DevilutionX",
+   "author": "kadorna1",
+   "version": "ps3-port-2026.11.06",
+   "category": "games",
+   "tagline": "The Diablo engine, rebuilt.",
+   "description": "The Diablo engine, rebuilt. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "rpg"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 16.9,
+   "downloads": 139,
+   "updated": "2026-11-06",
+   "accent": "D84F36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "ps3-port-2026.11.06",
+     "notes": "PS3-only DevilutionX port release built from the ps3-port branch. Installable PS3 GNPDRM package containing the ported engine and redistributable built-in assets. GitHub-generated source archives for the exact tagged branch…"
+    }
+   ],
+   "media": {
+    "cover": "art/devilutionx/cover.jpg?v=5755f06c",
+    "banner": "art/devilutionx/banner.jpg?v=17e92570",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/kadorna1/DevilutionX-ps3/releases/download/ps3-port-2026.11.06/devilutionx-ps3-gnpdrm.pkg",
+    "sha256": "01d80938e3cb35f005d365b1912e52594dee0be70586dc59664cbb1b83107a89",
+    "titleId": "DEVILUT00",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "dirt-rich",
+   "name": "Dirt Rich",
+   "author": "daedra000",
+   "version": "2.0.0",
+   "category": "games",
+   "tagline": "Drill for riches under a mountain.",
+   "description": "Mine ore, sell it, upgrade your pod and survive the way down.",
+   "tags": [
+    "arcade",
+    "original"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 84.6,
+   "downloads": 13,
+   "updated": "2026-11-27",
+   "accent": "D85C3F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.0.0",
+     "notes": "New: the Wellspring Roots. A new layer below the Orewyrm’s chamber, from 7,150 to 10,075 ft, opens after your first win. It has the three most valuable ores in the game, Rootglass… Orewyrm rematches, each one tougher, with…"
+    }
+   ],
+   "media": {
+    "cover": "art/dirt-rich/cover.jpg?v=bb318f42",
+    "banner": "art/dirt-rich/banner.jpg?v=0a07e920",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/daedra000/dirt-rich-ps3/releases/download/v2.0.0/dirt-rich-v2.00.pkg",
+    "sha256": "eae707f7a472ec7453363969267b793660a5ab73cc3fa08e00a2826ea93ea6fd",
+    "titleId": "DRTR00001",
+    "appVer": "02.00"
+   }
+  },
+  {
+   "id": "doom64",
+   "name": "Doom 64 port",
+   "author": "stingziz0u",
+   "version": "1.0",
+   "category": "games",
+   "tagline": "Doom 64, running natively.",
+   "description": "Doom 64, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "shooter"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.49,
+   "downloads": 350,
+   "updated": "2026-09-24",
+   "accent": "D85336",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "tried doing a port as quick as possible. enjoy and please let me know if there's an issue."
+    }
+   ],
+   "media": {
+    "cover": "art/doom64/cover.jpg?v=dfc6c478",
+    "banner": "art/doom64/banner.jpg?v=da9dd25c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/doom64-ps3/releases/download/v1.0/doom64-ps3-1.0.pkg",
+    "sha256": "70e099351278d16df36e3637d9bad82e6611f19c4c71ce5d9fe8dcd06093a060",
+    "titleId": "DOOM64CEL",
+    "appVer": "01.00"
    }
   },
   {
@@ -877,6 +1511,46 @@
    }
   },
   {
+   "id": "dusk",
+   "name": "Dusk (Twilight Princess port)",
+   "author": "DeLuca92",
+   "version": "0.1.0-m1",
+   "category": "games",
+   "tagline": "Twilight Princess on PS3.",
+   "description": "Twilight Princess on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "adventure"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 11.42,
+   "downloads": 40,
+   "updated": "2026-11-28",
+   "accent": "3665D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1.0-m1",
+     "notes": "Experimental build. Bring your own Twilight Princess GameCube disc image (GZ2E01). See the README for install steps."
+    }
+   ],
+   "media": {
+    "cover": "art/dusk/cover.jpg?v=f8acf813",
+    "banner": "art/dusk/banner.jpg?v=1ed35fde",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/DeLuca92/DuskOnPS3/releases/download/v0.1.0-m1/DuskOnPS3.pkg",
+    "sha256": "f78830b55c9eae70e7ce34b5a154e14513ede0dbfab6d312d5b98c33c721f5cc",
+    "titleId": "DUSK00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "e-uae",
    "name": "E-UAE",
    "author": "crystalct",
@@ -973,7 +1647,7 @@
     "HEN"
    ],
    "sizeMB": 4.07,
-   "downloads": 187,
+   "downloads": 188,
    "updated": "2026-11-29",
    "accent": "3A8BE8",
    "featured": false,
@@ -1216,7 +1890,7 @@
     "HEN"
    ],
    "sizeMB": 465.58,
-   "downloads": 22584,
+   "downloads": 22586,
    "updated": "2021-04-28",
    "accent": "D87636",
    "featured": false,
@@ -1296,7 +1970,7 @@
     "HEN"
    ],
    "sizeMB": 0.8,
-   "downloads": 2954,
+   "downloads": 2955,
    "updated": "2026-09-11",
    "accent": "427EE3",
    "featured": false,
@@ -1336,7 +2010,7 @@
     "HEN"
    ],
    "sizeMB": 4.1,
-   "downloads": 423,
+   "downloads": 424,
    "updated": "2026-11-21",
    "accent": "7936D8",
    "featured": false,
@@ -1436,6 +2110,46 @@
     "sha256": "3ad41bd9c22c4aa545ead6aeb9b096d30127295e3845b8ccdfcc05ce801b7925",
     "titleId": "BB0011111",
     "appVer": "01.20"
+   }
+  },
+  {
+   "id": "gadeguion",
+   "name": "Ship of Gadeguion",
+   "author": "Gadega",
+   "version": "1.3.0",
+   "category": "games",
+   "tagline": "Ocarina of Time, running natively.",
+   "description": "Ocarina of Time, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "adventure"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.91,
+   "downloads": 1279,
+   "updated": "2026-11-19",
+   "accent": "366BD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.3.0",
+     "notes": "A stability and story update. Long sessions get a lot more memory headroom, story scenes that were skipped are back, and many bugs reported here on GitHub are… Install the PKG over your current version: your game file, settings…"
+    }
+   ],
+   "media": {
+    "cover": "art/gadeguion/cover.jpg?v=75bb2a5b",
+    "banner": "art/gadeguion/banner.jpg?v=5c6e0f6a",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Gadega/ship-of-gadeguion/releases/download/v1.3.0/Ship.of.Gadeguion.v1.3.0.pkg",
+    "sha256": "64e767e0cea9330cb387e6d3900bf2ea319fd9c33cb9ab2fb251b1249967e237",
+    "titleId": "OOTP30048",
+    "appVer": "01.30"
    }
   },
   {
@@ -1574,7 +2288,7 @@
     "HEN"
    ],
    "sizeMB": 5.03,
-   "downloads": 5993,
+   "downloads": 5994,
    "updated": "2026-10-13",
    "accent": "61E138",
    "featured": false,
@@ -1635,6 +2349,85 @@
     "sha256": "fecdadbd58f398d228b2e3244ce4e82c380a26558ecdffc241ec1035ed4acc4c",
     "titleId": "GSIG00001",
     "appVer": "02.72"
+   }
+  },
+  {
+   "id": "halo-ce",
+   "name": "Halo CE port",
+   "author": "Mayo1970",
+   "version": "0.4",
+   "category": "games",
+   "tagline": "Halo: Combat Evolved on PS3.",
+   "description": "Halo: Combat Evolved on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "shooter"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.11,
+   "downloads": 4071,
+   "updated": "2026-11-15",
+   "accent": "D8D18C",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.4",
+     "notes": "Various bugfixes. Updated the network broadcast to latest ChupathingyCE's base."
+    }
+   ],
+   "media": {
+    "cover": "art/halo-ce/cover.jpg?v=c839d8a4",
+    "banner": "art/halo-ce/banner.jpg?v=108e614e",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Mayo1970/halo-ce-ps3/releases/download/0.4/halo_ps3.pkg",
+    "sha256": "3e976d97d27454d0a6a9a8b0b80908906f8cef86d764ff003974932a29694858",
+    "titleId": "HALOCE000",
+    "appVer": "00.40"
+   }
+  },
+  {
+   "id": "hdd-atlas",
+   "name": "HDD Atlas",
+   "author": "daedra000",
+   "version": "1.0.1",
+   "category": "tools",
+   "tagline": "See what is using your drive.",
+   "description": "Scans a drive and sorts everything on it by size.",
+   "tags": [
+    "storage"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 12.9,
+   "downloads": 94,
+   "updated": "2026-11-26",
+   "accent": "5376D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.1",
+     "notes": "Stuck scans give up. If a drive stops answering, the scan gives up after 5 minutes and shows where it got stuck. Please send the log (hddatlaslog.txt, in… SSD support in Drive health. An internal SSD shows how much life it has…"
+    }
+   ],
+   "media": {
+    "cover": "art/hdd-atlas/cover.jpg?v=1e9b4210",
+    "banner": "art/hdd-atlas/banner.jpg?v=49a2624f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/daedra000/hdd-atlas-ps3/releases/download/v1.0.1/HDDAtlas-v1.0.1.pkg",
+    "sha256": "81ed27568ed50c797074d02cf38f41c5eadcf413785b08661cf67ab134ed369b",
+    "titleId": "HDAT00001",
+    "appVer": "01.00"
    }
   },
   {
@@ -1859,7 +2652,7 @@
     "HEN"
    ],
    "sizeMB": 24.35,
-   "downloads": 636248,
+   "downloads": 636609,
    "updated": "2024-02-27",
    "accent": "3693D8",
    "featured": false,
@@ -1883,6 +2676,46 @@
    }
   },
   {
+   "id": "jellyfin-lossless",
+   "name": "JellyFin Lossless",
+   "author": "vortigauntlet",
+   "version": "3.2.3",
+   "category": "tools",
+   "tagline": "Jellyfin with lossless audio.",
+   "description": "A Jellyfin client fork with lossless audio.",
+   "tags": [
+    "video",
+    "jellyfin"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.89,
+   "downloads": 1023,
+   "updated": "2026-10-19",
+   "accent": "369FD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "3.2.3",
+     "notes": "Added. Search types on the PS3 system keyboard instead of the drawn one. Fixed. Stuck on \"Finding versions...\" for a film opened from Search. Films playing in the wrong language: playback now starts on a soundtrack in your PS3's…"
+    }
+   ],
+   "media": {
+    "cover": "art/jellyfin-lossless/cover.jpg?v=d7017a6d",
+    "banner": "art/jellyfin-lossless/banner.jpg?v=3eb89c05",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/vortigauntlet/JellyFin-PS3-LosslessAudio/releases/download/v3.2.3/JellyFin-PS3.pkg",
+    "sha256": "f368370a773fccddd624a89323aed32210677f818381dd21a4b056ecca130eb5",
+    "titleId": "JFPS30000",
+    "appVer": "03.23"
+   }
+  },
+  {
    "id": "jellyfin-ps3",
    "name": "Jellyfin for PS3",
    "author": "jw-notes",
@@ -1898,7 +2731,7 @@
     "CFW"
    ],
    "sizeMB": 5.32,
-   "downloads": 892,
+   "downloads": 895,
    "updated": "2026-12-17",
    "accent": "50A4D8",
    "featured": true,
@@ -1962,6 +2795,45 @@
    }
   },
   {
+   "id": "jet-fighter",
+   "name": "Jet Fighter demo",
+   "author": "animekai",
+   "version": "0.3.0",
+   "category": "games",
+   "tagline": "A jet fighter demo.",
+   "description": "A small jet fighter demo.",
+   "tags": [
+    "demo"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.88,
+   "downloads": 47,
+   "updated": "2026-11-16",
+   "accent": "3DB5F7",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.3.0",
+     "notes": "Por fin ya funciona en ps3 real, si tienen problemas adjunten el .log, aun falta mucho para las vistas 3d y de cabina pero ya se puede probar. edit: un nuevo pkg con un añadido de musica procedural tipo city pop synthwave."
+    }
+   ],
+   "media": {
+    "cover": "art/jet-fighter/cover.jpg?v=a05f5224",
+    "banner": "art/jet-fighter/banner.jpg?v=3636f196",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/animekai/Jet-Fighter-PS3-Demo/releases/download/v0.3.0/ps3-fighter_0.3_1116_0733.pkg",
+    "sha256": "1b91a15bdd85fad060fe93aaf175bd73a4c8f5fb039689d86e04fdc9a1412063",
+    "titleId": "FIGHTER3D",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "kara",
    "name": "Kara",
    "author": "lmirel",
@@ -1997,6 +2869,46 @@
     "url": "https://github.com/lmirel/ps3_kara/releases/download/v0.2/UP0001-KARA01010_00-1010101010101010.pkg",
     "sha256": "6abb0c1225388d60cb214742ca79532ff91a797cc85403e2a1a8854f4a7082a9",
     "titleId": "KARA01010",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "kof02um",
+   "name": "KOF 2002 UM port",
+   "author": "ez2torta",
+   "version": "ps3-release-2026-12-…",
+   "category": "games",
+   "tagline": "The fighter, natively.",
+   "description": "An unofficial port of the arcade fighter.",
+   "tags": [
+    "port",
+    "fighting"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 26.07,
+   "downloads": 200,
+   "updated": "2026-12-06",
+   "accent": "3874D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "ps3-release-2026-12-…",
+     "notes": "Tag: ps3-release-2026-12-06-r9. Asset: kof02um-ps3-1080-r9.pkg (27 MB). SHA256:. 01e83d84db133182fc9b3debe0596cb1f330962fd02142b3f5665289b23b8e7c. Base r6: v11 (42ff796) + OPT=2 + loop real. Persistencia de BATTLE SETTING…"
+    }
+   ],
+   "media": {
+    "cover": "art/kof02um/cover.jpg?v=0bffced3",
+    "banner": "art/kof02um/banner.jpg?v=5c9abf8b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/ez2torta/kof02um-ps3/releases/download/ps3-release-2026-12-06-r9/kof02um-ps3-1080-r9.pkg",
+    "sha256": "01e83d84db133182fc9b3debe0596cb1f330962fd02142b3f5665289b23b8e7c",
+    "titleId": "KOF0J2108",
     "appVer": "01.00"
    }
   },
@@ -2057,7 +2969,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 7168,
+   "downloads": 7169,
    "updated": "2026-01-04",
    "accent": "FF583F",
    "featured": false,
@@ -2077,6 +2989,46 @@
     "url": "https://github.com/LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew/releases/download/v4.000/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew.pkg",
     "sha256": "275d38dc8bf635df421ffb3a42b7726fc3ed08d05589d7ab883496a5cdfe62a0",
     "titleId": "LBPCSPPHB",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "lighthouse",
+   "name": "Lighthouse (Banjo-Kazooie port)",
+   "author": "theheroGAC",
+   "version": "1.00",
+   "category": "games",
+   "tagline": "Banjo-Kazooie, running natively.",
+   "description": "Banjo-Kazooie, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 9.55,
+   "downloads": 174,
+   "updated": "2026-12-06",
+   "accent": "D88E44",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "For testing purposes only; contains audio and video bugs. This pkg does not contain ROMs or any other copyright-protected material."
+    }
+   ],
+   "media": {
+    "cover": "art/lighthouse/cover.jpg?v=aeb2377e",
+    "banner": "art/lighthouse/banner.jpg?v=f2212c19",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/Lighthouse-PS3/releases/download/1.00/BanjoKazooie-PS3.pkg",
+    "sha256": "d13afcace877049c80a7abe91fec3f80cad62469c85a6a2a7a8beb9ec4bd74d8",
+    "titleId": "BKPS30000",
     "appVer": "01.00"
    }
   },
@@ -2136,7 +3088,7 @@
     "HEN"
    ],
    "sizeMB": 11.85,
-   "downloads": 286644,
+   "downloads": 286678,
    "updated": "2022-01-02",
    "accent": "4184D8",
    "featured": false,
@@ -2160,6 +3112,45 @@
    }
   },
   {
+   "id": "managunz-mod",
+   "name": "ManaGunZ Mod",
+   "author": "liquiddisc",
+   "version": "mod-build636",
+   "category": "tools",
+   "tagline": "ManaGunZ for big libraries.",
+   "description": "A fork of ManaGunZ for large libraries.",
+   "tags": [
+    "manager"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 170.87,
+   "downloads": 404,
+   "updated": "2026-12-20",
+   "accent": "EE813B",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "mod-build636",
+     "notes": "Updated 12/20/2026 — Install directly over your existing ManaGunZ Mod installation so it launches and can uninstall cleanly:. Fixed the black-screen hang on startup. Made .pkg installation much faster (assets unpack on first…"
+    }
+   ],
+   "media": {
+    "cover": "art/managunz-mod/cover.jpg?v=e20b0d7c",
+    "banner": "art/managunz-mod/banner.jpg?v=974c3441",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/liquiddisc/ManaGunZ-Mod/releases/download/mod-build636/ManaGunZ_Mod_build636.pkg",
+    "sha256": "516a43c3c67acedd3aaa1f31cf1c2249af8255c3be7284f8545d094b3f2ebecc",
+    "titleId": "MANAGUNZM",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "managunz",
    "name": "ManaGunZ",
    "author": "Zarh",
@@ -2178,7 +3169,7 @@
     "HEN"
    ],
    "sizeMB": 16.96,
-   "downloads": 274623,
+   "downloads": 274661,
    "updated": "2022-01-02",
    "accent": "EE813B",
    "featured": false,
@@ -2198,6 +3189,125 @@
     "url": "https://github.com/Zarh/ManaGunZ/releases/download/1.41/ManaGunZ_v1.41.pkg",
     "sha256": "69b879a21b76efb81e1c084e085c54d238ad35c8354c077452965ac3055735b1",
     "titleId": "MANAGUNZ0",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "mapper-ps3",
+   "name": "Mapper PS3",
+   "author": "animekai",
+   "version": "1.0",
+   "category": "tools",
+   "tagline": "Map your controller buttons.",
+   "description": "A simple button mapping helper.",
+   "tags": [
+    "controller"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.06,
+   "downloads": 133,
+   "updated": "2026-11-22",
+   "accent": "D8C86A",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "Herramienta nativa para PlayStation 3 (PSL1GHT + RSX/GCM 720p) que detecta y registra en tiempo real todos los botones, máscaras hexadecimales y ejes…"
+    }
+   ],
+   "media": {
+    "cover": "art/mapper-ps3/cover.jpg?v=f2adc73b",
+    "banner": "art/mapper-ps3/banner.jpg?v=e63ab5db",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/animekai/Mapper-PS3/releases/download/v1.0/MapperPS3.pkg",
+    "sha256": "890617cc2641c168d63b296af637a289c8728baa6ee2cc4bfd710820b8add3b1",
+    "titleId": "MAPPERPS3",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "melee",
+   "name": "Melee port",
+   "author": "Mayo1970",
+   "version": "1.0.3",
+   "category": "games",
+   "tagline": "Melee, running natively.",
+   "description": "Melee, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "fighting"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.68,
+   "downloads": 3302,
+   "updated": "2026-11-07",
+   "accent": "E53F39",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.3",
+     "notes": "Fixed some Event Smashes not working properly."
+    }
+   ],
+   "media": {
+    "cover": "art/melee/cover.jpg?v=8f035599",
+    "banner": "art/melee/banner.jpg?v=cbe5e930",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Mayo1970/melee-ps3/releases/download/1.0.3/melee.pkg",
+    "sha256": "05874516ce9af1be3d986b0366d7361155c1f83a2a6ff520776435ac97e87e18",
+    "titleId": "MELE00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "mk64",
+   "name": "Mario Kart 64 port",
+   "author": "stingziz0u",
+   "version": "1.2",
+   "category": "games",
+   "tagline": "The kart racer, running natively.",
+   "description": "The kart racer, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.7,
+   "downloads": 1767,
+   "updated": "2026-11-16",
+   "accent": "DE4237",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2",
+     "notes": "some fixes. Luigi Raceway and Wario Stadium: the giant screens now show the race live, as on the N64 (they were black). Award ceremony: winning a second cup in the same session no longer breaks the ceremony (karts already on the…"
+    }
+   ],
+   "media": {
+    "cover": "art/mk64/cover.jpg?v=e1392f8b",
+    "banner": "art/mk64/banner.jpg?v=24731d89",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/mk64-ps3/releases/download/1.2/mk64-1.2.pkg",
+    "sha256": "75feed1ecebe3e8af8f29ff739b845a482f44da633bbf305b5dac9c1b903c061",
+    "titleId": "MK64PS300",
     "appVer": "01.00"
    }
   },
@@ -2298,7 +3408,7 @@
     "HEN"
    ],
    "sizeMB": 1.48,
-   "downloads": 124,
+   "downloads": 126,
    "updated": "2026-10-20",
    "accent": "D84782",
    "featured": false,
@@ -2318,6 +3428,45 @@
     "url": "https://github.com/Sessim/movebeat-ps3/releases/download/v0.2.1/movebeat.pkg",
     "sha256": "2cb3ed97addbd0c4d38b67a77e72188b4c8f796b099f15ed68333bee0b40c7da",
     "titleId": "MOVEBEAT1",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "movian-hevc",
+   "name": "Movian HEVC",
+   "author": "fendimaharsi0-sketch",
+   "version": "movian-hevc-ccc8dd0",
+   "category": "tools",
+   "tagline": "Experimental H.265 playback.",
+   "description": "An experimental Movian build that plays HEVC video.",
+   "tags": [
+    "video"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 8.18,
+   "downloads": 73,
+   "updated": "2026-12-22",
+   "accent": "3863E2",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "movian-hevc-ccc8dd0",
+     "notes": "Fixed End of video hang (upstream migration FFmpeg 9.0 bug): falibavread() now returns AVERROREOF / AVERROR(EIO) instead of 0, preventing an infinite… Improved stop/switch & RSX stability: removed redundant GPU-side…"
+    }
+   ],
+   "media": {
+    "cover": "art/movian-hevc/cover.jpg?v=20280b1d",
+    "banner": "art/movian-hevc/banner.jpg?v=80844b0c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/fendimaharsi0-sketch/HEVC-PS3/releases/download/movian-hevc-ccc8dd0/movian-hevc-20261222_070139-ccc8dd0.pkg",
+    "sha256": "3cd1fc7e6855ed50111b1cbee0fead714249bdd5e7fbc95e34a78aa96fe99e6a",
+    "titleId": "HTSS00005",
     "appVer": "01.00"
    }
   },
@@ -2422,7 +3571,7 @@
     "HEN"
    ],
    "sizeMB": 31.73,
-   "downloads": 7228,
+   "downloads": 7229,
    "updated": "2024-08-09",
    "accent": "8E9FD8",
    "featured": false,
@@ -2487,6 +3636,46 @@
    }
   },
   {
+   "id": "nebulega",
+   "name": "Nebulega",
+   "author": "Gadega",
+   "version": "0.2.0-alpha",
+   "category": "games",
+   "tagline": "Super Mario Galaxy, running natively.",
+   "description": "Super Mario Galaxy, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 9.41,
+   "downloads": 826,
+   "updated": "2026-11-28",
+   "accent": "438CD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.2.0-alpha",
+     "notes": "Super Mario Galaxy on the PS3, built on Nebula. Port by: Gadega. Still an alpha: please read What is still broken below before reporting. No game files are included. You need your own Super Mario Galaxy (USA, RMGE01) disc image…"
+    }
+   ],
+   "media": {
+    "cover": "art/nebulega/cover.jpg?v=4beb5dbd",
+    "banner": "art/nebulega/banner.jpg?v=3d0ca4de",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Gadega/Nebulega/releases/download/v0.2.0-alpha/Nebulega.pkg",
+    "sha256": "8c22196b1c7cdf01c66b4e5fc50d3e67b6acd6e18df6f2a111b8a9b5f008be20",
+    "titleId": "SMGP00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "neon-lounge",
    "name": "Neon Lounge",
    "author": "richard1222",
@@ -2527,6 +3716,206 @@
    }
   },
   {
+   "id": "nfs3",
+   "name": "Need for Speed III port",
+   "author": "Buyukcaglar",
+   "version": "1.3.8",
+   "category": "games",
+   "tagline": "Hot Pursuit, running natively.",
+   "description": "Hot Pursuit, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.74,
+   "downloads": 675,
+   "updated": "2026-12-22",
+   "accent": "E0BC58",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.3.8",
+     "notes": "v1.3.8 of the native port of Need for Speed III: Hot Pursuit, with the Modern Patch v1.6.1, for. Windows, PlayStation 3 and PS Vita. It installs over earlier versions and keeps the game files and saves. The downloads contain no…"
+    }
+   ],
+   "media": {
+    "cover": "art/nfs3/cover.jpg?v=837399a3",
+    "banner": "art/nfs3/banner.jpg?v=53b1bb24",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.8/NFS3-v1.3.8-PS3-NFS300001-nodata.pkg",
+    "sha256": "edee5cf03db61514b55737153255e3525dfcb3f014f77d34751895bad076ff13",
+    "titleId": "NFS300001",
+    "appVer": "01.38"
+   }
+  },
+  {
+   "id": "nfs4",
+   "name": "NFS High Stakes port",
+   "author": "Buyukcaglar",
+   "version": "1.0.2",
+   "category": "games",
+   "tagline": "High Stakes, running natively.",
+   "description": "High Stakes, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.32,
+   "downloads": 107,
+   "updated": "2026-12-24",
+   "accent": "D83C36",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.2",
+     "notes": "v1.0.2 of the native port of Need for Speed: High Stakes (Road Challenge in Europe), with the Modern. Patch v0.1.0, for Windows, PlayStation 3 and PS Vita. It installs over v1.0 or v1.0.1 and keeps the game files and. saves. The…"
+    }
+   ],
+   "media": {
+    "cover": "art/nfs4/cover.jpg?v=2dd6dfbf",
+    "banner": "art/nfs4/banner.jpg?v=18a3d444",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.2/NFS4-v1.0.2-PS3-NFS400001-nodata.pkg",
+    "sha256": "4ce2050624716955a4886749bb727cb3f136f16225c8225b8bc990daa88602b7",
+    "titleId": "NFS400001",
+    "appVer": "01.02"
+   }
+  },
+  {
+   "id": "nfshp2",
+   "name": "NFS Hot Pursuit 2 port",
+   "author": "Buyukcaglar",
+   "version": "1.0.1",
+   "category": "games",
+   "tagline": "Hot Pursuit 2, running natively.",
+   "description": "Hot Pursuit 2, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.92,
+   "downloads": 47,
+   "updated": "2026-12-20",
+   "accent": "8DBAD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.1",
+     "notes": "Windows. The launcher, the game-data window and the title bars and system menus follow the Windows light or dark app mode, and switch when it changes. New About box (launcher button, or About… in the game window's system menu)…"
+    }
+   ],
+   "media": {
+    "cover": "art/nfshp2/cover.jpg?v=d4f23415",
+    "banner": "art/nfshp2/banner.jpg?v=bd63d07b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Buyukcaglar/nfshp/releases/download/v1.0.1/NFSHP2-v1.0.1-PS3.pkg",
+    "sha256": "6a66812d3b4ea534fe57ba93a6e47b3a68bd6ac887ecc415153a5d22b4b063a2",
+    "titleId": "NFHP30001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "nfspu",
+   "name": "NFS Porsche Unleashed port",
+   "author": "Buyukcaglar",
+   "version": "1.0.2",
+   "category": "games",
+   "tagline": "Porsche Unleashed, running natively.",
+   "description": "Porsche Unleashed, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.92,
+   "downloads": 78,
+   "updated": "2026-12-24",
+   "accent": "D8AB61",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.2",
+     "notes": "A faster PS3 version and fixes of the native port of Need for Speed: Porsche Unleashed (Porsche 2000) with. Verok's unofficial patch v1.0.6, for Windows, PlayStation 3 and PS Vita. Verok is the patch's original. author and owner…"
+    }
+   ],
+   "media": {
+    "cover": "art/nfspu/cover.jpg?v=2080288d",
+    "banner": "art/nfspu/banner.jpg?v=3483f415",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.2/NFSPU-v1.0.2-PS3-NFSPU0001-nodata.pkg",
+    "sha256": "4d9d9274782281676a23468dfefd6ff8d0186147d200d277328a9d023c1acdfc",
+    "titleId": "NFSPU0001",
+    "appVer": "01.02"
+   }
+  },
+  {
+   "id": "nfsse",
+   "name": "Need for Speed SE port",
+   "author": "Buyukcaglar",
+   "version": "1.6.6",
+   "category": "games",
+   "tagline": "The original Need for Speed, natively.",
+   "description": "The original Need for Speed, natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.99,
+   "downloads": 675,
+   "updated": "2026-12-15",
+   "accent": "D84536",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6.6",
+     "notes": "v1.6.6 adds two options to the native port of The Need for Speed: Special. Edition for Windows, PS3 and PS Vita. Both are off at first, can be. switched at any time, also during a race, and are remembered. The macOS file. is…"
+    }
+   ],
+   "media": {
+    "cover": "art/nfsse/cover.jpg?v=f57f70c7",
+    "banner": "art/nfsse/banner.jpg?v=d6fd05f1",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.6/NFSSE-v1.6.6-PS3-NFSSE0001-nodata.pkg",
+    "sha256": "0f77ffd2bddc5dbb98783575f532922197f8fd6c574c656a27a1c503d54a0d52",
+    "titleId": "NFSSE0001",
+    "appVer": "01.66"
+   }
+  },
+  {
    "id": "notdc",
    "name": "NotDC",
    "author": "Mayo1970",
@@ -2543,7 +3932,7 @@
     "HEN"
    ],
    "sizeMB": 3.47,
-   "downloads": 4301,
+   "downloads": 4302,
    "updated": "2026-11-01",
    "accent": "D86136",
    "featured": false,
@@ -2564,6 +3953,45 @@
     "sha256": "10fe317e464792a5eab0b39fd689eae81a2194eba08c1cfc37e4efe817161200",
     "titleId": "NOTDC0000",
     "appVer": "00.83"
+   }
+  },
+  {
+   "id": "notvkcube",
+   "name": "NotVKCube",
+   "author": "Cruslan",
+   "version": "0.0.2",
+   "category": "games",
+   "tagline": "A spinning cube graphics test.",
+   "description": "A small GPU graphics test.",
+   "tags": [
+    "demo"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.1,
+   "downloads": 16,
+   "updated": "2026-07-31",
+   "accent": "FFFF69",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.0.2",
+     "notes": "Automated PS3 SDK Setup (make prepare): Integrated a zero-friction SDK preparation workflow into the build system. Running make prepare automatically downloads… Enhanced Build Pipeline & NPDRM Packaging: Updated the Makefile and…"
+    }
+   ],
+   "media": {
+    "cover": "art/notvkcube/cover.jpg?v=4a4d1afe",
+    "banner": "art/notvkcube/banner.jpg?v=01d854df",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/Cruslan/PS3-NotVKCube/releases/download/v0.0.2/notvkcube_0.0.2.pkg",
+    "sha256": "7893eaa8783f040cdd78ead680dd71b3cad6f911a475562bc66375abb850bbca",
+    "titleId": "NOTVKCUBE",
+    "appVer": "01.00"
    }
   },
   {
@@ -2604,6 +4032,46 @@
     "sha256": "5ecefc89ad6eaa807cf630aa74d252ae495bd530ed0a397c166e90e0bcd63e46",
     "titleId": "NOVU00001",
     "appVer": "01.00"
+   }
+  },
+  {
+   "id": "nsmbw",
+   "name": "NSMB Wii port",
+   "author": "jpolo1224",
+   "version": "1.1",
+   "category": "games",
+   "tagline": "New Super Mario Bros. Wii on PS3.",
+   "description": "New Super Mario Bros. Wii on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 6.48,
+   "downloads": 387,
+   "updated": "2026-12-24",
+   "accent": "D84136",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "Launch was rough on real PS3s, and the logs you sent are what fixed it. This version brings together everything that was fixed with your logs since launch… A solid 60 FPS in a player's test on a real PS3. Launch versions ran at…"
+    }
+   ],
+   "media": {
+    "cover": "art/nsmbw/cover.jpg?v=45f3e02c",
+    "banner": "art/nsmbw/banner.jpg?v=ccee1750",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/jpolo1224/nsmbw-ps3/releases/download/1.1/nsmbw.pkg",
+    "sha256": "6fc74b85377bb0995045d5ce5353795c4edd5fd0508e1576218096de1ce9fe60",
+    "titleId": "NSMBPS301",
+    "appVer": "01.01"
    }
   },
   {
@@ -2664,7 +4132,7 @@
     "HEN"
    ],
    "sizeMB": 3.4,
-   "downloads": 64,
+   "downloads": 65,
    "updated": "2026-12-03",
    "accent": "D8AA74",
    "featured": false,
@@ -2766,6 +4234,46 @@
    }
   },
   {
+   "id": "outrunners",
+   "name": "OutRunners port",
+   "author": "fendimaharsi0-sketch",
+   "version": "1.2",
+   "category": "games",
+   "tagline": "OutRunners, running natively.",
+   "description": "OutRunners, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.65,
+   "downloads": 232,
+   "updated": "2026-12-21",
+   "accent": "ED8B40",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.2",
+     "notes": "New:. Aspectratio-fit scaling. ADD CRT shaders CRT-flat/CRT-curve/Scanline mapped to circle button. Lock SDTV outputs (covering NTSC 480i/480p and PAL 576i/576p) to integer scaling and nearest filtering for real CRT TVs."
+    }
+   ],
+   "media": {
+    "cover": "art/outrunners/cover.jpg?v=26c69763",
+    "banner": "art/outrunners/banner.jpg?v=574995bc",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.2/outrunners-v1.2.pkg",
+    "sha256": "668b65c366473c270291f39a144d2a42faddf9aed82873d30ce99d8a1f847d1d",
+    "titleId": "OUTR00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "pce4ps3",
    "name": "PCE4PS3",
    "author": "theheroGAC",
@@ -2863,7 +4371,7 @@
     "HEN"
    ],
    "sizeMB": 1.46,
-   "downloads": 1487,
+   "downloads": 1489,
    "updated": "2026-11-11",
    "accent": "5376D8",
    "featured": false,
@@ -2884,6 +4392,163 @@
     "sha256": "05b56cdcd5820295733cc1826e0b835d5dd87e5cd7cc89463ce1ad9cdd761f7b",
     "titleId": "PCSR00001",
     "appVer": "01.00"
+   }
+  },
+  {
+   "id": "pemu-fbneo",
+   "name": "pEMU FBNeo",
+   "author": "theheroGAC",
+   "version": "7.2",
+   "category": "retro",
+   "tagline": "Emulator with a clean front end.",
+   "description": "pEMU FBNeo for the PS3. Bring your own games.",
+   "tags": [
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 12.25,
+   "downloads": 115,
+   "updated": "2026-10-30",
+   "accent": "B6E038",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "7.2",
+     "notes": "First release."
+    }
+   ],
+   "media": {
+    "cover": "art/pemu-fbneo/cover.jpg?v=803970d3",
+    "banner": "art/pemu-fbneo/banner.jpg?v=04131c8d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/pemu-ps3/releases/download/7.2/pfbneo.pkg",
+    "sha256": "939004047c11f30024ff38e5aca2e7d11339e71f2dc06de11940782e340405e7",
+    "titleId": "PFBN00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "pemu-gba",
+   "name": "pEMU GBA",
+   "author": "theheroGAC",
+   "version": "7.2",
+   "category": "retro",
+   "tagline": "Emulator with a clean front end.",
+   "description": "pEMU GBA for the PS3. Bring your own games.",
+   "tags": [
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.46,
+   "downloads": 84,
+   "updated": "2026-10-30",
+   "accent": "D8367D",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "7.2",
+     "notes": "First release."
+    }
+   ],
+   "media": {
+    "cover": "art/pemu-gba/cover.jpg?v=ac6a8f95",
+    "banner": "art/pemu-gba/banner.jpg?v=81386aac",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/pemu-ps3/releases/download/7.2/pgba.pkg",
+    "sha256": "e703108232fd5eda00413915390338343a701d7fde13565fabd2bc525e214d0b",
+    "titleId": "PGBA00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "pemu-genesis",
+   "name": "pEMU Genesis",
+   "author": "theheroGAC",
+   "version": "7.2",
+   "category": "retro",
+   "tagline": "Emulator with a clean front end.",
+   "description": "pEMU Genesis for the PS3. Bring your own games.",
+   "tags": [
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.42,
+   "downloads": 112,
+   "updated": "2026-10-30",
+   "accent": "3F79FF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "7.2",
+     "notes": "First release."
+    }
+   ],
+   "media": {
+    "cover": "art/pemu-genesis/cover.jpg?v=f90b740d",
+    "banner": "art/pemu-genesis/banner.jpg?v=6b5e3941",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/pemu-ps3/releases/download/7.2/pgen.pkg",
+    "sha256": "f725914682a0105eaef2896833289194a8a4dd3f0120fa5a296b82c029ca8635",
+    "titleId": "PGEN00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "perfect-dark",
+   "name": "Perfect Dark port",
+   "author": "theheroGAC",
+   "version": "1.00",
+   "category": "games",
+   "tagline": "Perfect Dark, work in progress.",
+   "description": "Perfect Dark, work in progress. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "shooter"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.76,
+   "downloads": 117,
+   "updated": "2026-11-28",
+   "accent": "36AFD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "First release beta please read."
+    }
+   ],
+   "media": {
+    "cover": "art/perfect-dark/cover.jpg?v=03d6b8f6",
+    "banner": "art/perfect-dark/banner.jpg?v=cbdcfac9",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/theheroGAC/perfect_dark/releases/download/1.00/PerfectDark-PS3.pkg",
+    "sha256": "61bd04f97dcc16c9b46ed7dad03b7369ed1cdf28959e1586c5918e0d89e11d2d",
+    "titleId": "PDRKPS300",
+    "appVer": "01.15"
    }
   },
   {
@@ -2965,6 +4630,46 @@
    }
   },
   {
+   "id": "pikmin",
+   "name": "Pikmin port",
+   "author": "MattyKen619",
+   "version": "1.0",
+   "category": "games",
+   "tagline": "Pikmin, running natively.",
+   "description": "Pikmin, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "strategy"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 1.96,
+   "downloads": 350,
+   "updated": "2026-11-02",
+   "accent": "FFFF69",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/pikmin/cover.jpg?v=4a4d1afe",
+    "banner": "art/pikmin/banner.jpg?v=01d854df",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/MattyKen619/Pikmin-PS3-Port/releases/download/v1.0/pikmin-ps3-1.0.pkg",
+    "sha256": "0fc7dd35a636b2c26778c01c687cc73c983f8867f7d1ed5ab9dc07352134732a",
+    "titleId": "PIKM00001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "pkg-manager",
    "name": "PKG Manager",
    "author": "HunterBowTen",
@@ -2981,7 +4686,7 @@
     "HEN"
    ],
    "sizeMB": 6.37,
-   "downloads": 2171,
+   "downloads": 2185,
    "updated": "2026-12-23",
    "accent": "94ADD8",
    "featured": false,
@@ -3102,7 +4807,7 @@
     "HEN"
    ],
    "sizeMB": 2.41,
-   "downloads": 202,
+   "downloads": 203,
    "updated": "2026-11-18",
    "accent": "7CA3D8",
    "featured": false,
@@ -3142,7 +4847,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 154,
+   "downloads": 156,
    "updated": "2026-11-23",
    "accent": "DEC637",
    "featured": false,
@@ -3181,7 +4886,7 @@
     "CFW"
    ],
    "sizeMB": 3.73,
-   "downloads": 151,
+   "downloads": 152,
    "updated": "2026-11-08",
    "accent": "85A0D8",
    "featured": false,
@@ -3241,6 +4946,43 @@
     "sha256": "a17621258b3c4245f408c48befafb61a1a487178529d54c784025c130f58dc6c",
     "titleId": "HDSH00001",
     "appVer": "02.40"
+   }
+  },
+  {
+   "id": "ps3doom",
+   "name": "PS3Doom",
+   "author": "dirsors",
+   "version": "1.0",
+   "category": "games",
+   "tagline": "An early PS3 Doom port.",
+   "description": "An early Doom port for the PS3.",
+   "tags": [],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.86,
+   "downloads": 0,
+   "updated": "2020-09-01",
+   "accent": "D83637",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/ps3doom/cover.jpg?v=89f9ba6e",
+    "banner": "art/ps3doom/banner.jpg?v=d13296f4",
+    "shots": []
+   },
+   "package": {
+    "url": "https://raw.githubusercontent.com/dirsors/ps3doom/b48cf71b5477d5ad09d86e47189ba5d3235a5084/ps3doom_v004.pkg",
+    "sha256": "2339d544d133fed870548380f01ab3d6c57fd0c55895f81780a56ee600b96df3",
+    "titleId": "DOOM00666",
+    "appVer": "00.04"
    }
   },
   {
@@ -3322,6 +5064,45 @@
     "sha256": "52776e067ed78e6b2084430cbddf074084aa9b8190c121dcbd8f802841972a1a",
     "titleId": "PSL145310",
     "appVer": "01.02"
+   }
+  },
+  {
+   "id": "ps3me",
+   "name": "PS3ME",
+   "author": "trashy12-boop",
+   "version": "01.23",
+   "category": "retro",
+   "tagline": "A PS3ME release.",
+   "description": "See the project page for what it runs.",
+   "tags": [
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 9.4,
+   "downloads": 175,
+   "updated": "2026-11-01",
+   "accent": "B570F1",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "01.23",
+     "notes": "Changes since v1.16. Added a new PS3 XMB icon. Added smoother scrolling animation to the game browser. Updated the button textures and prompts. Added a loading screen when launching games. Added an English/Português (Brasil)…"
+    }
+   ],
+   "media": {
+    "cover": "art/ps3me/cover.jpg?v=887556f2",
+    "banner": "art/ps3me/banner.jpg?v=f60b66c0",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/trashy12-boop/PS3ME/releases/download/V01.23/PS3ME_01.23_XMB_Heartbeat.pkg",
+    "sha256": "ac6e7dded949b1e7ed3e0c7ac065aa9f6962da44df6af6fbf792b790eb23ce03",
+    "titleId": "PS3ME0001",
+    "appVer": "01.23"
    }
   },
   {
@@ -3583,7 +5364,7 @@
     "HEN"
    ],
    "sizeMB": 7.63,
-   "downloads": 103,
+   "downloads": 105,
    "updated": "2026-11-08",
    "accent": "567ED8",
    "featured": false,
@@ -3624,7 +5405,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 3662,
+   "downloads": 3664,
    "updated": "2026-12-18",
    "accent": "D8585F",
    "featured": false,
@@ -3645,6 +5426,45 @@
     "sha256": "9b92aed339357614a87b59d24a53c78ad751f7863a005522eef72de6b9237114",
     "titleId": "NPUB72381",
     "appVer": "01.00"
+   }
+  },
+  {
+   "id": "r3patch",
+   "name": "r3patch",
+   "author": "nyirsh",
+   "version": "1.1",
+   "category": "system",
+   "tagline": "Load modded game files.",
+   "description": "A plugin that loads modded game files. Advanced users only.",
+   "tags": [
+    "mods"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.14,
+   "downloads": 4,
+   "updated": "2026-11-30",
+   "accent": "5583D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "PS3HEN support: the installer installs r3patch on PS3HEN too, and it starts each time HEN is enabled. Holding R2 while enabling HEN skips it, as all plugins. Mamba support: on Mamba the installer adds r3patch to Mamba's own list…"
+    }
+   ],
+   "media": {
+    "cover": "art/r3patch/cover.jpg?v=dea53206",
+    "banner": "art/r3patch/banner.jpg?v=36ac498c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/nyirsh/r3patch/releases/download/1.1/r3patch-installer.pkg",
+    "sha256": "6155513468c85bddaf6e75b9a7c3d3320f2ee01af528e5ffcfe56f3455b2d7c0",
+    "titleId": "RPAT00001",
+    "appVer": "01.01"
    }
   },
   {
@@ -3685,6 +5505,46 @@
     "sha256": "aeed0440fb6ad47ea2d7d0ef2c80ea2e76c8c647c38e14835c3683d3e91549be",
     "titleId": "QWRK00001",
     "appVer": "00.62"
+   }
+  },
+  {
+   "id": "re3",
+   "name": "re3 (GTA III engine)",
+   "author": "stingziz0u",
+   "version": "1.6.3alpha",
+   "category": "games",
+   "tagline": "The GTA III engine, rebuilt for PS3.",
+   "description": "The GTA III engine, rebuilt for PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "action"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.03,
+   "downloads": 1453,
+   "updated": "2026-11-30",
+   "accent": "D83637",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.6.3alpha",
+     "notes": "Leaving to the XMB after choosing Polish, Russian or Japanese no longer ends in an error. Changing the language's font dropped its in-use count, so the game's…"
+    }
+   ],
+   "media": {
+    "cover": "art/re3/cover.jpg?v=ef14995a",
+    "banner": "art/re3/banner.jpg?v=67986db9",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/re3-PS3/releases/download/v1.6.3alpha/re3-ps3-1.6.3-alpha.pkg",
+    "sha256": "b0970eeea8db5bfb36457feba20189765d7815e567adb129c9d49352f00461c4",
+    "titleId": "RE3PS3000",
+    "appVer": "01.00"
    }
   },
   {
@@ -3769,6 +5629,46 @@
    }
   },
   {
+   "id": "relcs",
+   "name": "reLCS (Liberty City Stories engine)",
+   "author": "stingziz0u",
+   "version": "1.5.6alpha",
+   "category": "games",
+   "tagline": "The Liberty City Stories engine on PS3.",
+   "description": "The Liberty City Stories engine on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "action"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.77,
+   "downloads": 1364,
+   "updated": "2026-12-17",
+   "accent": "D83637",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.5.6alpha",
+     "notes": "some fixes:. saves made after 'bringing the house down' load again (12, thanks lucia-di-lammermoorlucia). loading one near the ruins of fort staunton went back to the xmb… if the ferry model can't load, the game no longer creates…"
+    }
+   ],
+   "media": {
+    "cover": "art/relcs/cover.jpg?v=5dfb60d5",
+    "banner": "art/relcs/banner.jpg?v=a37b2412",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/reLCS-PS3/releases/download/1.5.6alpha/res-ps3-1.5.6-alpha.pkg",
+    "sha256": "de280ee156466fa7e6b5ca3c320da19eccc8398c39aaa8952ed48d2646b42a99",
+    "titleId": "RESPS3000",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "renpy-player",
    "name": "Ren'Py Player",
    "author": "mohasi",
@@ -3785,7 +5685,7 @@
     "HEN"
    ],
    "sizeMB": 0.3,
-   "downloads": 692,
+   "downloads": 693,
    "updated": "2026-09-11",
    "accent": "D88A67",
    "featured": false,
@@ -3865,7 +5765,7 @@
     "HEN"
    ],
    "sizeMB": 10.46,
-   "downloads": 44,
+   "downloads": 45,
    "updated": "2026-12-23",
    "accent": "5376D8",
    "featured": false,
@@ -3886,6 +5786,46 @@
     "sha256": "a4e4ad11cfbfab83ae3eb5d8fded47e8143226948c77a6cef2b87ebb7d47e49c",
     "titleId": "RRSX00001",
     "appVer": "01.84"
+   }
+  },
+  {
+   "id": "revc",
+   "name": "reVC (Vice City engine)",
+   "author": "stingziz0u",
+   "version": "1.7.4ALPHA",
+   "category": "games",
+   "tagline": "The Vice City engine, rebuilt for PS3.",
+   "description": "The Vice City engine, rebuilt for PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "action"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.3,
+   "downloads": 2076,
+   "updated": "2026-11-30",
+   "accent": "5DC1D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.7.4ALPHA",
+     "notes": "Leaving to the XMB with Russian (or Polish) no longer ends in an error. Changing the language's font dropped its in-use count, so the game's shutdown removed…"
+    }
+   ],
+   "media": {
+    "cover": "art/revc/cover.jpg?v=3b9d67ef",
+    "banner": "art/revc/banner.jpg?v=a134708c",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/reVC-PS3/releases/download/v1.7.4ALPHA/revc-ps3-1.7.4-alpha.pkg",
+    "sha256": "68ad442efae0a012c0341b59ade3696ce1726d42078500cf372dfecb198e058f",
+    "titleId": "REVCPS300",
+    "appVer": "01.00"
    }
   },
   {
@@ -4024,7 +5964,7 @@
     "HEN"
    ],
    "sizeMB": 3.95,
-   "downloads": 6424,
+   "downloads": 6427,
    "updated": "2026-11-02",
    "accent": "D86B38",
    "featured": false,
@@ -4126,6 +6066,86 @@
    }
   },
   {
+   "id": "sc64",
+   "name": "SC64PS3",
+   "author": "edenas",
+   "version": "1.0",
+   "category": "games",
+   "tagline": "StarCraft 64 on PS3.",
+   "description": "StarCraft 64 on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "strategy"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.56,
+   "downloads": 111,
+   "updated": "2026-11-09",
+   "accent": "6FA8FF",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "SC64PS3 is a dedicated PlayStation 3 homebrew build of Salsa64 ROM to:. /devhdd0/ROMS/N64/StarCraft 64 (USA).z64. Launch SC64PS3 from the XMB. Existing installations can be updated without deleting saved game data. Tested on PS3…"
+    }
+   ],
+   "media": {
+    "cover": "art/sc64/cover.jpg?v=3d475072",
+    "banner": "art/sc64/banner.jpg?v=d3f99fa7",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/edenas/SC64PS3/releases/download/v1.0/SC64PS3-v1.0.pkg",
+    "sha256": "2c16c0f43f98b856785db57010bb6514ce1d18bb1b0a32f62a1ad9aababe853e",
+    "titleId": "SCFT00064",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "segasonic",
+   "name": "SegaSonic port",
+   "author": "DropSonic0",
+   "version": "releases",
+   "category": "games",
+   "tagline": "The arcade SegaSonic on PS3.",
+   "description": "The arcade SegaSonic on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.12,
+   "downloads": 85,
+   "updated": "2026-10-31",
+   "accent": "D84336",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "releases",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/segasonic/cover.jpg?v=c3e051dc",
+    "banner": "art/segasonic/banner.jpg?v=cf590349",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/DropSonic0/segasonic-port-ps3/releases/download/releases/SEGASONIC.pkg",
+    "sha256": "0e5e0a28b8807eda9b0e1baf43251b8c18fe1c7cce3a6e60c1637d8a38f0f88d",
+    "titleId": "SEGASONIC",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "simple-file-manager",
    "name": "Simple File Manager",
    "author": "lmirel",
@@ -4141,7 +6161,7 @@
     "HEN"
    ],
    "sizeMB": 1.05,
-   "downloads": 98558,
+   "downloads": 98579,
    "updated": "2020-04-21",
    "accent": "5173D8",
    "featured": false,
@@ -4165,6 +6185,126 @@
    }
   },
   {
+   "id": "sm64ds",
+   "name": "SM64 DS port",
+   "author": "h2ug",
+   "version": "1.1",
+   "category": "games",
+   "tagline": "Super Mario 64 DS, natively.",
+   "description": "An unofficial port. Game files are not included: you need your own cartridge dump.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 4.79,
+   "downloads": 8,
+   "updated": "2026-12-24",
+   "accent": "DE9F37",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "English (español más abajo). HD picture. The 3D is drawn with 16 times the pixels of the DS, or more on a wide screen, and still at 60 pictures a second. The haze in the distance is there now. Until 1.0 it was missing on the PS3…"
+    }
+   ],
+   "media": {
+    "cover": "art/sm64ds/cover.jpg?v=138a00e9",
+    "banner": "art/sm64ds/banner.jpg?v=f781c53b",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/h2ug/sm64ds-ps3/releases/download/v1.1/SM64DS-PS3-1.1.pkg",
+    "sha256": "9614ccb87063d0df8fe4db0a806da0561f1b32317bd1909da63f974b3d82abb6",
+    "titleId": "SMDS64000",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "sonic-mania",
+   "name": "Sonic Mania port",
+   "author": "DropSonic0",
+   "version": "99.99",
+   "category": "games",
+   "tagline": "Sonic Mania, running natively.",
+   "description": "Sonic Mania, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "platform"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 5.5,
+   "downloads": 3408,
+   "updated": "2025-06-23",
+   "accent": "FFDF3F",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "99.99",
+     "notes": "!!RELESES PS3 VERSION!!"
+    }
+   ],
+   "media": {
+    "cover": "art/sonic-mania/cover.jpg?v=1683563f",
+    "banner": "art/sonic-mania/banner.jpg?v=018c9476",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/DropSonic0/Sonic-Mania-Decompilation/releases/download/99.99/SonicMania.pkg",
+    "sha256": "878d822eaab6db8b5002204429ed5a5bccb5b7021c5f65f044cb546a0c582004",
+    "titleId": "SMAP02024",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "sonic-r",
+   "name": "Sonic R port",
+   "author": "DropSonic0",
+   "version": "1.00",
+   "category": "games",
+   "tagline": "Sonic R, running natively.",
+   "description": "Sonic R, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "racing"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 3.93,
+   "downloads": 558,
+   "updated": "2026-09-30",
+   "accent": "3638D8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.00",
+     "notes": "Requiere los datos de la version de PC 1998 para funcionar (los Datos todo en MAYUSCULAS)."
+    }
+   ],
+   "media": {
+    "cover": "art/sonic-r/cover.jpg?v=7b439737",
+    "banner": "art/sonic-r/banner.jpg?v=01211f93",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/DropSonic0/sonic-r-ps3/releases/download/1.00/SONICR_PS3.pkg",
+    "sha256": "8ddfe4e38054535797ab78fa3d429887f848938162077fd3ff3f4b044af2b25d",
+    "titleId": "SONYCR026",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "spotify-ps3",
    "name": "Spotify Connect",
    "author": "vortigauntlet",
@@ -4181,7 +6321,7 @@
     "HEN"
    ],
    "sizeMB": 3.94,
-   "downloads": 811,
+   "downloads": 812,
    "updated": "2026-10-19",
    "accent": "36D874",
    "featured": false,
@@ -4221,7 +6361,7 @@
     "HEN"
    ],
    "sizeMB": 2.53,
-   "downloads": 45,
+   "downloads": 47,
    "updated": "2026-12-24",
    "accent": "D84236",
    "featured": false,
@@ -4241,6 +6381,46 @@
     "url": "https://github.com/Mayo1970/srb2k-ps3/releases/download/1.0/srb2kart_ps3.pkg",
     "sha256": "267f6a74dbeed3ea573e10c30170e5a6789b5c83188a64fc3bcb8a9efed179fe",
     "titleId": "KARTPS300",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "ssb64",
+   "name": "Smash 64 port",
+   "author": "stingziz0u",
+   "version": "1.1",
+   "category": "games",
+   "tagline": "The first Smash, running natively.",
+   "description": "The first Smash, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "fighting"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.9,
+   "downloads": 486,
+   "updated": "2026-11-27",
+   "accent": "FA3F3E",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.1",
+     "notes": "fixes:. Sound fixed: no more compressed, metallic or crackling audio (Kongo Jungle, the title voice, the menus). The audio microcode's mixer was writing into the next… Smoother audio resampling, and ADPCM decoding as on the N64…"
+    }
+   ],
+   "media": {
+    "cover": "art/ssb64/cover.jpg?v=5125bc27",
+    "banner": "art/ssb64/banner.jpg?v=9b33aab5",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/stingziz0u/smashps3/releases/download/1.1/ssb64-ps3-1.1.pkg",
+    "sha256": "12b5c138f210ae13e15dc6efd23019d58ba9a06503b557872f137c46b3cb6f0f",
+    "titleId": "SSB64PS30",
     "appVer": "01.00"
    }
   },
@@ -4302,7 +6482,7 @@
     "HEN"
    ],
    "sizeMB": 3.91,
-   "downloads": 95,
+   "downloads": 96,
    "updated": "2026-12-04",
    "accent": "6468D8",
    "featured": false,
@@ -4382,7 +6562,7 @@
     "HEN"
    ],
    "sizeMB": 1.97,
-   "downloads": 2159,
+   "downloads": 2161,
    "updated": "2026-12-16",
    "accent": "D8A436",
    "featured": false,
@@ -4422,7 +6602,7 @@
     "HEN"
    ],
    "sizeMB": 1.78,
-   "downloads": 257,
+   "downloads": 259,
    "updated": "2026-11-22",
    "accent": "804ED8",
    "featured": false,
@@ -4442,6 +6622,46 @@
     "url": "https://github.com/TheErsysEnding/TEE-Witch-PS3/releases/download/v1.0.0/TEE-Witch-PS3-V1.0.0-HEN-CFW.pkg",
     "sha256": "dea1494222ccd96e779343db2917d24f6f77e78c153bfe57fa2eec85c6a29af5",
     "titleId": "TEEW00001",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "th06",
+   "name": "Touhou 6 port",
+   "author": "kan8223-dotcom",
+   "version": "1.0.1",
+   "category": "games",
+   "tagline": "Embodiment of Scarlet Devil on PS3.",
+   "description": "Embodiment of Scarlet Devil on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+   "tags": [
+    "port",
+    "shooter"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 25.17,
+   "downloads": 23,
+   "updated": "2026-10-29",
+   "accent": "D892B8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.1",
+     "notes": "ルーミア戦で霊夢A のショット音が鳴らない問題を修正。 1.02h データでは霊夢A のパワー段階 3 の弾テーブルが全弾 NOSOUND になっており、その段階の間ショット音が消えていました。他の段階と同じく先頭の弾にショット音を付けています。ゲーム進行・リプレイには影響しません. BGM の途切れとループ位置の音の乱れを修正 (BGM を RAM に先読み、ループ折り返し時の書き込み位置を修正). USB キーボード入力に対応…"
+    }
+   ],
+   "media": {
+    "cover": "art/th06/cover.jpg?v=ea920b18",
+    "banner": "art/th06/banner.jpg?v=f2c3d29f",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/kan8223-dotcom/th06_ps3/releases/download/v1.0.1/th06_eosd_for_ps3_cd.gnpdrm.pkg",
+    "sha256": "35cb9fc4d7a37345e4c742a87d8dc6f21b68f052d3f23bb1014d94529c435163",
+    "titleId": "TH06CD300",
     "appVer": "01.00"
    }
   },
@@ -4541,7 +6761,7 @@
     "HEN"
    ],
    "sizeMB": 19.85,
-   "downloads": 113,
+   "downloads": 114,
    "updated": "2026-10-28",
    "accent": "5376D8",
    "featured": false,
@@ -4581,7 +6801,7 @@
     "HEN"
    ],
    "sizeMB": 4.48,
-   "downloads": 79,
+   "downloads": 80,
    "updated": "2026-12-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -4645,6 +6865,43 @@
    }
   },
   {
+   "id": "vitals",
+   "name": "Vitals",
+   "author": "vitals",
+   "version": "2.6",
+   "category": "tools",
+   "tagline": "Modern TLS and URL redirection.",
+   "description": "Modern TLS and URL redirection for the PS3.",
+   "tags": [],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 17.46,
+   "downloads": 0,
+   "updated": "2026-12-01",
+   "accent": "36BFD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "2.6",
+     "notes": "No release notes."
+    }
+   ],
+   "media": {
+    "cover": "art/vitals/cover.jpg?v=88420d4d",
+    "banner": "art/vitals/banner.jpg?v=6577fa6d",
+    "shots": []
+   },
+   "package": {
+    "url": "https://gitlab.com/api/v4/projects/87930309/packages/generic/vitals/2.6/ps3-vitals-app.pkg",
+    "sha256": "a7efd0554eb604ff6552ee826566a8f8c9d2672799567adbc44774fb7e4a37d2",
+    "titleId": "VTLS00001",
+    "appVer": "02.06"
+   }
+  },
+  {
    "id": "vlaunchself",
    "name": "vLaunchSELF",
    "author": "VTSTech",
@@ -4702,8 +6959,8 @@
     "CFW",
     "HEN"
    ],
-   "sizeMB": 14.53,
-   "downloads": 1047610,
+   "sizeMB": 14.84,
+   "downloads": 1047633,
    "updated": "2026-10-10",
    "accent": "4E6FD8",
    "featured": true,
@@ -4711,7 +6968,7 @@
    "changelog": [
     {
      "v": "1.47.50",
-     "notes": "Added webMAN MOD Fan Control edition by @amaralhdaniel to Addons menu. Added support for RetroRSX. Updated slaunch MOD based on the improvements included in slaunch-480i-crt by @morphiswin. PS3 load time for xmb, games and…"
+     "notes": "Added webMAN MOD Fan Control edition by @amaralhdaniel to Addons menu. Added support for RetroRSX by @HunterBowTen & the new PCSX ReARMed core. Also /roms is supported in /devhdd0. Updated slaunch MOD based on the improvements…"
     }
    ],
    "media": {
@@ -4721,7 +6978,7 @@
    },
    "package": {
     "url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg",
-    "sha256": "a40713cc110665e9727e6d4650d5c020477a9efe1f8b3f608debe0515fc938eb",
+    "sha256": "0d805492c300ca682254bbe8c379ee04ce45324ca1bb58988935273ca086f139",
     "titleId": "UPDWEBMOD",
     "appVer": "01.00"
    }
@@ -4848,6 +7105,84 @@
    }
   },
   {
+   "id": "xbox-ps3",
+   "name": "Xbox on PS3 (experimental)",
+   "author": "animekai",
+   "version": "0.1-phase0",
+   "category": "retro",
+   "tagline": "An early Xbox emulation experiment.",
+   "description": "Very early experiment. Expect it not to run games.",
+   "tags": [
+    "emulator"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.17,
+   "downloads": 7,
+   "updated": "2026-12-03",
+   "accent": "63D886",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "0.1-phase0",
+     "notes": "Este release SOLO contiene el dashboard interactivo. NO hay emulación de juegos. Dashboard GCM/RSX nativo (1280×720, 60 FPS). 6 pestañas navegables con L1/R1: Dashboard · Games · Memory · Settings · Online · About. Escaneo…"
+    }
+   ],
+   "media": {
+    "cover": "art/xbox-ps3/cover.jpg?v=d500cc91",
+    "banner": "art/xbox-ps3/banner.jpg?v=69d77a45",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/animekai/XBOX-PS3/releases/download/v0.1-phase0/XboxPS3_v0.1_1203-1612.pkg",
+    "sha256": "a0834492fc38b073bf521710fb847339c3f2b62abaf7ae3ce9c82339522b9642",
+    "titleId": "XBOXPS300",
+    "appVer": "01.00"
+   }
+  },
+  {
+   "id": "xenox-demo",
+   "name": "Xenox of Triad demo",
+   "author": "animekai",
+   "version": "1.0",
+   "category": "games",
+   "tagline": "Technostyle II demo.",
+   "description": "A game demo for PS3.",
+   "tags": [
+    "demo"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 2.45,
+   "downloads": 5,
+   "updated": "2026-12-11",
+   "accent": "8F9BD8",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0",
+     "notes": "Xenox Of Triad Demo v1.0 — a standalone PS3 homebrew demo built with PSL1GHT. Plays \"Technostyle II\" by Xenox of Triad in real time: a 4-channel ProTracker module mixed from scratch, with a beat-synced transparent logo, a…"
+    }
+   ],
+   "media": {
+    "cover": "art/xenox-demo/cover.jpg?v=b98da5b1",
+    "banner": "art/xenox-demo/banner.jpg?v=97876bda",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/animekai/xenoxoftriad_technostyleii_demo_ps3/releases/download/v1.0/XenoxOfTriadDemo_v1.0_PS3.pkg",
+    "sha256": "edd9f8f9377aadedd0d84fefd8a56986b1ba284b10db10ae2be2be6405411c6d",
+    "titleId": "XENOXTST1",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "yamagi-quake2",
    "name": "Yamagi Quake II",
    "author": "stingziz0u",
@@ -4927,6 +7262,45 @@
    }
   },
   {
+   "id": "yo-player-signin",
+   "name": "Yo! Player with sign-in",
+   "author": "vortigauntlet",
+   "version": "1.0.0-signin",
+   "category": "tools",
+   "tagline": "YouTube with your account.",
+   "description": "Yo! Player with account sign-in and your feeds.",
+   "tags": [
+    "video"
+   ],
+   "compat": [
+    "CFW",
+    "HEN"
+   ],
+   "sizeMB": 0.67,
+   "downloads": 26,
+   "updated": "2026-10-19",
+   "accent": "D84336",
+   "featured": false,
+   "requires": [],
+   "changelog": [
+    {
+     "v": "1.0.0-signin",
+     "notes": "YouTube on your PS3, signed in. A fork of openlewa/yo-player-psl1ght, itself a PSL1GHT port of mohasi's Yo! Player. No Sony SDK needed. YouTube sign-in: press Select, enter the code at youtube.com/activate. No keyboard needed…"
+    }
+   ],
+   "media": {
+    "cover": "art/yo-player-signin/cover.jpg?v=15bb1e85",
+    "banner": "art/yo-player-signin/banner.jpg?v=d89ab562",
+    "shots": []
+   },
+   "package": {
+    "url": "https://github.com/vortigauntlet/yo-player-signin/releases/download/v1.0.0-signin/yo-player-signin.gnpdrm.pkg",
+    "sha256": "040a16a18dae3d8ec8b3700443317ea897719f3de1cf237007b2d34198af5cd7",
+    "titleId": "YOPSL0001",
+    "appVer": "01.00"
+   }
+  },
+  {
    "id": "yo-player",
    "name": "Yo! Player",
    "author": "mohasi",
@@ -4943,7 +7317,7 @@
     "HEN"
    ],
    "sizeMB": 0.4,
-   "downloads": 1755,
+   "downloads": 1756,
    "updated": "2026-09-11",
    "accent": "D84336",
    "featured": false,

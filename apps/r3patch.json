@@ -1,0 +1,17 @@
+{
+ "name": "r3patch",
+ "author": "nyirsh",
+ "category": "system",
+ "tagline": "Load modded game files.",
+ "description": "A plugin that loads modded game files. Advanced users only.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "mods"
+ ],
+ "requires": [],
+ "repo": "nyirsh/r3patch",
+ "asset": "r*patch-installer*.pkg"
+}

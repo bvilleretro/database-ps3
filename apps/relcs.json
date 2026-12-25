@@ -1,0 +1,18 @@
+{
+ "name": "reLCS (Liberty City Stories engine)",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "The Liberty City Stories engine on PS3.",
+ "description": "The Liberty City Stories engine on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "action"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/reLCS-PS3",
+ "asset": "res-ps*-alpha*.pkg"
+}

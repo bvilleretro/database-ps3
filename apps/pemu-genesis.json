@@ -1,0 +1,17 @@
+{
+ "name": "pEMU Genesis",
+ "author": "theheroGAC",
+ "category": "retro",
+ "tagline": "Emulator with a clean front end.",
+ "description": "pEMU Genesis for the PS3. Bring your own games.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "theheroGAC/pemu-ps3",
+ "asset": "pgen*.pkg"
+}

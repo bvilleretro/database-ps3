@@ -1,0 +1,17 @@
+{
+ "name": "Xenox of Triad demo",
+ "author": "animekai",
+ "category": "games",
+ "tagline": "Technostyle II demo.",
+ "description": "A game demo for PS3.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "demo"
+ ],
+ "requires": [],
+ "repo": "animekai/xenoxoftriad_technostyleii_demo_ps3",
+ "asset": "XenoxOfTriadDemo_v*_PS**.pkg"
+}

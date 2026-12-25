@@ -1,0 +1,18 @@
+{
+ "name": "Capcom vs. SNK 2 port",
+ "author": "ez2torta",
+ "category": "games",
+ "tagline": "The arcade fighter, natively.",
+ "description": "An unofficial port of the arcade fighter.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "fighting"
+ ],
+ "requires": [],
+ "repo": "ez2torta/cvs2-ps3",
+ "asset": "cvs*_arcade*.pkg"
+}

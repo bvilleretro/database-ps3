@@ -1,0 +1,16 @@
+{
+ "name": "Database Rebuilder",
+ "author": "Red-J",
+ "category": "system",
+ "tagline": "Rebuild the PS3 database.",
+ "description": "Rebuilds the database after a reboot.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [],
+ "requires": [],
+ "url": "https://raw.githubusercontent.com/Red-J/PS3-Database-Rebuilder/7e4d1907678805aa6aff53360ae5a61179654db9/DB_Rebuilder_by_Red-J_Installer.pkg",
+ "version": "1.0",
+ "updated": "2018-01-21"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Jet Fighter demo",
+ "author": "animekai",
+ "category": "games",
+ "tagline": "A jet fighter demo.",
+ "description": "A small jet fighter demo.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "demo"
+ ],
+ "requires": [],
+ "repo": "animekai/Jet-Fighter-PS3-Demo",
+ "asset": "ps3-fighter_0.3_1116_0733.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "CellBandicoot",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "A work in progress platformer port.",
+ "description": "A work in progress platformer port. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "platform"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/CellBandicoot",
+ "asset": "cellbandicoot-**.pkg"
+}

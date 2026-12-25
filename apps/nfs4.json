@@ -1,0 +1,18 @@
+{
+ "name": "NFS High Stakes port",
+ "author": "Buyukcaglar",
+ "category": "games",
+ "tagline": "High Stakes, running natively.",
+ "description": "High Stakes, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "racing"
+ ],
+ "requires": [],
+ "repo": "Buyukcaglar/nfs4",
+ "asset": "NFS*-v*-PS*-NFS*-nodata*.pkg"
+}

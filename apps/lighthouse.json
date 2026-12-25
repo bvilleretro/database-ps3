@@ -1,0 +1,18 @@
+{
+ "name": "Lighthouse (Banjo-Kazooie port)",
+ "author": "theheroGAC",
+ "category": "games",
+ "tagline": "Banjo-Kazooie, running natively.",
+ "description": "Banjo-Kazooie, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "platform"
+ ],
+ "requires": [],
+ "repo": "theheroGAC/Lighthouse-PS3",
+ "asset": "BanjoKazooie-PS**.pkg"
+}

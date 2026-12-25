@@ -1,0 +1,18 @@
+{
+ "name": "Ship of Gadeguion",
+ "author": "Gadega",
+ "category": "games",
+ "tagline": "Ocarina of Time, running natively.",
+ "description": "Ocarina of Time, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "adventure"
+ ],
+ "requires": [],
+ "repo": "Gadega/ship-of-gadeguion",
+ "asset": "Ship.of.Gadeguion.v**.pkg"
+}

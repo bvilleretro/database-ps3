@@ -1,0 +1,17 @@
+{
+ "name": "ManaGunZ Mod",
+ "author": "liquiddisc",
+ "category": "tools",
+ "tagline": "ManaGunZ for big libraries.",
+ "description": "A fork of ManaGunZ for large libraries.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "manager"
+ ],
+ "requires": [],
+ "repo": "liquiddisc/ManaGunZ-Mod",
+ "asset": "ManaGunZ_Mod_build**.pkg"
+}

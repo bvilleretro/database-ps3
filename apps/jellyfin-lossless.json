@@ -1,0 +1,18 @@
+{
+ "name": "JellyFin Lossless",
+ "author": "vortigauntlet",
+ "category": "tools",
+ "tagline": "Jellyfin with lossless audio.",
+ "description": "A Jellyfin client fork with lossless audio.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video",
+  "jellyfin"
+ ],
+ "requires": [],
+ "repo": "vortigauntlet/JellyFin-PS3-LosslessAudio",
+ "asset": "JellyFin-PS**.pkg"
+}

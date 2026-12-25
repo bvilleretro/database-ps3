@@ -1,0 +1,18 @@
+{
+ "name": "Nebulega",
+ "author": "Gadega",
+ "category": "games",
+ "tagline": "Super Mario Galaxy, running natively.",
+ "description": "Super Mario Galaxy, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "platform"
+ ],
+ "requires": [],
+ "repo": "Gadega/Nebulega",
+ "asset": "Nebulega*.pkg"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "pEMU GBA",
+ "author": "theheroGAC",
+ "category": "retro",
+ "tagline": "Emulator with a clean front end.",
+ "description": "pEMU GBA for the PS3. Bring your own games.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "theheroGAC/pemu-ps3",
+ "asset": "pgba.pkg"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "HDD Atlas",
+ "author": "daedra000",
+ "category": "tools",
+ "tagline": "See what is using your drive.",
+ "description": "Scans a drive and sorts everything on it by size.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "storage"
+ ],
+ "requires": [],
+ "repo": "daedra000/hdd-atlas-ps3",
+ "asset": "HDDAtlas-v**.pkg"
+}

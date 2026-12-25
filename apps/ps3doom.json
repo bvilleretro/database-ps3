@@ -1,0 +1,16 @@
+{
+ "name": "PS3Doom",
+ "author": "dirsors",
+ "category": "games",
+ "tagline": "An early PS3 Doom port.",
+ "description": "An early Doom port for the PS3.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [],
+ "requires": [],
+ "url": "https://raw.githubusercontent.com/dirsors/ps3doom/b48cf71b5477d5ad09d86e47189ba5d3235a5084/ps3doom_v004.pkg",
+ "version": "1.0",
+ "updated": "2020-09-01"
+}

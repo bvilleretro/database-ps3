@@ -1,0 +1,18 @@
+{
+ "name": "Need for Speed III port",
+ "author": "Buyukcaglar",
+ "category": "games",
+ "tagline": "Hot Pursuit, running natively.",
+ "description": "Hot Pursuit, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "racing"
+ ],
+ "requires": [],
+ "repo": "Buyukcaglar/NFS3",
+ "asset": "NFS*-v*-PS*-NFS*-nodata*.pkg"
+}

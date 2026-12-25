@@ -1,0 +1,17 @@
+{
+ "name": "Mapper PS3",
+ "author": "animekai",
+ "category": "tools",
+ "tagline": "Map your controller buttons.",
+ "description": "A simple button mapping helper.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "controller"
+ ],
+ "requires": [],
+ "repo": "animekai/Mapper-PS3",
+ "asset": "MapperPS**.pkg"
+}

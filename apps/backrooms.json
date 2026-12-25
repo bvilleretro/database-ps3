@@ -1,0 +1,19 @@
+{
+ "name": "Backrooms: Fluorescent",
+ "author": "daedra000",
+ "category": "games",
+ "tagline": "First-person horror in endless offices.",
+ "description": "Find the way out of each level and learn the rule that beats whatever hunts you.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "horror",
+  "original"
+ ],
+ "requires": [],
+ "url": "https://dl.ps3.world/homebrewgames/backrooms-fluorescent-v1.00.pkg",
+ "version": "1.00",
+ "updated": "2026-11-27"
+}

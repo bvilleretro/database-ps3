@@ -1,0 +1,18 @@
+{
+ "name": "NFS Hot Pursuit 2 port",
+ "author": "Buyukcaglar",
+ "category": "games",
+ "tagline": "Hot Pursuit 2, running natively.",
+ "description": "Hot Pursuit 2, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "racing"
+ ],
+ "requires": [],
+ "repo": "Buyukcaglar/nfshp",
+ "asset": "NFSHP*-v*-PS**.pkg"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "PS3ME",
+ "author": "trashy12-boop",
+ "category": "retro",
+ "tagline": "A PS3ME release.",
+ "description": "See the project page for what it runs.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "trashy12-boop/PS3ME",
+ "asset": "PS*ME_*_XMB_Heartbeat*.pkg"
+}

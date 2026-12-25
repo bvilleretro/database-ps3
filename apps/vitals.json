@@ -1,0 +1,16 @@
+{
+ "name": "Vitals",
+ "author": "vitals",
+ "category": "tools",
+ "tagline": "Modern TLS and URL redirection.",
+ "description": "Modern TLS and URL redirection for the PS3.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [],
+ "requires": [],
+ "url": "https://gitlab.com/api/v4/projects/87930309/packages/generic/vitals/2.6/ps3-vitals-app.pkg",
+ "version": "2.6",
+ "updated": "2026-12-01"
+}

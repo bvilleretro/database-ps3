@@ -1,0 +1,18 @@
+{
+ "name": "Doom 64 port",
+ "author": "stingziz0u",
+ "category": "games",
+ "tagline": "Doom 64, running natively.",
+ "description": "Doom 64, running natively. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "shooter"
+ ],
+ "requires": [],
+ "repo": "stingziz0u/doom64-ps3",
+ "asset": "doom*-ps**.pkg"
+}

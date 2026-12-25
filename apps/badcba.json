@@ -1,0 +1,17 @@
+{
+ "name": "BadCBA",
+ "author": "SlabyLol",
+ "category": "tools",
+ "tagline": "Make custom boot sounds.",
+ "description": "Turns your MP3 files into custom boot audio.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "audio"
+ ],
+ "requires": [],
+ "repo": "SlabyLol/BadCBA",
+ "asset": "BadCBA*.pkg"
+}

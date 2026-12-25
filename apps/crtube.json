@@ -1,0 +1,17 @@
+{
+ "name": "CRTube",
+ "author": "patnog",
+ "category": "tools",
+ "tagline": "A snappy YouTube player.",
+ "description": "A YouTube player for the PS3 with customisation and automatic aspect ratio.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video"
+ ],
+ "requires": [],
+ "repo": "patnog/crtube",
+ "asset": "crtube*.pkg"
+}

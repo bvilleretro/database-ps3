@@ -1,0 +1,17 @@
+{
+ "name": "Controller Tester",
+ "author": "richard1222",
+ "category": "tools",
+ "tagline": "Check buttons, sticks and triggers.",
+ "description": "Live view of buttons, sticks, deadzones and triggers.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "controller"
+ ],
+ "requires": [],
+ "repo": "richard1222/ControllerTester",
+ "asset": "ControllerTester-v**.pkg"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "DevilutionX",
+ "author": "kadorna1",
+ "category": "games",
+ "tagline": "The Diablo engine, rebuilt.",
+ "description": "The Diablo engine, rebuilt. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "rpg"
+ ],
+ "requires": [],
+ "repo": "kadorna1/DevilutionX-ps3",
+ "asset": "devilutionx-ps*-gnpdrm*.pkg"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Movian HEVC",
+ "author": "fendimaharsi0-sketch",
+ "category": "tools",
+ "tagline": "Experimental H.265 playback.",
+ "description": "An experimental Movian build that plays HEVC video.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video"
+ ],
+ "requires": [],
+ "repo": "fendimaharsi0-sketch/HEVC-PS3",
+ "asset": "movian-hevc-*-ccc*dd**.pkg"
+}

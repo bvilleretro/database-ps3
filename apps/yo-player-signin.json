@@ -1,0 +1,17 @@
+{
+ "name": "Yo! Player with sign-in",
+ "author": "vortigauntlet",
+ "category": "tools",
+ "tagline": "YouTube with your account.",
+ "description": "Yo! Player with account sign-in and your feeds.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "video"
+ ],
+ "requires": [],
+ "repo": "vortigauntlet/yo-player-signin",
+ "asset": "yo-player-signin.gnpdrm*.pkg"
+}

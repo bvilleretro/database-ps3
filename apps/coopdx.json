@@ -1,0 +1,18 @@
+{
+ "name": "CoopDX",
+ "author": "jpolo1224",
+ "category": "games",
+ "tagline": "Super Mario 64 with co-op.",
+ "description": "Super Mario 64 with co-op. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "platform"
+ ],
+ "requires": [],
+ "repo": "jpolo1224/coopdx-ps3",
+ "asset": "coopdx*.pkg"
+}

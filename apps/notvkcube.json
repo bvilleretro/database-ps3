@@ -1,0 +1,17 @@
+{
+ "name": "NotVKCube",
+ "author": "Cruslan",
+ "category": "games",
+ "tagline": "A spinning cube graphics test.",
+ "description": "A small GPU graphics test.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "demo"
+ ],
+ "requires": [],
+ "repo": "Cruslan/PS3-NotVKCube",
+ "asset": "notvkcube_**.pkg"
+}

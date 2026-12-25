@@ -1,0 +1,17 @@
+{
+ "name": "Xbox on PS3 (experimental)",
+ "author": "animekai",
+ "category": "retro",
+ "tagline": "An early Xbox emulation experiment.",
+ "description": "Very early experiment. Expect it not to run games.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "emulator"
+ ],
+ "requires": [],
+ "repo": "animekai/XBOX-PS3",
+ "asset": "XboxPS*_v**.pkg"
+}

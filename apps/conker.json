@@ -1,0 +1,18 @@
+{
+ "name": "Conker port",
+ "author": "MattyKen619",
+ "category": "games",
+ "tagline": "Conker's Bad Fur Day on PS3.",
+ "description": "Conker's Bad Fur Day on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
+ "compat": [
+  "CFW",
+  "HEN"
+ ],
+ "tags": [
+  "port",
+  "platform"
+ ],
+ "requires": [],
+ "repo": "MattyKen619/Conker-PS3-Port",
+ "asset": "ConkersBadFurDay_PS**.pkg"
+}
