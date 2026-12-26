@@ -59,7 +59,7 @@
     "HEN"
    ],
    "sizeMB": 5.74,
-   "downloads": 173,
+   "downloads": 175,
    "updated": "2026-12-25",
    "accent": "D83E36",
    "featured": false,
@@ -179,7 +179,7 @@
     "HEN"
    ],
    "sizeMB": 4.15,
-   "downloads": 174,
+   "downloads": 175,
    "updated": "2020-05-16",
    "accent": "D836D8",
    "featured": false,
@@ -221,7 +221,7 @@
     "HEN"
    ],
    "sizeMB": 6.28,
-   "downloads": 2350429,
+   "downloads": 2350459,
    "updated": "2026-12-25",
    "accent": "36D8A1",
    "featured": true,
@@ -261,7 +261,7 @@
     "HEN"
    ],
    "sizeMB": 6.88,
-   "downloads": 347277,
+   "downloads": 347278,
    "updated": "2025-02-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -300,7 +300,7 @@
     "HEN"
    ],
    "sizeMB": 0.89,
-   "downloads": 58,
+   "downloads": 59,
    "updated": "2026-11-03",
    "accent": "7254E0",
    "featured": false,
@@ -379,7 +379,7 @@
     "HEN"
    ],
    "sizeMB": 1.65,
-   "downloads": 6,
+   "downloads": 7,
    "updated": "2026-10-03",
    "accent": "36D2D8",
    "featured": false,
@@ -418,7 +418,7 @@
     "HEN"
    ],
    "sizeMB": 3.85,
-   "downloads": 358,
+   "downloads": 360,
    "updated": "2020-11-15",
    "accent": "D86E36",
    "featured": false,
@@ -498,7 +498,7 @@
     "HEN"
    ],
    "sizeMB": 13.45,
-   "downloads": 836,
+   "downloads": 837,
    "updated": "2026-12-09",
    "accent": "FF8361",
    "featured": false,
@@ -538,7 +538,7 @@
     "HEN"
    ],
    "sizeMB": 0.16,
-   "downloads": 68,
+   "downloads": 69,
    "updated": "2026-09-13",
    "accent": "B0D88F",
    "featured": false,
@@ -618,7 +618,7 @@
     "HEN"
    ],
    "sizeMB": 0.68,
-   "downloads": 334,
+   "downloads": 335,
    "updated": "2026-12-16",
    "accent": "D83638",
    "featured": false,
@@ -697,7 +697,7 @@
     "HEN"
    ],
    "sizeMB": 0.28,
-   "downloads": 20,
+   "downloads": 21,
    "updated": "2026-12-24",
    "accent": "3636D8",
    "featured": false,
@@ -736,7 +736,7 @@
     "HEN"
    ],
    "sizeMB": 2.05,
-   "downloads": 15,
+   "downloads": 16,
    "updated": "2026-12-26",
    "accent": "586ED8",
    "featured": false,
@@ -776,7 +776,7 @@
     "CFW"
    ],
    "sizeMB": 1.02,
-   "downloads": 211,
+   "downloads": 212,
    "updated": "2026-11-17",
    "accent": "7B9CD8",
    "featured": false,
@@ -816,7 +816,7 @@
     "HEN"
    ],
    "sizeMB": 2.27,
-   "downloads": 137,
+   "downloads": 138,
    "updated": "2022-06-30",
    "accent": "4E6FD8",
    "featured": false,
@@ -895,7 +895,7 @@
     "HEN"
    ],
    "sizeMB": 6.44,
-   "downloads": 744,
+   "downloads": 745,
    "updated": "2026-11-27",
    "accent": "FFFF69",
    "featured": false,
@@ -1013,7 +1013,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 120,
+   "downloads": 121,
    "updated": "2026-10-31",
    "accent": "3983D8",
    "featured": false,
@@ -1053,7 +1053,7 @@
     "HEN"
    ],
    "sizeMB": 3.93,
-   "downloads": 9,
+   "downloads": 10,
    "updated": "2026-12-07",
    "accent": "5173D8",
    "featured": false,
@@ -1093,7 +1093,7 @@
     "HEN"
    ],
    "sizeMB": 5.72,
-   "downloads": 476,
+   "downloads": 477,
    "updated": "2026-11-26",
    "accent": "D89045",
    "featured": true,
@@ -1120,7 +1120,7 @@
    "id": "crossflow",
    "name": "Crossflow",
    "author": "BvilleRetro",
-   "version": "1.97",
+   "version": "1.99",
    "category": "tools",
    "tagline": "The store itself. Keep it up to date from here.",
    "description": "The Crossflow store. When a newer version is out, choose Update, then install it from Package Manager.",
@@ -1131,7 +1131,7 @@
     "CFW",
     "HEN"
    ],
-   "sizeMB": 8.98,
+   "sizeMB": 9.02,
    "downloads": 33,
    "updated": "2026-12-26",
    "accent": "3665D8",
@@ -1139,8 +1139,8 @@
    "requires": [],
    "changelog": [
     {
-     "v": "1.97",
-     "notes": "Crossflow is a homebrew store for the PlayStation 3, made by BvilleRetro. Browse, search and download homebrew on the console, with an interface built to feel… Color themes: open the Themes tab and press Color. There are eleven…"
+     "v": "1.99",
+     "notes": "Crossflow is a homebrew store for the PlayStation 3, made by BvilleRetro. Browse, search and download homebrew on the console, with an interface built to feel… Update from inside Crossflow: the first banner on Home shows whether…"
     }
    ],
    "media": {
@@ -1149,10 +1149,10 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/bvilleretro/database-ps3/releases/download/v1.97/Crossflow-1.97-AIO.pkg",
-    "sha256": "d45469e09c0c03e7e4caf1ddd1230e4ff4261967d1dabb0705a64fef77bd704c",
+    "url": "https://github.com/bvilleretro/database-ps3/releases/download/v1.99/Crossflow-1.99-AIO.pkg",
+    "sha256": "f1f793213b63786c6d8de590879c0ad36c9fa2594a43c708c0f84733717ae82b",
     "titleId": "XTDE00001",
-    "appVer": "01.97"
+    "appVer": "01.99"
    }
   },
   {
@@ -1171,7 +1171,7 @@
     "CFW"
    ],
    "sizeMB": 0.36,
-   "downloads": 620,
+   "downloads": 621,
    "updated": "2026-11-21",
    "accent": "5376D8",
    "featured": false,
@@ -1210,7 +1210,7 @@
     "HEN"
    ],
    "sizeMB": 1.53,
-   "downloads": 1626,
+   "downloads": 1627,
    "updated": "2026-11-21",
    "accent": "D8363F",
    "featured": false,
@@ -1407,7 +1407,7 @@
     "HEN"
    ],
    "sizeMB": 0.49,
-   "downloads": 357,
+   "downloads": 358,
    "updated": "2026-09-24",
    "accent": "D85336",
    "featured": false,
@@ -1447,7 +1447,7 @@
     "HEN"
    ],
    "sizeMB": 0.68,
-   "downloads": 90,
+   "downloads": 91,
    "updated": "2026-07-02",
    "accent": "D84936",
    "featured": false,
@@ -1486,7 +1486,7 @@
     "HEN"
    ],
    "sizeMB": 19.24,
-   "downloads": 269,
+   "downloads": 270,
    "updated": "2026-11-25",
    "accent": "4CB9D8",
    "featured": false,
@@ -1526,7 +1526,7 @@
     "HEN"
    ],
    "sizeMB": 0.16,
-   "downloads": 15,
+   "downloads": 16,
    "updated": "2026-12-21",
    "accent": "97D8AF",
    "featured": false,
@@ -1566,7 +1566,7 @@
     "HEN"
    ],
    "sizeMB": 11.42,
-   "downloads": 44,
+   "downloads": 45,
    "updated": "2026-11-28",
    "accent": "3665D8",
    "featured": false,
@@ -1646,7 +1646,7 @@
     "HEN"
    ],
    "sizeMB": 2.36,
-   "downloads": 169,
+   "downloads": 170,
    "updated": "2026-12-06",
    "accent": "3636D8",
    "featured": false,
@@ -1686,7 +1686,7 @@
     "HEN"
    ],
    "sizeMB": 4.07,
-   "downloads": 191,
+   "downloads": 192,
    "updated": "2026-11-29",
    "accent": "3A8BE8",
    "featured": false,
@@ -1766,7 +1766,7 @@
     "HEN"
    ],
    "sizeMB": 42.71,
-   "downloads": 217,
+   "downloads": 218,
    "updated": "2026-10-17",
    "accent": "FF8C3F",
    "featured": false,
@@ -1809,7 +1809,7 @@
     "HEN"
    ],
    "sizeMB": 25.61,
-   "downloads": 5330,
+   "downloads": 5331,
    "updated": "2026-12-23",
    "accent": "5CA4D8",
    "featured": false,
@@ -1889,7 +1889,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 172,
+   "downloads": 173,
    "updated": "2026-08-04",
    "accent": "D84636",
    "featured": false,
@@ -1970,7 +1970,7 @@
     "HEN"
    ],
    "sizeMB": 6.58,
-   "downloads": 39,
+   "downloads": 40,
    "updated": "2026-12-16",
    "accent": "FD843F",
    "featured": false,
@@ -2009,7 +2009,7 @@
     "HEN"
    ],
    "sizeMB": 0.8,
-   "downloads": 2974,
+   "downloads": 2975,
    "updated": "2026-09-11",
    "accent": "427EE3",
    "featured": false,
@@ -2049,7 +2049,7 @@
     "HEN"
    ],
    "sizeMB": 4.1,
-   "downloads": 445,
+   "downloads": 446,
    "updated": "2026-11-21",
    "accent": "7936D8",
    "featured": false,
@@ -2089,7 +2089,7 @@
     "HEN"
    ],
    "sizeMB": 0.97,
-   "downloads": 10,
+   "downloads": 11,
    "updated": "2026-11-13",
    "accent": "3FFE95",
    "featured": false,
@@ -2168,7 +2168,7 @@
     "HEN"
    ],
    "sizeMB": 2.91,
-   "downloads": 1314,
+   "downloads": 1315,
    "updated": "2026-11-19",
    "accent": "366BD8",
    "featured": false,
@@ -2208,7 +2208,7 @@
     "HEN"
    ],
    "sizeMB": 8.31,
-   "downloads": 60,
+   "downloads": 61,
    "updated": "2026-11-10",
    "accent": "6FA8FF",
    "featured": false,
@@ -2247,7 +2247,7 @@
     "HEN"
    ],
    "sizeMB": 0.42,
-   "downloads": 40421,
+   "downloads": 40422,
    "updated": "2021-02-06",
    "accent": "6FA8FF",
    "featured": false,
@@ -2327,7 +2327,7 @@
     "HEN"
    ],
    "sizeMB": 5.03,
-   "downloads": 6036,
+   "downloads": 6038,
    "updated": "2026-10-13",
    "accent": "61E138",
    "featured": false,
@@ -2367,7 +2367,7 @@
     "HEN"
    ],
    "sizeMB": 28.95,
-   "downloads": 17,
+   "downloads": 18,
    "updated": "2026-11-04",
    "accent": "D8A461",
    "featured": false,
@@ -2407,7 +2407,7 @@
     "HEN"
    ],
    "sizeMB": 5.11,
-   "downloads": 4099,
+   "downloads": 4100,
    "updated": "2026-11-15",
    "accent": "D8D18C",
    "featured": false,
@@ -2446,7 +2446,7 @@
     "HEN"
    ],
    "sizeMB": 12.9,
-   "downloads": 102,
+   "downloads": 103,
    "updated": "2026-11-26",
    "accent": "5376D8",
    "featured": false,
@@ -2486,7 +2486,7 @@
     "HEN"
    ],
    "sizeMB": 0.83,
-   "downloads": 135,
+   "downloads": 136,
    "updated": "2026-10-28",
    "accent": "D83F50",
    "featured": false,
@@ -2566,7 +2566,7 @@
     "CFW"
    ],
    "sizeMB": 1.46,
-   "downloads": 332,
+   "downloads": 333,
    "updated": "2026-12-07",
    "accent": "36D877",
    "featured": false,
@@ -2609,7 +2609,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 534,
+   "downloads": 535,
    "updated": "2026-12-23",
    "accent": "D84F44",
    "featured": false,
@@ -2649,7 +2649,7 @@
     "HEN"
    ],
    "sizeMB": 1.72,
-   "downloads": 311,
+   "downloads": 312,
    "updated": "2026-11-19",
    "accent": "D83B36",
    "featured": false,
@@ -2691,7 +2691,7 @@
     "HEN"
    ],
    "sizeMB": 24.35,
-   "downloads": 641121,
+   "downloads": 641148,
    "updated": "2024-02-27",
    "accent": "3693D8",
    "featured": false,
@@ -2770,7 +2770,7 @@
     "CFW"
    ],
    "sizeMB": 5.32,
-   "downloads": 913,
+   "downloads": 914,
    "updated": "2026-12-17",
    "accent": "50A4D8",
    "featured": true,
@@ -2849,7 +2849,7 @@
     "HEN"
    ],
    "sizeMB": 1.88,
-   "downloads": 48,
+   "downloads": 49,
    "updated": "2026-11-16",
    "accent": "3DB5F7",
    "featured": false,
@@ -2888,7 +2888,7 @@
     "HEN"
    ],
    "sizeMB": 2.77,
-   "downloads": 7445,
+   "downloads": 7446,
    "updated": "2020-05-24",
    "accent": "FFCF3F",
    "featured": false,
@@ -2968,7 +2968,7 @@
     "HEN"
    ],
    "sizeMB": 14.76,
-   "downloads": 110,
+   "downloads": 112,
    "updated": "2025-11-27",
    "accent": "D88736",
    "featured": false,
@@ -3008,7 +3008,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 7188,
+   "downloads": 7189,
    "updated": "2026-01-04",
    "accent": "FF583F",
    "featured": false,
@@ -3088,7 +3088,7 @@
     "HEN"
    ],
    "sizeMB": 5.3,
-   "downloads": 14,
+   "downloads": 15,
    "updated": "2026-12-11",
    "accent": "D89D9A",
    "featured": false,
@@ -3127,7 +3127,7 @@
     "HEN"
    ],
    "sizeMB": 11.85,
-   "downloads": 288043,
+   "downloads": 288067,
    "updated": "2022-01-02",
    "accent": "4184D8",
    "featured": false,
@@ -3208,7 +3208,7 @@
     "HEN"
    ],
    "sizeMB": 16.96,
-   "downloads": 275446,
+   "downloads": 275447,
    "updated": "2022-01-02",
    "accent": "EE813B",
    "featured": false,
@@ -3287,7 +3287,7 @@
     "HEN"
    ],
    "sizeMB": 3.68,
-   "downloads": 3344,
+   "downloads": 3346,
    "updated": "2026-11-07",
    "accent": "E53F39",
    "featured": false,
@@ -3327,7 +3327,7 @@
     "HEN"
    ],
    "sizeMB": 0.7,
-   "downloads": 1818,
+   "downloads": 1819,
    "updated": "2026-11-16",
    "accent": "DE4237",
    "featured": false,
@@ -3407,7 +3407,7 @@
     "HEN"
    ],
    "sizeMB": 1.01,
-   "downloads": 10,
+   "downloads": 11,
    "updated": "2026-12-14",
    "accent": "5173D8",
    "featured": false,
@@ -3447,7 +3447,7 @@
     "HEN"
    ],
    "sizeMB": 1.48,
-   "downloads": 131,
+   "downloads": 132,
    "updated": "2026-10-20",
    "accent": "D84782",
    "featured": false,
@@ -3568,7 +3568,7 @@
     "HEN"
    ],
    "sizeMB": 5.4,
-   "downloads": 137,
+   "downloads": 138,
    "updated": "2026-11-01",
    "accent": "3690D8",
    "featured": false,
@@ -3651,7 +3651,7 @@
     "HEN"
    ],
    "sizeMB": 4.31,
-   "downloads": 322,
+   "downloads": 323,
    "updated": "2026-12-06",
    "accent": "D83D36",
    "featured": false,
@@ -3691,7 +3691,7 @@
     "HEN"
    ],
    "sizeMB": 9.41,
-   "downloads": 849,
+   "downloads": 850,
    "updated": "2026-11-28",
    "accent": "438CD8",
    "featured": false,
@@ -3731,7 +3731,7 @@
     "HEN"
    ],
    "sizeMB": 32.19,
-   "downloads": 40,
+   "downloads": 41,
    "updated": "2026-11-29",
    "accent": "D83664",
    "featured": false,
@@ -3771,7 +3771,7 @@
     "HEN"
    ],
    "sizeMB": 3.74,
-   "downloads": 715,
+   "downloads": 716,
    "updated": "2026-12-25",
    "accent": "E0BC58",
    "featured": false,
@@ -3811,7 +3811,7 @@
     "HEN"
    ],
    "sizeMB": 4.32,
-   "downloads": 171,
+   "downloads": 172,
    "updated": "2026-12-25",
    "accent": "D83C36",
    "featured": false,
@@ -3851,7 +3851,7 @@
     "HEN"
    ],
    "sizeMB": 2.92,
-   "downloads": 66,
+   "downloads": 67,
    "updated": "2026-12-20",
    "accent": "8DBAD8",
    "featured": false,
@@ -3891,7 +3891,7 @@
     "HEN"
    ],
    "sizeMB": 4.92,
-   "downloads": 127,
+   "downloads": 128,
    "updated": "2026-12-25",
    "accent": "D8AB61",
    "featured": false,
@@ -3931,7 +3931,7 @@
     "HEN"
    ],
    "sizeMB": 2.99,
-   "downloads": 686,
+   "downloads": 687,
    "updated": "2026-12-15",
    "accent": "D84536",
    "featured": false,
@@ -3971,7 +3971,7 @@
     "HEN"
    ],
    "sizeMB": 3.47,
-   "downloads": 4327,
+   "downloads": 4328,
    "updated": "2026-11-01",
    "accent": "D86136",
    "featured": false,
@@ -4010,7 +4010,7 @@
     "HEN"
    ],
    "sizeMB": 0.1,
-   "downloads": 19,
+   "downloads": 20,
    "updated": "2026-07-31",
    "accent": "FFFF69",
    "featured": false,
@@ -4050,7 +4050,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 199,
+   "downloads": 200,
    "updated": "2026-11-05",
    "accent": "D89470",
    "featured": false,
@@ -4090,7 +4090,7 @@
     "HEN"
    ],
    "sizeMB": 6.48,
-   "downloads": 734,
+   "downloads": 742,
    "updated": "2026-12-25",
    "accent": "D84136",
    "featured": false,
@@ -4171,7 +4171,7 @@
     "HEN"
    ],
    "sizeMB": 3.4,
-   "downloads": 69,
+   "downloads": 70,
    "updated": "2026-12-03",
    "accent": "D8AA74",
    "featured": false,
@@ -4210,7 +4210,7 @@
     "HEN"
    ],
    "sizeMB": 7.79,
-   "downloads": 91,
+   "downloads": 92,
    "updated": "2026-11-05",
    "accent": "A0BAD8",
    "featured": false,
@@ -4249,7 +4249,7 @@
     "HEN"
    ],
    "sizeMB": 3.71,
-   "downloads": 55,
+   "downloads": 56,
    "updated": "2026-10-17",
    "accent": "6C6CD8",
    "featured": false,
@@ -4289,7 +4289,7 @@
     "HEN"
    ],
    "sizeMB": 0.65,
-   "downloads": 237,
+   "downloads": 238,
    "updated": "2026-12-21",
    "accent": "ED8B40",
    "featured": false,
@@ -4329,7 +4329,7 @@
     "HEN"
    ],
    "sizeMB": 5.74,
-   "downloads": 411,
+   "downloads": 412,
    "updated": "2026-11-15",
    "accent": "6CA7D8",
    "featured": false,
@@ -4370,7 +4370,7 @@
     "HEN"
    ],
    "sizeMB": 6.75,
-   "downloads": 56,
+   "downloads": 57,
    "updated": "2026-11-26",
    "accent": "79A2D8",
    "featured": false,
@@ -4606,7 +4606,7 @@
     "HEN"
    ],
    "sizeMB": 0.13,
-   "downloads": 10,
+   "downloads": 11,
    "updated": "2026-12-14",
    "accent": "87D8A6",
    "featured": false,
@@ -4685,7 +4685,7 @@
     "HEN"
    ],
    "sizeMB": 1.96,
-   "downloads": 355,
+   "downloads": 356,
    "updated": "2026-11-02",
    "accent": "FFFF69",
    "featured": false,
@@ -4725,7 +4725,7 @@
     "HEN"
    ],
    "sizeMB": 6.37,
-   "downloads": 2489,
+   "downloads": 2492,
    "updated": "2026-12-23",
    "accent": "94ADD8",
    "featured": false,
@@ -4765,7 +4765,7 @@
     "HEN"
    ],
    "sizeMB": 0.32,
-   "downloads": 324,
+   "downloads": 325,
    "updated": "2026-12-06",
    "accent": "CAF849",
    "featured": false,
@@ -4806,7 +4806,7 @@
     "HEN"
    ],
    "sizeMB": 1.37,
-   "downloads": 803,
+   "downloads": 804,
    "updated": "2026-12-06",
    "accent": "D83636",
    "featured": false,
@@ -4886,7 +4886,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 163,
+   "downloads": 164,
    "updated": "2026-11-23",
    "accent": "DEC637",
    "featured": false,
@@ -4925,7 +4925,7 @@
     "CFW"
    ],
    "sizeMB": 3.73,
-   "downloads": 157,
+   "downloads": 158,
    "updated": "2026-11-08",
    "accent": "85A0D8",
    "featured": false,
@@ -4964,7 +4964,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 3801,
+   "downloads": 3802,
    "updated": "2026-10-29",
    "accent": "47D88E",
    "featured": false,
@@ -5042,7 +5042,7 @@
     "HEN"
    ],
    "sizeMB": 3.18,
-   "downloads": 390,
+   "downloads": 391,
    "updated": "2026-11-03",
    "accent": "6959D8",
    "featured": false,
@@ -5082,7 +5082,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 763,
+   "downloads": 764,
    "updated": "2020-08-03",
    "accent": "7CB5F6",
    "featured": false,
@@ -5161,7 +5161,7 @@
     "HEN"
    ],
    "sizeMB": 7.92,
-   "downloads": 753,
+   "downloads": 754,
    "updated": "2026-12-10",
    "accent": "3863E2",
    "featured": false,
@@ -5202,7 +5202,7 @@
     "HEN"
    ],
    "sizeMB": 0.6,
-   "downloads": 8,
+   "downloads": 9,
    "updated": "2026-12-07",
    "accent": "5B68D8",
    "featured": false,
@@ -5242,7 +5242,7 @@
     "HEN"
    ],
    "sizeMB": 0.97,
-   "downloads": 81,
+   "downloads": 82,
    "updated": "2026-11-09",
    "accent": "6FA8FF",
    "featured": false,
@@ -5321,7 +5321,7 @@
     "HEN"
    ],
    "sizeMB": 3.04,
-   "downloads": 115,
+   "downloads": 116,
    "updated": "2026-11-15",
    "accent": "3663D8",
    "featured": false,
@@ -5403,7 +5403,7 @@
     "HEN"
    ],
    "sizeMB": 7.63,
-   "downloads": 108,
+   "downloads": 109,
    "updated": "2026-11-08",
    "accent": "567ED8",
    "featured": false,
@@ -5444,7 +5444,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 3689,
+   "downloads": 3691,
    "updated": "2026-12-18",
    "accent": "D8585F",
    "featured": false,
@@ -5483,7 +5483,7 @@
     "HEN"
    ],
    "sizeMB": 0.14,
-   "downloads": 7,
+   "downloads": 8,
    "updated": "2026-11-30",
    "accent": "5583D8",
    "featured": false,
@@ -5523,7 +5523,7 @@
     "HEN"
    ],
    "sizeMB": 0.71,
-   "downloads": 28,
+   "downloads": 29,
    "updated": "2026-12-15",
    "accent": "5283D8",
    "featured": false,
@@ -5563,7 +5563,7 @@
     "HEN"
    ],
    "sizeMB": 3.03,
-   "downloads": 1466,
+   "downloads": 1467,
    "updated": "2026-11-30",
    "accent": "D83637",
    "featured": false,
@@ -5684,7 +5684,7 @@
     "HEN"
    ],
    "sizeMB": 3.77,
-   "downloads": 1378,
+   "downloads": 1379,
    "updated": "2026-12-17",
    "accent": "D83637",
    "featured": false,
@@ -5764,7 +5764,7 @@
     "HEN"
    ],
    "sizeMB": 3.99,
-   "downloads": 63,
+   "downloads": 64,
    "updated": "2026-11-02",
    "accent": "6DA1D8",
    "featured": false,
@@ -5804,7 +5804,7 @@
     "HEN"
    ],
    "sizeMB": 10.46,
-   "downloads": 73,
+   "downloads": 74,
    "updated": "2026-12-23",
    "accent": "5376D8",
    "featured": false,
@@ -5844,7 +5844,7 @@
     "HEN"
    ],
    "sizeMB": 3.3,
-   "downloads": 2096,
+   "downloads": 2097,
    "updated": "2026-11-30",
    "accent": "5DC1D8",
    "featured": false,
@@ -5884,7 +5884,7 @@
     "HEN"
    ],
    "sizeMB": 31.75,
-   "downloads": 94,
+   "downloads": 95,
    "updated": "2026-10-26",
    "accent": "D86A36",
    "featured": false,
@@ -6003,7 +6003,7 @@
     "HEN"
    ],
    "sizeMB": 3.95,
-   "downloads": 6464,
+   "downloads": 6467,
    "updated": "2026-11-02",
    "accent": "D86B38",
    "featured": false,
@@ -6042,7 +6042,7 @@
     "HEN"
    ],
    "sizeMB": 2.76,
-   "downloads": 1260,
+   "downloads": 1261,
    "updated": "2026-11-11",
    "accent": "D86B36",
    "featured": false,
@@ -6081,7 +6081,7 @@
     "CFW"
    ],
    "sizeMB": 0.77,
-   "downloads": 163,
+   "downloads": 164,
    "updated": "2026-04-30",
    "accent": "7B98D8",
    "featured": false,
@@ -6121,7 +6121,7 @@
     "HEN"
    ],
    "sizeMB": 5.56,
-   "downloads": 115,
+   "downloads": 116,
    "updated": "2026-11-09",
    "accent": "6FA8FF",
    "featured": false,
@@ -6200,7 +6200,7 @@
     "HEN"
    ],
    "sizeMB": 1.05,
-   "downloads": 99389,
+   "downloads": 99397,
    "updated": "2020-04-21",
    "accent": "5173D8",
    "featured": false,
@@ -6280,7 +6280,7 @@
     "HEN"
    ],
    "sizeMB": 5.5,
-   "downloads": 3422,
+   "downloads": 3423,
    "updated": "2025-06-23",
    "accent": "FFDF3F",
    "featured": false,
@@ -6360,7 +6360,7 @@
     "HEN"
    ],
    "sizeMB": 3.94,
-   "downloads": 839,
+   "downloads": 840,
    "updated": "2026-10-19",
    "accent": "36D874",
    "featured": false,
@@ -6400,7 +6400,7 @@
     "HEN"
    ],
    "sizeMB": 2.53,
-   "downloads": 101,
+   "downloads": 102,
    "updated": "2026-12-25",
    "accent": "D84236",
    "featured": false,
@@ -6440,7 +6440,7 @@
     "HEN"
    ],
    "sizeMB": 0.9,
-   "downloads": 494,
+   "downloads": 495,
    "updated": "2026-11-27",
    "accent": "FA3F3E",
    "featured": false,
@@ -6480,7 +6480,7 @@
     "HEN"
    ],
    "sizeMB": 2.5,
-   "downloads": 101,
+   "downloads": 102,
    "updated": "2026-11-22",
    "accent": "D88059",
    "featured": false,
@@ -6521,7 +6521,7 @@
     "HEN"
    ],
    "sizeMB": 3.91,
-   "downloads": 105,
+   "downloads": 106,
    "updated": "2026-12-04",
    "accent": "6468D8",
    "featured": false,
@@ -6561,7 +6561,7 @@
     "HEN"
    ],
    "sizeMB": 0.42,
-   "downloads": 302,
+   "downloads": 303,
    "updated": "2026-10-01",
    "accent": "366BD8",
    "featured": false,
@@ -6601,7 +6601,7 @@
     "HEN"
    ],
    "sizeMB": 1.97,
-   "downloads": 2191,
+   "downloads": 2192,
    "updated": "2026-12-16",
    "accent": "D8A436",
    "featured": false,
@@ -6641,7 +6641,7 @@
     "HEN"
    ],
    "sizeMB": 1.78,
-   "downloads": 265,
+   "downloads": 266,
    "updated": "2026-11-22",
    "accent": "804ED8",
    "featured": false,
@@ -6681,7 +6681,7 @@
     "HEN"
    ],
    "sizeMB": 25.17,
-   "downloads": 26,
+   "downloads": 27,
    "updated": "2026-10-29",
    "accent": "D892B8",
    "featured": false,
@@ -6800,7 +6800,7 @@
     "HEN"
    ],
    "sizeMB": 19.85,
-   "downloads": 118,
+   "downloads": 119,
    "updated": "2026-10-28",
    "accent": "5376D8",
    "featured": false,
@@ -6840,7 +6840,7 @@
     "HEN"
    ],
    "sizeMB": 4.48,
-   "downloads": 92,
+   "downloads": 93,
    "updated": "2026-12-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -6880,7 +6880,7 @@
     "HEN"
    ],
    "sizeMB": 9.57,
-   "downloads": 47,
+   "downloads": 48,
    "updated": "2026-11-07",
    "accent": "484BD8",
    "featured": false,
@@ -6957,7 +6957,7 @@
     "HEN"
    ],
    "sizeMB": 0.15,
-   "downloads": 156,
+   "downloads": 157,
    "updated": "2026-08-20",
    "accent": "A991D8",
    "featured": false,
@@ -6999,7 +6999,7 @@
     "HEN"
    ],
    "sizeMB": 14.84,
-   "downloads": 1053003,
+   "downloads": 1053043,
    "updated": "2026-10-10",
    "accent": "4E6FD8",
    "featured": true,
@@ -7040,7 +7040,7 @@
     "HEN"
    ],
    "sizeMB": 1.6,
-   "downloads": 5,
+   "downloads": 6,
    "updated": "2026-11-07",
    "accent": "F4983D",
    "featured": false,
@@ -7120,7 +7120,7 @@
     "HEN"
    ],
    "sizeMB": 9.79,
-   "downloads": 58,
+   "downloads": 59,
    "updated": "2026-10-30",
    "accent": "FFFF69",
    "featured": false,
@@ -7238,7 +7238,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 119,
+   "downloads": 120,
    "updated": "2026-10-13",
    "accent": "9DD891",
    "featured": false,
@@ -7277,7 +7277,7 @@
     "HEN"
    ],
    "sizeMB": 0.56,
-   "downloads": 5,
+   "downloads": 6,
    "updated": "2026-08-20",
    "accent": "D84336",
    "featured": false,
@@ -7396,7 +7396,7 @@
     "HEN"
    ],
    "sizeMB": 7.75,
-   "downloads": 4,
+   "downloads": 5,
    "updated": "2026-12-21",
    "accent": "4AAAD8",
    "featured": false,
