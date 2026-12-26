@@ -12,7 +12,7 @@
    "tag": "v2.5.0",
    "date": "2026-12-25",
    "notes": "### Added\r\n\r\n* LAN Save Sharing (Network Tools): copy saves between Apollo apps on the same network (PS2, PS3, PS4, PSP, Vita and Dreamcast)\r\n  - \"LAN Save Sharing: Start host mode\" shares this system's PS3 saves, and the PS2, PS1 and DC saves in its virtual memory cards, with the other Apollo apps, and shows the host's IP address\r\n  - \"LAN Save Sharing: Connect to a host\" finds the hosts on the network, and lists the host's PS3, PS2, PS1 and DC saves to download, like the Online Database\r\n* Apply cheat codes to saves inside Virtual Memory Cards (PS1 VMC, PS2 VMC, DC VMU)\r\n  - New `Apply Changes` command for VMC saves\r\n  - Hex edit save files directly on the memory card\r\n  - Load `.savepatch` cheats for PS1, PS2 and DC saves\r\n  - DC patches are matched by VMU file name through `dctitleid.txt`, so a single patch can cover a game's slot files and regional names\r\n  - The DC VMS header CRC is updated automatically after a change\r\n* Online Database: Dreamcast saves (`.VMI/VMS`), downloaded to the DC import folder\r\n* Online Database and FTP backups: press `SELECT` to filter the list by platform (All, PS3, PS2, PS1, DC). The filter is remembered.\r\n* Footer help shows the `SELECT` button on save lists\r\n  - `SELECT` selects saves on the Trophies, USB, HDD and Virtual Memory Card lists, and filters the Online Database\r\n* USB Saves source picker, with \"USB Saves Source\" set to `Auto-detect` (the default)\r\n  - When several USB drives (or Fake USB) are found, USB Saves asks which one to open; with one, it opens directly\r\n  - Refresh (`SQUARE`) asks again, and the source in use is shown next to the save count (e.g. `12 Saves (USB 1)`)\r\n* Apollo Patch Engine v3.0.2\r\n  - Python: `int.from_bytes()` and `int.to_bytes()` support the `'big'` byte order, and `from_bytes()` reads values larger than 64 bits\r\n  - Fix MicroPython slices with very large bounds, `int.to_bytes()` with length `0`, and `zlib` running out of memory on large data\r\n  - Files that fail to write (e.g. a full drive) are reported as an error, instead of a success\r\n\r\n### Fixed\r\n\r\n* Crash when listing a PS2 VMC with a save whose `icon.sys` has an invalid title line break (e.g. No One Lives Forever)\r\n* PS2 VMC saves were missing from the list after a save with an unreadable `icon.sys`\r\n* PS2 VMC saves show their list icon instead of the copy icon\r\n* PS2 VMC listing, export and delete no longer hang or report success on a memory card read error\r\n* Crash when a PS2 `.PSU` export failed to write\r\n* Cheat codes meant for another save or region could still be selected and applied\r\n* Crash in the Hex editor when opening an empty file\r\n* Centered text with button icons, such as the footer help, was shifted to the right\r\n* USB Saves showed the old device's saves after changing \"USB Saves Source\" in Settings\r\n* FTP and Online Database URLs are shown on screen without the user name and password\r\n* Graphics glitches when the screen changed (e.g. moving the cursor): textures or text drawn at the wrong place for a frame (tiny3d vertex buffer fix)\r\n\r\n### Misc\r\n\r\n* Add missing translation strings (`Open`, `Filter`, `Apply Changes`, LAN Save Sharing, `Upload all Saves to FTP`, `Copy Save to HDD (Fake USB)`)\r\n",
-   "downloads": 2350731
+   "downloads": 2351998
   }
  },
  "chiaki-ng": {
@@ -28,7 +28,7 @@
    "tag": "v1.0.0-beta4",
    "date": "2026-11-17",
    "notes": "# Chiaki-ng PS3 v1.0.0-beta4\r\n\r\nFirst public release: **PS4 and PS5 Remote Play on a homebrew PS3**, based on\r\n[chiaki-ng](https://github.com/streetpea/chiaki-ng).\r\n\r\n## Download\r\n\r\n`chiaki-ps3.pkg` below. Install it with Package Manager → Install Package Files (CFW with homebrew\r\nsupport required; tested on Rebug + Cobra). Setup, pairing and controls: see the\r\n[README](https://github.com/ThoraldM/chiaki-ng-ps3#readme).\r\n\r\n## What works\r\n\r\n- **PS4 and PS5** streaming at **720p / 60 fps**, H.264 decoded by the PS3's hardware decoder\r\n- XMB-style start menu: finds your consoles on the network, shows if they are ready or in rest mode\r\n- **Wake from rest mode** and **PIN pairing** from the PS3 itself\r\n- Type your PSN account ID on the PS3 (on-screen keyboard): no PC needed to set up\r\n- Add a console by IP address; import your chiaki-ng PC/Mac settings from a USB stick (`ps3/tools/export_keys.py`)\r\n- Resolution (360p / 540p / 720p) and bitrate settings\r\n- **Stats overlay** (SELECT + △): frame rate, decoder delay, audio buffer, bitrate\r\n- Error messages that say what to check\r\n- **Frame pacing** setting: lowest delay / balanced (default) / smoothest. About 98.7% of frames reach the\r\n  screen with \"Balanced\" in testing.\r\n- **Low-latency mode** (on by default): each frame is picked just before the TV refresh\r\n- Stereo audio with an adaptive buffer and clock drift correction, so the delay doesn't build up\r\n- **DualShock 3** with analog L2/R2 (pressure sensors) and **vibration**; SELECT combos for SHARE, PS button\r\n  and touchpad click; hold **SELECT + ○** for 1 s to end the stream\r\n- Retries by itself if a console isn't ready yet (for example right after another stream)\r\n- `chiaki.log` with connection details and stats every 5 s, for bug reports\r\n\r\n## Known limitations\r\n\r\n- 720p H.264 only: no 1080p and no HEVC (PS3 decoder limits)\r\n- Wired network strongly recommended\r\n- Pairing needs your PSN account ID once (see the README for where to find it)\r\n- Not supported: Remote Play over the internet, login passcode, microphone, motion controls, touchpad\r\n  gestures, button remapping\r\n- The PS3's decoder holds each picture for one frame (~17 ms); this is part of the hardware decoder\r\n- Tested on a single PS3 setup (Rebug + Cobra, standard PS4, PS5). Reports from other setups are welcome.\r\n\r\n## Reporting bugs\r\n\r\nOpen an issue and attach `/dev_hdd0/game/CHIAKIPS3/USRDIR/chiaki.log` (it contains no passwords or keys,\r\nbut does contain your local IP addresses and console names).\r\n\r\n## License\r\n\r\nAGPL-3.0, the same as chiaki-ng. The source code for this build is the tagged commit of this repository.\r\nNot affiliated with Sony Interactive Entertainment.",
-   "downloads": 212
+   "downloads": 214
   }
  },
  "ecellwolf": {
@@ -44,7 +44,7 @@
    "tag": "v1.1.1",
    "date": "2026-12-06",
    "notes": "smoother HD packs and a mod that starts by itself\r\n\r\n-fewer hitches with HD packs and other mods with big textures. with the GPU renderer every texture was converted and sent to the RSX the first time it was seen, so a guard turning, firing or dying could freeze the game for a moment. now the level's walls, floors and every frame of its sprites go to the RSX when the level starts (up to half of the texture memory; anything past that loads the old way).\r\n-the launcher's cursor now starts on whatever you played last (game or mod, on its tab), so pressing X plays it again\r\n-autostart = 1 in a mod's mod.txt plays that mod straight away when ECellWolf starts. quitting from the game's menu still goes back to the launcher, where everything else is.\r\n-the README lists the values for data = in mod.txt: wl6, wl1, sod, sd2, sd3, sdm and n3d.",
-   "downloads": 170
+   "downloads": 171
   }
  },
  "eduke32": {
@@ -60,7 +60,7 @@
    "tag": "1.2.1",
    "date": "2026-11-29",
    "notes": "Continuation from previous patch. A texture the level's precache didn't load (a weapon frame, an explosion, a sprite that shows up later) was read from the GRP the first time it was drawn; on a HDD each read is a seek of 10–100 ms, and a few at once froze the game for a third of a second. Now every texture is loaded in order when the level starts (about half a second), so nothing is read from the disk while you play. Level loading is faster too. Thanks for the report and the logs!",
-   "downloads": 192
+   "downloads": 193
   }
  },
  "iortcw": {
@@ -76,7 +76,7 @@
    "tag": "v1.1.1",
    "date": "2026-11-19",
    "notes": "new things:\r\n\r\n-Analog movement: the left stick's speed now follows how far it is pushed. It used to be all or nothing per axis, so walking straight or lining up a jump drifted sideways.\r\n-Stick Dead Zone slider in Controls > Misc (it replaces \"Smooth Mouse\"): 0–50 %, 23 % by default, for both sticks.\r\n-No MULTIPLAYER entry in the main menu (single player only port). CREDITS and QUIT are re-centered.\r\n-Controller reconnection: a DualShock 3 that powers off by itself takes control again when turned back on. Player 1 always has the game.",
-   "downloads": 312
+   "downloads": 313
   }
  },
  "jellyfin-ps3": {
@@ -92,7 +92,7 @@
    "tag": "v3.6.7",
    "date": "2026-12-17",
    "notes": "- **Burn In ASS Subtitles** ([#15](https://github.com/jw-notes/JellyFin-PS3/issues/15)). A new\n  switch in Settings → Subtitles, off by default, has the server draw ASS/SSA subtitles into the\n  video with their own fonts, styling and placed signs, which the PS3 leaves out when it draws them\n  itself. The server re-encodes the video while one is on, so it takes longer to start, and the\n  app's subtitle font, colour, size, position and delay don't apply to it. Videos with ASS tracks\n  skip Direct Play while the switch is on; downloads and files on a drive are unchanged.\n- **Fixed: the old subtitles could stay after changing track.** Going from a track the server burns\n  in to one the PS3 draws left the burned-in words in the picture, and going the other way kept\n  drawing the old lines over the new ones.\n\nUpdate from the console: Settings → System → Software Update, or install `JellyFin-PS3.pkg` below.\n",
-   "downloads": 914
+   "downloads": 919
   }
  },
  "novuss": {
@@ -108,7 +108,7 @@
    "tag": "v1.2",
    "date": "2026-11-05",
    "notes": "### Novuss PS3 v1.2\n\n- **Graphics & Rendering**: Restored high-fidelity anti-aliased software rasterizer with direct RSX hardware double-buffering (authentic birch striker with wood grain, correct red/black puck colors, subpixel font rendering with Latvian diacritics, polished dark menus).\n- **System Stability**: Resolved in-game XMB freeze when pressing the PS button by continuously pumping RSX flip queues during pauses.\n- **Save System**: Integrated native PS3 Savedata Utility (`sysSaveAutoSave2` / `sysSaveAutoLoad2`) with debounced disk I/O (no lag during menu navigation).\n- **Controls**: Added Shot Control setting (`both`, `button`, `stick`) in options; reserved left analog stick strictly for aiming to prevent accidental shots.\n- **Performance**: Multithreaded AI decision planner running on an independent background worker thread; fixed-timestep 120 Hz physics sub-stepping.\n- **Console Polish**: Dedicated in-game pause menu (restart set / exit to menu), boot splash screen, 7-controller hotplug support.\n\nAttached: `NOVUSS.pkg` ready for installation via Package Manager.",
-   "downloads": 200
+   "downloads": 203
   }
  },
  "pce4ps3": {
@@ -124,7 +124,7 @@
    "tag": "1.03",
    "date": "2026-11-15",
    "notes": "- Fixed issues with launching CD-version games\r\n- Added further audio improvements\r\n- Fixed video performance issues",
-   "downloads": 412
+   "downloads": 413
   }
  },
  "ps3-airplay": {
@@ -140,7 +140,7 @@
    "tag": "v1.0.0",
    "date": "2026-11-08",
    "notes": "# AIR PS3 v1.0.0\r\n\r\n**AirPlay audio for your PlayStation 3.**\r\n\r\nAIR PS3 is a standalone AirPlay 1 receiver: select **AirPS3** on your iPhone and play music through your PS3. Your music app stays on the phone. Press **START** on the controller to exit to the XMB.\r\n\r\nThis is our first public release. It's been tested on a PlayStation 3 running **Evilnat 4.93 CFW**, with Cobra 8.5.\r\n\r\n## In this release\r\n\r\n- AirPlay 1 discovery, RAOP connection handling, and encrypted ALAC audio playback.\r\n- Bounded buffering, recovery from missing RTP packets, and asynchronous diagnostics.\r\n- AIR PS3 XMB title and artwork; the receiver appears as **AirPS3**.\r\n- A foreground app with START-button exit.\r\n- A type-1 debug/homebrew PKG, independently checked against its build evidence.\r\n\r\n**Download:** [AIR PS3 v1.0.0 on GitHub](https://github.com/MKWorldWide/ps3-airplay/releases/tag/v1.0.0) · [Installation guide](https://github.com/MKWorldWide/ps3-airplay/blob/main/docs/INSTALLATION.md)\r\n\r\n## Known limitations\r\n\r\nReturning from the PS-button menu may introduce a short audio-service hitch; previous development testing measured approximately 45 ms at its worst. This release does not support AirPlay video, Spotify Connect, background game-audio mixing, or resident plugin playback.\r\n\r\nV1.0.0 is working well on the development console. Detailed previous hardware observations and their limits are retained in the [test matrix](https://github.com/MKWorldWide/ps3-airplay/blob/main/docs/TEST_MATRIX.md); a subjective report is not a substitute for broad compatibility testing. For this, we will need you guys! \r\n\r\n## For builders\r\n\r\nThe published package is app **1.0.0**, SFO **01.00**, Title ID **AIRPLAY02**. Its source, SHA-256 checksum, package inspection results, and third-party notices are available in the release.\r\n\r\nWant to verify or modify the source? Follow [Build from Source](https://github.com/MKWorldWide/ps3-airplay/blob/main/docs/BUILD_FROM_SOURCE.md) for the Linux x86_64 / Lima + PS3DK v0.27.0 / PSL1GHT toolchain, tests, and PKG checks.\r\n\r\nThanks for giving this old console another trick.\r\n",
-   "downloads": 158
+   "downloads": 159
   }
  },
  "ps3-health": {
@@ -156,7 +156,7 @@
    "tag": "v2.4.0",
    "date": "2026-10-29",
    "notes": "Tested on the author's PS3 Super Slim (HFW 4.93 + PS3HEN 3.6.0, Dahua V800 1 TB SSD). The pkg attached here is the exact file that ran on that console.\n\n**What the app does**\nNine modules behind one home screen, each with a last-result tile: Drive (SMART, self-tests, the wear trend, a speed test), Cooling (temperatures, fan, load and soak tests, a paste estimate), Controller (sticks, buttons, sensors, rumble), Display (output mode, visible area, test patterns, the TV's own data), Audio (left, right, 7.1 walk, a sweep), Network (link, router ping, DNS time), Transfer (USB stick, internet, LAN speed), Memory (XDR, RSX memory, SPU local stores) and Clock (the clock against a time server, its drift, a reset warning, and now the set). A quick check runs the short tests of five modules in one run. Every result goes into one text report; SELECT copies it to a USB stick.\n\n**What changed since 2.3.0**\n- **The Clock module sets the clock.** SQUARE on its screen opens a card with the move (the last reply's offset, to the server's time); CROSS sets it, CIRCLE keeps it. The module asks the server afresh first, moves the clock by that offset with one system call (146, `sys_time_set_current_time`, journaled as `clock_set`), then asks the server once more; the drift starts again from that result. It is the only write the app makes to the system, and it never runs without the card. A refused call shows the system's code; a server that does not answer leaves the clock as it is.\n\n**Notes**\n- Tested on the console: the set moved the clock by +0.004 s and the server then read -0.000 s; the timer check stayed within 10 us. The console's firmware accepts the call from a HEN app.\n- The system's own \"Set Automatically\" corrects the clock only at a PlayStation Network sign-in. A console that never signs in drifts about 1.5 s a day (this one); the Clock module now fixes that in two presses.\n- Install: copy the pkg to `/dev_hdd0/packages/` or a FAT32 stick, then Package Manager with HEN on.\n\nSHA-256 of `PS3-Health-v2.4.0.pkg` is in `SHA256SUMS`.\n",
-   "downloads": 3802
+   "downloads": 3809
   }
  },
  "psx-ripper": {
@@ -188,7 +188,7 @@
    "tag": "v0.0.5",
    "date": "2026-11-11",
    "notes": "**Experimental preview.** SalsaDS is not at full speed in every game yet, and you will see graphics and audio glitches. Tested on a real PS3 with HEN; CFW is untested.\n\n## What's new in v0.0.5\n\n- **Smoother pacing with 3D on the SPEs.** The PS3 now waits for the previous frame's flip after emulating the next one instead of before. In Sonic Rush Adventure, heavy scenes go from a locked 30 to 41-42 frames per second and light scenes stay at 60, on a real PS3.\n- **New experimental package, «SalsaDS RSX».** It draws the 3D on the PS3's GPU (the RSX) with 2x HD by default, and sends every scene that does not fit in the frame, or that the RSX cannot draw exactly like the DS, to the SPEs on its own. It is faster in heavy 3D scenes (Sonic Rush Adventure at about 50-56 frames per second on a real PS3), but it is still being tuned.\n- **Mario Kart DS: no more light lines on the track,** and Pokémon HeartGold's map no longer shows gaps between polygons (the edge rule of full-size polygons was corrected). Checked on a real PS3.\n- **Screens no longer swap for a single frame** in Metroid Prime Hunters (intro and menus) and Sonic Rush Adventure (intro, \"Press START\"): the top/bottom swap is now taken from the frame that was actually delivered. Checked on a real PS3.\n- **Plants vs. Zombies** no longer jumps into stale code after \"Start Adventure\" (JIT code pages were not invalidated on some overlay writes); it now starts and plays on a real PS3.\n- **Pokémon HeartGold:** saving and continuing a game works without the \"communication error\" (a minimal local Wi-Fi setup was missing).\n- **Faster ARM9 I/O paths:** block DMA, direct I/O from the recompiler, cheaper math registers and fewer ARM7 cache flushes.\n\nFiles you can create in `/dev_hdd0/salsads/` to go back to the previous behavior if a game misbehaves: `flip-temprano` (old frame pacing), `r3d-aristas-rc1` (old polygon edge rule), `pantallas-swap-anterior` (old screen swap), `dma-lento` and `es-lenta` (old ARM9 I/O paths), `vram7-vaciar-siempre` (old ARM7 flush). For «SalsaDS RSX»: `3d-spe` (3D on the SPEs) and `3d-rsx-1x` (native resolution instead of 2x HD). The ones from v0.0.4 still work.\n\n## Known issues\n\n- Scenes with a lot of 3D in Metroid Prime Hunters and Super Mario 64 DS can still drop below 60 fps: the limit there is the main DS CPU (ARM9).\n- Saving in Pokémon takes longer than on a real DS (around 15 seconds).\n- «SalsaDS RSX» is experimental: some scenes fall back to the SPEs at native resolution, and edge marking is not drawn on the RSX by default (HeartGold uses the SPEs for those frames).\n\n## How to use\n\n1. Install `salsads-v0.0.5-preview.pkg` (it replaces v0.0.4; it shows up as «SalsaDS» and draws the 3D on the SPEs at native resolution). This is the most tested option.\n2. Optional: also install `salsads-rsx-v0.0.5-preview.pkg` («SalsaDS RSX», experimental: 3D on the RSX with 2x HD). Both can be installed together and share the same folder and saves.\n3. Copy your own decrypted `.nds` dumps, with any name, to `/dev_hdd0/salsads/`.\n4. Open SalsaDS: pick a game with the D-pad or left stick (L1/R1 change page), X opens it, O quits SalsaDS.\n5. In game, hold SELECT + START for one second to return to the game list.\n\nIf something fails, please open an issue with your firmware (HEN or CFW and version), which package you used, and the file `/dev_hdd0/salsads/nucleo.log`.\n\nSHA-256 of `salsads-v0.0.5-preview.pkg`: `030991e19add9726d6fb35159fe92ec0caf768651d182135ae8a0f86f9564440`\n\nSHA-256 of `salsads-rsx-v0.0.5-preview.pkg`: `52cdd6e572ad2e1495475981d45d4d143df0578ed810713ca5d194ffcde369f7`\n\n---\n\n**Resumen en español:** ritmo nuevo con el 3D en los SPE (Sonic Rush Adventure en escenas pesadas pasa de 30 a 41-42 cuadros por segundo); nuevo paquete experimental «SalsaDS RSX» con el 3D en el RSX y HD 2× por omisión (lo que no cabe o no se ve igual va a los SPE; Sonic a 50-56); Mario Kart DS sin líneas claras en la pista y HeartGold sin huecos en el mapa; pantallas que ya no se cruzan un cuadro en Metroid y Sonic; Plants vs. Zombies ya arranca y se juega; HeartGold guarda y continúa sin «error de comunicación»; E/S del ARM9 más rápida. Problemas conocidos: escenas con mucho 3D en Metroid y SM64DS aún bajan de 60 por la CPU (ARM9); guardar en Pokémon tarda ~15 s; «SalsaDS RSX» es experimental.\n",
-   "downloads": 1262
+   "downloads": 1266
   }
  },
  "webman-mod": {
@@ -204,7 +204,7 @@
    "tag": "1.47.50",
    "date": "2026-10-10",
    "notes": "# What's new?\r\n❄️ Added webMAN MOD Fan Control edition by @amaralhdaniel to Addons menu\r\n👾 Added support for RetroRSX by @HunterBowTen & the new PCSX ReARMed core.  Also /roms is supported in /dev_hdd0.\r\n📺 Updated slaunch MOD based on the improvements included in slaunch-480i-crt by @morphiswin\r\n🌡️ PS3 load time for xmb, games and temperature pages improved by @HunterBowTen #1445 / Also suggested cache static files #1446🆕\r\n🥇 Added detection for PS3HEN LV1 (Frameshift implementation by @aomsin2526 & @sagemono)🆕\r\n🐞 Fixed regression setting 0644 permissions to files uploaded to /dev_blind using FTP server (Thanks @Joonie86)\r\n📦 Added 3 new local Addons in wMM Update: one installs ps3-updatelist.txt and 2 for boot_plugins.txt to load wmm lite or full\r\n📚 Added more PS3 homebrews to webMAN MOD Update menu. Added 3 new sub-menus: Managers, Media Players, Tools.\r\n⏳ Added a wait of 15 seconds before apply the in-game fan speed increment in PS3HEN.\r\n⌚ Added support for custom DATE_URL in LANG_xx.TXT. Fixed `zone` parameter in online date.php\r\n👾 Added support for launching N64 roms from wm_proxy with webMAN MOD unloaded\r\n🐞 Fixed the way the in-game increment in the manual fan speed is applied in PS3HEN\r\n🐞 Fixed mounting ROMS in .zip, .rar, 7z format. BTW salsa64 0.2.15v by @kadorna1 now supports these formats.\r\n0️⃣ New \"unload\" option in /setup.ps3 -> Media XMB to mount games using wm_proxy. wMM is unloaded after mapping wm_proxy.\r\n🎮 Added SELECT+START to /pad.html and up to 4 configurable virtual combos\r\n🎮 Added salsa64, PPSSPP PS3, scummVM, NotDC, UAE4ALL2 HD PS3, pSNES, pNES, pGEN, pFBNEO to update menu\r\n~~⭐ Improved FTP server upload/download performance using code by IA~~ (reverted due FTP transfers resulted to be slower)\r\n🎉 N64 support using salsa64 0.2.9 or later: Scan & launch N64 games from XMB. Thanks @ricowp8\r\n📦 Added PKG installer and Virtual PAD buttons to web GUI side menu for PC/mobile.\r\n🩹 Fixed noBD patch not static on 28nm superslims (Thanks @aomsin2526) #1413\r\n⛔ Fixed various network issues on noBT #1328 (Thanks @rbrit32)\r\n🫣 PS3MAPI peek/poke fix for qCFW by @W0lf4llo #1415\r\n📁 Added new Emulators submenu in Update webMAN MOD menu \r\n🛜 Various fixes for /netstatus.ps3 command #1414 (Thanks @rbrit32 for the reports)\r\n🔢 New web command `/fps.ps3` to toggle VshFpsCounter plugin\r\n🕐 Added links to access `/pad.html`, `/oc.html` and toggle VshFpsCounter plugin from `/cpursx.ps3` \r\n🖼️ Added support for `<rom-name>.ICON0.PNG` as optional media file to be used as XMB icon when a ROM is mounted\r\n⚙️ Show webMAN MOD version in `/setup.ps3`\r\n🔧 Updated **gx** configs from @kamilb880 repository\r\n🎮 pad.html now takes remote IP address from current URL\r\n\r\nThanks to @aomsin2526 and @Evilnat for the new LV1 offsets for overclocking on-demand.\r\n<hr>\r\n💡 <b>If you like webMAN MOD, then feel free to contribute with a *small donation</font>*, I'd really appreciate it!<BR>\r\n&nbsp;  &nbsp; &nbsp; <a href=\"https://www.paypal.me/aldostools\">paypal.me/aldostools</a> or <a href=\"https://donate.aldostools.org\">donate.aldostools.org</a> (Funds are mainly to cover the high server costs)</b><br>\r\n<br>\r\n<a href=\"http://ps3.aldostools.org/links.html\"><b>Download:</b></a> <a href=\"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg\">Covers Pack [PS3]</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg\">Covers Pack [PSX/PS2]</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_CE.pkg\">Retro Arch CE</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/tag/Launchers\">Launchers</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/tag/Addons\">Addons</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/tag/Themes\">Themes</a>  &bull; <a href=\"https://github.com/aldostools/webMAN-MOD/wiki\">Wiki</a> &bull; <a href=\"https://github.com/aldostools/resources\">More</a>\r\n",
-   "downloads": 1053281
+   "downloads": 1054698
   }
  },
  "cell-8": {
@@ -220,7 +220,7 @@
    "tag": "v1.2.0",
    "date": "2026-09-13",
    "notes": "Feat: Added simple vertex shaders for drawing the 64x32 screen only one color and simple shaders as of now. Added a 4 frame buffer and 3 frame fade-out for pixels that are X-OR'ed by CHIP-8 engine. The constant redrawing caused heavy flickering which is alleviated by the 3 frame fade-out",
-   "downloads": 69
+   "downloads": 72
   }
  },
  "coverflowpro": {
@@ -284,7 +284,7 @@
    "tag": "01.13",
    "date": "2026-12-16",
    "notes": "## Türkçe\r\n\r\n- webMAN MOD Full etkinse tarayıcıdan PKG ve ISO dosyaları için kur ve diski tak seçeneklerini kullanabilirsiniz.\r\n\r\n## English\r\n\r\n- If webMAN MOD Full is enabled, you can use the \"install\" and \"mount disc\" options for PKG and ISO files via your web browser.",
-   "downloads": 42
+   "downloads": 45
   }
  },
  "gr33n": {
@@ -300,7 +300,7 @@
    "tag": "v1.1.0",
    "date": "2026-10-13",
    "notes": "<html>\r\n<body>\r\n<!--StartFragment--><html><head></head><body><h1>GR33N 1.1.0</h1>\r\n<p>Five interface languages, and a top bar that tells you the truth.</p>\r\n<hr>\r\n<h2>New: five languages</h2>\r\n<p>GR33N now speaks <strong>Spanish, English, French, Italian and Brazilian\r\nPortuguese</strong>. Change it in <strong>Settings → Language</strong>; the list shows each\r\nlanguage in its own name, so you can find yours even if the interface is\r\ncurrently in one you don't read.</p>\r\n<p>Your games get their own setting right below it. Until you touch that\r\none, it follows the interface — pick French and your games start in\r\nFrench too.</p>\r\n<p>This also covers the places that were quietly never translated at all:\r\nthe <strong>server/region names</strong> (31 of them), the <strong>sign-in steps</strong>, the\r\nlibrary and favourites messages, and the errors you get when a game\r\nfails to start. They weren't badly translated — they never went through\r\nthe translator in the first place, which is the kind of gap you can't\r\nsee while reading the language you wrote it in.</p>\r\n<p>The font grew fourteen hand-drawn 5×7 glyphs to cover the accents the\r\nnew languages need.</p>\r\n<h2>Fixed: \"Loading profile...\" forever</h2>\r\n<p>If sign-in went wrong, the top bar said <strong>\"Loading profile...\"</strong> and sat\r\nthere. It said that in three different situations: while it really was\r\nloading, when it had failed, and when there was no usable token at all.\r\nOne message for three different problems, and no way to tell them apart.</p>\r\n<p>Now it says which one it is:</p>\r\n\r\nWhat you see | What it means\r\n-- | --\r\nyour gamertag | signed in, all good\r\nLoading profile... | working on it\r\nProfile failed to load (see log) | it failed, and the log says why\r\nNo token saved | not signed in\r\n\r\n\r\n<p>And the case where a saved token exists but can't be read now leaves a\r\nline in the log instead of failing silently.</p>\r\n<h2>Also</h2>\r\n<ul>\r\n<li>Settings and the stream picker are fully translated, including the\r\nlong explanatory text under each setting.</li>\r\n<li><code>PARAM.SFO</code> now reports version <code>01.01</code> so the XMB entry matches.</li>\r\n</ul>\r\n<hr>\r\n<h2>Known issues</h2>\r\n<p><strong>The black screen / freeze is still here.</strong> On some sessions the video\r\nstops and the picture goes black, or the application locks up. This has\r\nbeen present since 1.0.0 and this release does <strong>not</strong> fix it — it only\r\nmakes the rest of the app better while we deal with it.</p>\r\n<p>The good news: <strong>the cause is now understood.</strong> It is a bug in how GR33N\r\nhands access units to the PS3 video decoder — buffers were being released\r\nwhen a picture came out rather than when the decoder said it had finished\r\nreading them, which both starved the pipeline and let it read data that\r\nhad already been overwritten. Credit for finding this goes to\r\n<strong><a href=\"https://github.com/igorsanthiago\">@igorsanthiago</a></strong>, in\r\n<a href=\"https://github.com/actuallyniaxx/GR33N/pull/4\">PR #4</a>. The fix is\r\nbeing prepared for the next release, on its own, so we can confirm it\r\nactually works.</p>\r\n<p>Sign-in can still fail intermittently. 1.0.1 made it rarer; it isn't\r\ngone. If it happens to you, the new top bar message plus a log is exactly\r\nwhat we need — see the wiki page on reporting issues.</p>\r\n<hr>\r\n<h2>Install</h2>\r\n<p>Copy the <code>.pkg</code> to a USB stick and install it from the XMB package\r\ninstaller, or send it over FTP to <code>/dev_hdd0/packages/</code> with webMAN.\r\nGR33N appears in the <strong>Network</strong> column, not among your games.</p>\r\n<p>Installing over an existing version keeps your sign-in, your settings,\r\nyour favourites and the cached library — it only adds files.</p>\r\n<p>Requires firmware <strong>3.55 or newer</strong> with homebrew enabled (tested on\r\n4.93 HEN).</p>\r\n<p>If you transfer the package over FTP, make sure your client is in\r\n<strong>binary</strong> mode and that the file ends up the same size on the console as\r\non your PC. A package that arrives a few bytes short fails to install for\r\nreasons that have nothing to do with GR33N.</p>\r\n<hr>\r\n<p>GR33N is free software under the GPL-3.0. It is not affiliated with\r\nMicrosoft, Xbox or Sony. You need your own Xbox Game Pass Ultimate\r\nsubscription.</p></body></html><!--EndFragment-->\r\n</body>\r\n",
-   "downloads": 6038
+   "downloads": 6044
   }
  },
  "grid-siege": {
@@ -316,7 +316,7 @@
    "tag": "v2.7.2",
    "date": "2026-11-04",
    "notes": "Bug Fix: Screenshotting via HEN/CFW no longer causes freeze.\r\nImproved initial game load times by prerendering audio.\r\nNew Skins and slight update to skins: Including Night Ops, Butcher, and Survivalist.",
-   "downloads": 18
+   "downloads": 19
   }
  },
  "hexahedron": {
@@ -364,7 +364,7 @@
    "tag": "2.1",
    "date": "2026-12-23",
    "notes": "## Features:\r\n- Quake 3 Classic is now the Dreamcast version of the game, with its own menus, maps, music and movies. It plays online with Dreamcast consoles.\r\n- Quake 3 Classic has split screen for up to 4 controllers in local matches.\r\n- Aim assist is not available in Quake 3 Classic. The other games still have it.\r\n\r\n## Before you update Quake 3 Classic\r\nThe new package replaces the old one and needs different game files: a `dcq3` folder made from your own US Dreamcast disc. The `baseq3` files no longer work for it. [See how to make the folder](https://github.com/Mayo1970/IoQuake3-PS3/blob/main/INSTALLATION.md#quake-3-classic-dreamcast). Don't delete `baseq3` if you also use ioQuake3 or Team Arena.\r\n\r\n# Installation\r\nPlease refer to the [README](https://github.com/Mayo1970/IoQuake3-PS3#install) for the install steps, and to [INSTALLATION.md](https://github.com/Mayo1970/IoQuake3-PS3/blob/main/INSTALLATION.md) for the files each game needs.\r\n",
-   "downloads": 537
+   "downloads": 539
   }
  },
  "irisman": {
@@ -380,7 +380,7 @@
    "tag": "4.91",
    "date": "2024-02-27",
    "notes": "![Current](https://img.shields.io/github/v/release/aldostools/IRISMAN?label=Current%20Release) ![Downloads](https://img.shields.io/github/downloads/aldostools/IRISMAN/total?logo=github&label=GitHub%20Downloads)\r\n\r\n🎱 Support for CFW/HFW 4.91\r\n🐍 Includes latest Mamba 8.4 (20230307) with support for 4.91 PEX \r\n🎥 Updated exFAT Manager 0.12 🆕\r\n🎥 Includes deank's Movian M7 7.0.2\r\n\r\n\r\n<hr>\r\n💡 <b>If you like IRISMAN, then feel free to contribute with a *small donation</font>*, I'd really appreciate it!<BR>\r\n&nbsp;  &nbsp; &nbsp; <a href=\"https://www.paypal.me/aldostools\">https://www.paypal.me/aldostools</a> (Funds are mainly to cover the high server costs)</b><br>\r\n",
-   "downloads": 641354
+   "downloads": 642829
   }
  },
  "lbp-patcher": {
@@ -396,7 +396,7 @@
    "tag": "v4.000",
    "date": "2026-01-04",
    "notes": "[Added LBPOnline URL to the default URLs](https://github.com/LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew/commit/b13852091fb557a0f06f549be1eb664b588fbebf)\r\n\r\nAs well as a lot of other new features (check commit logs from Dec 13, 2025)",
-   "downloads": 7190
+   "downloads": 7194
   }
  },
  "moonlight": {
@@ -460,7 +460,7 @@
    "tag": "1.00",
    "date": "2026-11-01",
    "notes": "First release",
-   "downloads": 138
+   "downloads": 139
   }
  },
  "notdc": {
@@ -476,7 +476,7 @@
    "tag": "0.8.3",
    "date": "2026-11-01",
    "notes": "Please delete NotDC.cfg before updating.\r\n\r\n## General:\r\n- Controllers can now survive disconnections\r\n- Added a \"Write Log\" feature for debugging purposes\r\n- Fixed a crash when deleting files inside the VMU through the bios\r\n- Added a sample cheat file to show how to use them\r\n\r\n\r\n## Games fixes\r\n- Fixed a crash in Phantasy Star Online Ver. 2\r\n- Fixed an issue with Re-Volt\r\n- Fixed an issue with Garou\r\n- Fixed a crash on Speed Devils\r\n- Fixed the long loading times in Time Stalkers\r\n- Fixed an issue in Demolition Racer",
-   "downloads": 4328
+   "downloads": 4336
   }
  },
  "openarena": {
@@ -492,7 +492,7 @@
    "tag": "2.1",
    "date": "2026-12-23",
    "notes": "## Features:\r\n- Quake 3 Classic is now the Dreamcast version of the game, with its own menus, maps, music and movies. It plays online with Dreamcast consoles.\r\n- Quake 3 Classic has split screen for up to 4 controllers in local matches.\r\n- Aim assist is not available in Quake 3 Classic. The other games still have it.\r\n\r\n## Before you update Quake 3 Classic\r\nThe new package replaces the old one and needs different game files: a `dcq3` folder made from your own US Dreamcast disc. The `baseq3` files no longer work for it. [See how to make the folder](https://github.com/Mayo1970/IoQuake3-PS3/blob/main/INSTALLATION.md#quake-3-classic-dreamcast). Don't delete `baseq3` if you also use ioQuake3 or Team Arena.\r\n\r\n# Installation\r\nPlease refer to the [README](https://github.com/Mayo1970/IoQuake3-PS3#install) for the install steps, and to [INSTALLATION.md](https://github.com/Mayo1970/IoQuake3-PS3/blob/main/INSTALLATION.md) for the files each game needs.\r\n",
-   "downloads": 306
+   "downloads": 307
   }
  },
  "playtime-tracker": {
@@ -524,7 +524,7 @@
    "tag": "1.0.1",
    "date": "2026-12-06",
    "notes": "fix for campaigns and levels going straight back to the menu\r\n\r\n-if the realms file named in POSTAL.INI ('res/levels/postal plus realms.ini') isn't there, the game now looks for it under other known names and then for any *realms*.ini in res/levels (the one with 'plus' in its name first). this happened with the Steam data copied from Linux: every campaign, level and the demo went back to the main menu.\r\n-the log says which realms file is used. if there's none, it lists what's in res/levels, so if you still get kicked back to the menu, please send me the log.",
-   "downloads": 807
+   "downloads": 811
   }
  },
  "ps3gba": {
@@ -540,7 +540,7 @@
    "tag": "v0.19.0",
    "date": "2026-11-03",
    "notes": "- ROM patching: hacks and translations distributed as IPS, UPS or BPS patches become new games on\n  the PS3, no PC needed. Copy a patch to `/dev_hdd0/ps3gba/patches/` or add it from the phone\n  page, then press Square on the game it is made for (UPS and BPS patches made for another\n  version are greyed out). A chain works too, e.g. a translation of a hack built from that hack.\n  After a build, ps3gba offers to delete the patch, and in a chain the hack in between if it has\n  no saves; your own game files are never deleted.\n\n\n**Install:** copy `ps3gba-v0.19.0.pkg` to a USB stick or to `/dev_hdd0/packages/` on a PS3 with\nCFW or PS3HEN, then Package Manager > Install Package Files. Put your own game dumps in\n`/dev_hdd0/ps3gba/roms/` (FTP) or add them from the phone page. See the README; every\nversion's changes are in CHANGELOG.md.\n",
-   "downloads": 392
+   "downloads": 395
   }
  },
  "ps3loadx": {
@@ -556,7 +556,7 @@
    "tag": "v1.2",
    "date": "2020-08-03",
    "notes": " - Ported to PSL1GHT v2\r\n - Compatible with latest PS3 firmware (4.x+)",
-   "downloads": 764
+   "downloads": 767
   }
  },
  "ps3stream": {
@@ -588,7 +588,7 @@
    "tag": "v1.00",
    "date": "2026-11-09",
    "notes": "Initial release of ps3vecx.\r\n\r\nFor installation, updating, and troubleshooting see the [wiki](https://github.com/tbwcjw/ps3vecx/wiki).\r\n\r\nUPDATE_01.00.zip is for updating an existing installation only.\r\n",
-   "downloads": 82
+   "downloads": 83
   }
  },
  "qdnsm": {
@@ -604,23 +604,23 @@
    "tag": "v1.5.3",
    "date": "2026-12-18",
    "notes": "# Changes\r\n- Removed GameSpy runtime patch support as the OpenSpy service was shut down.\r\n- Small memory usage improvements.",
-   "downloads": 3693
+   "downloads": 3697
   }
  },
  "reclaw": {
-  "stamp": "934593935:22823632:2026-12-24T13:09:56Z",
-  "size": 22823632,
-  "sha256": "59157241aed7c38c1c6c9426b1875068a4fdae94b7a8488f3517dd93ad2e776a",
+  "stamp": "941042378:22828768:2026-12-25T14:28:48Z",
+  "size": 22828768,
+  "sha256": "5e7d2c844d812efe9923f121a5f419232869b2edd2f4d344e34cbb18549cf079",
   "titleId": "RCLW00001",
   "appVer": "00.30",
   "title": "ReClaw",
   "accent": "D87C36",
   "release": {
-   "url": "https://github.com/eHerbaciarz/reclaw-engine/releases/download/v0.4-alpha/reclaw-ps3-hen.pkg",
-   "tag": "v0.4-alpha",
-   "date": "2026-12-24",
-   "notes": "ReClaw 0.4 alpha – public test release of the Captain Claw (1997) engine port. New in this release: an Android build.\r\n\r\n## Builds\r\n\r\n| Platform | File |\r\n|---|---|\r\n| Android 5.0+ | `reclaw-android.apk`, or `reclaw-android.zip` (the same app with a ready `Games/Reclaw` folder) |\r\n| Windows x86_64 | `reclaw-windows-x86_64.zip` |\r\n| macOS 14+ | `reclaw-macos-arm64.zip` (Apple Silicon), `reclaw-macos-x86_64.zip` (Intel) |\r\n| Older macOS | `reclaw-macos-legacy-arm64.zip` (11+), `reclaw-macos-legacy-x86_64.zip` (10.15+) |\r\n| Nintendo Switch | `reclaw-switch.nro`, or `reclaw-switch-sd.zip` with the whole `switch/reclaw/` folder |\r\n| PS Vita | `reclaw-vita.vpk` |\r\n| Nintendo 3DS | `reclaw-3ds.3dsx`, `reclaw-3ds.cia`, or `reclaw-3ds-sd.zip` with `3ds/reclaw/` |\r\n| PS3 | `reclaw-ps3.pkg`; `reclaw-ps3-hen.pkg` for PS3HEN |\r\n\r\n## Setup\r\n\r\nYou need your own copy of the game: put `CLAW.REZ` (and `CLAW.FEC` for the movies) in `data/<language>/`, e.g. `data/en/` or `data/pl/`.\r\n\r\n**Android:** install the APK, copy the `Games` folder from the zip to the phone or SD card, put `CLAW.REZ` in `Games/Reclaw/data/en` (or `data/pl`), start ReClaw, tap **Choose folder** and select `Games/Reclaw`. Saves are backed up to that folder. If Android refuses to install over an older ReClaw build, back up your saves, uninstall the old build and install this one.\r\n\r\n## What's new since 0.3 alpha\r\n\r\n- **Physics:** the new tile physics, written for this game, replaces Box2D as the default on every platform. Jump height now comes from the original's code (145 px)\r\n- **Bosses and enemies:** Wolvington, Gabriel, Marrow, Aquatis, Red Tail and Omar, and also Mercats, sirens, bears, cut-throats and robber thieves, now follow the logic of CLAW.EXE more closely\r\n- **Traps:** spikes, saw blades, wall shooters, tower cannons, geysers and lava use the original's timing and damage\r\n- **Kegs, crates and treasure:** powder kegs, thrown enemies, crate stacks and flying treasure behave as in the original. Crates no longer drop into place when a level opens\r\n- **Animations:** the frame offsets of the original animations are used (sword swing, magic, death on spikes), and Claw no longer changes pose while the death circle closes\r\n- **Saving:** \"Your game has been saved\" appears at the save flags. After using a cheat the flags do not save, as in the original\r\n- **Missing pictures are back:** the top rung of level 14's ladders, rock walls, gongs and statues, and plants in level 4\r\n- **Title screen and menu:** the map fills the whole width of the screen, with black under the rolls\r\n- **Custom levels:** many more of them load and play correctly – own folders with tiles, pictures and sounds, more object types and pick-ups, and a message instead of a crash for damaged files. First support for CrazyHook Lua scripts on desktop\r\n- **Options:** lists for Font, View and Shaders, and a small menu while movies play (skip, audio, subtitles)\r\n- **Controllers:** the right stick moves the mouse pointer\r\n\r\n## Known issues\r\n\r\n- This is an alpha. Many of these changes have not been tested on every platform yet\r\n- Difficulty choice, multiplayer and the experimental modes are hidden for now\r\n- Lua scripts of custom levels are supported only in part\r\n- Some objects still behave slightly differently from the original\r\n\r\nBug reports: please attach `save/reclaw.log` (or `save/reclaw_previous.log` after a crash) and say which platform you use.\r\n\r\nby Herbaciarz – https://ko-fi.com/eherbaciarz\r\n",
-   "downloads": 16
+   "url": "https://github.com/eHerbaciarz/reclaw-engine/releases/download/v0.4.1-alpha/reclaw-ps3-hen.pkg",
+   "tag": "v0.4.1-alpha",
+   "date": "2026-12-26",
+   "notes": "ReClaw 0.4.1 alpha – a small update to 0.4 with fixes for Android, touch screens and setting up the game's files.\r\n\r\n## Builds\r\n\r\n| Platform | File |\r\n|---|---|\r\n| Android 5.0+ | `reclaw-android.apk`, or `reclaw-android.zip` (the same app with a ready `Games/Reclaw` folder) |\r\n| Windows x86_64 | `reclaw-windows-x86_64.zip` |\r\n| macOS 14+ | `reclaw-macos-arm64.zip` (Apple Silicon), `reclaw-macos-x86_64.zip` (Intel) |\r\n| Older macOS | `reclaw-macos-legacy-arm64.zip` (11+), `reclaw-macos-legacy-x86_64.zip` (10.15+) |\r\n| Nintendo Switch | `reclaw-switch.nro`, or `reclaw-switch-sd.zip` with the whole `switch/reclaw/` folder |\r\n| PS Vita | `reclaw-vita.vpk` |\r\n| Nintendo 3DS | `reclaw-3ds.3dsx`, `reclaw-3ds.cia`, or `reclaw-3ds-sd.zip` with `3ds/reclaw/` |\r\n| PS3 | `reclaw-ps3.pkg`; `reclaw-ps3-hen.pkg` for PS3HEN |\r\n\r\n## Setup\r\n\r\nYou need your own copy of the game. Put its files straight in the **`data/`** folder of ReClaw – there are no `pl` and `en` folders any more:\r\n\r\n- `CLAW.REZ` (usually around 100 MB), **or**, if your release has the game unpacked and its `CLAW.REZ` is tiny, the `Assets` folder (and `Sounds`, if there is one)\r\n- `CLAW.FEC` for the movies (optional)\r\n\r\n**Android:** install the APK, copy the `Games` folder from the zip to the phone or SD card, put the files in `Games/Reclaw/data`, start ReClaw, tap **Choose folder** and select `Games/Reclaw`. Copying an unpacked game takes a few minutes the first time.\r\n\r\n**Updating:** back up your `save` folder first. Existing `data/en` and `data/pl` folders still work.\r\n\r\n**Languages:** the English, Polish, German and Russian releases of the game are recognised by themselves. ReClaw's own menus are also in French, Spanish, Italian and Portuguese (**Options → Language**).\r\n\r\n## What's new since 0.4 alpha\r\n\r\n- **Touch:** the score screen and GAME OVER can be left with a tap. Before, they needed a keyboard or a gamepad\r\n- **Lists in the options** (language, cheats and others): a tap chooses the line under your finger, not the highlighted one\r\n- **Android:** the sword cursor is shown where you last touched the screen\r\n- **Switch and 3DS:** the cursor follows your finger on the lists; on the 3DS the lists are on the bottom screen too, and the score screen takes touches\r\n- **Wrong `CLAW.REZ`:** an empty, incomplete or foreign file is recognised, and ReClaw says what to copy. Before, the game closed without a word\r\n- **Unpacked games:** `Assets` and `Sounds` now work on Android too, and `Sounds` beside `Assets` is used on every platform\r\n- **Zoom:** changing the view with + / - during play no longer leaves black strips\r\n- **Options:** View, Font and CRT effect switch in place again\r\n\r\n## Known issues\r\n\r\n- This is an alpha. Most of these changes have not been tested on real hardware yet\r\n- Difficulty choice, multiplayer and the experimental modes are hidden for now\r\n- Lua scripts of custom levels are supported only in part\r\n- Some objects still behave slightly differently from the original\r\n\r\nBug reports: please attach `save/reclaw.log` (or `save/reclaw_previous.log` after a crash) and say which platform you use.\r\n\r\nby Herbaciarz – https://ko-fi.com/eherbaciarz\r\n",
+   "downloads": 17
   }
  },
  "resonant": {
@@ -668,7 +668,7 @@
    "tag": "v0.2.16",
    "date": "2026-11-02",
    "notes": "**Preview release.** Conker's Bad Fur Day can now be finished: the Great Mighty Poo sings again and the last chapter no longer goes black. FIFA 99 no longer hangs after a match, the Donkey Kong 64 rap has its music back, and Dr. Mario 64 no longer shows a white background. Salsa64 is a Nintendo 64 emulator for the PlayStation 3 (homebrew, HEN or CFW), built around the Cell.\n\n*Español abajo.*\n\n## Fixed\n\n- **Conker's Bad Fur Day:**\n  - The Great Mighty Poo opens his mouth again when you enter Sweet Melody straight from the Chapters menu (#3). The game started the song, but our emulated CPU, faster per instruction than the real one, made the game give up on it before the sound thread had started it.\n  - After the elevator at the end of Heist, the cutscene and the vault are drawn again instead of a black screen with lines (#68). From there on the game uses another variant of its graphics microcode, which Salsa64 now recognises by its code instead of its name.\n  - In the fight in the vault, the models no longer flicker in and out (#68). The starfield seen through the airlock is drawn one star at a time and filled the graphics output; that buffer is larger now, with no extra memory use.\n- **FIFA 99:**\n  - The screen no longer stays black after a match when you choose Continue (#69). An emulator copy of the last menu frame overwrote a block of the game's memory when the match started.\n  - The picture no longer shakes up and down in the menus and during matches (#69). Resident Evil 2 and the Rogue Squadron menus use the same video mode and should stop shaking too.\n- **Donkey Kong 64:** the DK Rap intro has its music from the start, in sync with the lyrics (#51).\n- **Dr. Mario 64:** the bottle and the panels are no longer white (#62, a 0.2.15 regression). LEGO Racers keeps its fix from 0.2.15.\n\nEach fix can be turned off with a file in `/dev_hdd0/salsa64/` if a game misbehaves: `conker-musica-vieja`, `conker-ucode-viejo`, `espejo-pisa-otras`, `vi-escalado-campos`, `dk64-musica-vieja` and `alfa-fragmento`.\n\n## Known issues\n\n- Dr. Mario 64: the pills are not visible while they fall into the bottle.\n- Vigilante 8: 2nd Offense: some characters and missiles still look wrong.\n- The Powerpuff Girls: Chemical X-traction: character models are invisible.\n- GoldenEye 007 and Perfect Dark still drop to about 45–50 fps in the heaviest scenes (CPU).\n\nThe full list is in [CHANGELOG.md](https://github.com/ricowp81/Salsa64/blob/main/CHANGELOG.md).\n\n## Install\n\nInstall `salsa64.pkg` (or `salsa64-v0.2.16.pkg`, the same file) with Package Manager, or let webMAN MOD update it. Use your own game backups.\n\n---\n\n## Español\n\n**Versión preliminar.** Conker's Bad Fur Day ya se puede terminar: el Great Mighty Poo vuelve a cantar y el último capítulo ya no queda en negro. FIFA 99 ya no se cuelga después de un partido, el rap de Donkey Kong 64 recupera su música y Dr. Mario 64 ya no sale con fondo blanco.\n\n### Corregido\n\n- **Conker's Bad Fur Day:**\n  - El Great Mighty Poo vuelve a abrir la boca al entrar a Sweet Melody directo desde Chapters (#3). El juego arrancaba la canción, pero nuestro CPU emulado, más rápido por instrucción que el real, hacía que el juego la diera por perdida antes de que el hilo de sonido la empezara.\n  - Después del ascensor del final de Heist, la cinemática y la bóveda vuelven a verse en lugar de una pantalla negra con líneas (#68). Desde ahí el juego usa otra variante de su microcódigo gráfico, que Salsa64 ahora reconoce por su código y no por su nombre.\n  - En la pelea de la bóveda, los modelos ya no aparecen y desaparecen (#68). El cielo de estrellas que se ve por la escotilla se dibuja estrella por estrella y llenaba la salida gráfica; ese espacio ahora es mayor, sin usar más memoria.\n- **FIFA 99:**\n  - La pantalla ya no queda en negro al darle a «Continue» después de un partido (#69). Una copia del último cuadro del menú pisaba un bloque de memoria del juego al empezar el partido.\n  - La imagen ya no vibra en los menús ni en los partidos (#69). Resident Evil 2 y los menús de Rogue Squadron usan el mismo modo de video y también deberían dejar de vibrar.\n- **Donkey Kong 64:** la intro del DK Rap tiene su música desde el principio, sincronizada con la letra (#51).\n- **Dr. Mario 64:** el frasco y los paneles ya no salen en blanco (#62, regresión de la 0.2.15). LEGO Racers conserva su arreglo de la 0.2.15.\n\nCada arreglo se puede apagar con un archivo en `/dev_hdd0/salsa64/` si un juego se porta mal: `conker-musica-vieja`, `conker-ucode-viejo`, `espejo-pisa-otras`, `vi-escalado-campos`, `dk64-musica-vieja` y `alfa-fragmento`.\n\n### Problemas conocidos\n\n- Dr. Mario 64: las píldoras no se ven mientras caen al frasco.\n- Vigilante 8: 2nd Offense: algunos personajes y misiles todavía se ven mal.\n- The Powerpuff Girls: Chemical X-traction: los modelos de los personajes no se ven.\n- GoldenEye 007 y Perfect Dark todavía bajan a unos 45–50 cuadros en las escenas más pesadas (CPU).\n\n### Instalación\n\nInstala `salsa64.pkg` (o `salsa64-v0.2.16.pkg`, el mismo archivo) con Package Manager o deja que webMAN MOD lo actualice. Usa tus propios respaldos.\n",
-   "downloads": 6468
+   "downloads": 6477
   }
  },
  "savesync": {
@@ -700,7 +700,7 @@
    "tag": "v0.0.2",
    "date": "2026-12-04",
    "notes": "**TEE Media Player PS3 V0.0.2** - a gallery like a phone's.\n\n- **Gallery**: videos, music and pictures from `/dev_hdd0/TEE_mediaplayer/` (`video/`, `audio/`, `bilder/`), watched\n  live - files copied by FTP appear after at most 1.3 s, new ones with a *NEW* badge.\n- **Music player**: MP3, FLAC, Ogg Vorbis, Opus, AAC and WAV with their tags; the folder is the queue, shuffle,\n  repeat; it keeps playing while you browse.\n- **Picture viewer**: JPEG, PNG, BMP and GIF up to 8000 x 8000, zoom to the picture's own pixels, info panel,\n  slideshow with music. A picture too large names the largest size it could show.\n- **Smoother playback**: the decoders work further ahead - VP9 1440p60 (the heaviest YouTube test clip) drops 3 pictures\n  in 44 s instead of 33. VP9 and HEVC 1080p60 / 1440p60 / 4K30 in real time on the console.\n- A smaller statistics panel.\n\n**Install:** `TEE-Media-Player-PS3-V0.0.2.pkg` for **CFW**, `TEE-Media-Player-PS3-V0.0.2-HEN.pkg` for **PS3HEN** -\nPackage Manager > Install Package Files. Installed over V0.0.1, it replaces it; the settings stay.\n\nSource: [TEE-Decoder-PS3, tag player-0.0.2](https://github.com/TheErsysEnding/TEE-Decoder-PS3/tree/player-0.0.2/player).\nEverything that changed: [CHANGELOG.md](https://github.com/TheErsysEnding/TEE-Media-Player-PS3/blob/main/CHANGELOG.md).\n",
-   "downloads": 106
+   "downloads": 107
   }
  },
  "vice4ps3": {
@@ -748,7 +748,7 @@
    "tag": "v1.3",
    "date": "2026-10-13",
    "notes": "fixes\r\n-fixed \"the game crashed during level loading\" (sys_error: unable to allocate ... bytes). after a long session with many map changes and save loads, memory got so fragmented that big maps like waste1 no longer fit, even with plenty of it free.\r\n-the world model of each map now gets its own memory straight from the system, and gives all of it back when the map unloads.\r\n-big allocations (map files, image conversions, sound caches) no longer go through the heap, so it stays small and stops growing over a long session.\r\n\r\ntested with a script that goes through every map of the campaign, saving and loading on each one, for more than two full passes without a crash.\r\n\r\nother\r\n-the log now shows memory usage on every map load, to make any future memory problem easier to track down.\r\n\r\nthanks to the user eidosage who reported the crash and sent the log.",
-   "downloads": 120
+   "downloads": 121
   }
  },
  "amberlith": {
@@ -796,7 +796,7 @@
    "tag": "r6.4",
    "date": "2025-02-23",
    "notes": "## Added\r\n\r\n- Upgraded networking code to use cURL library + polarSSL (HTTPS support w/ TLS 1.2)\r\n- Added webMan Mod plugin option (won't load Artemis plugin and will rely on wMM)\r\n- Create application folders if needed\r\n\r\n## Fixed\r\n\r\n- Fixed crash when sorting `.ncl` cheat files with invalid codes\r\n\r\n## Misc\r\n\r\n- Update offline cheat database with latest codes\r\n- Removed illegal characters from `.ncl` cheat files\r\n- Removed `mod/Haxxxen` plugin",
-   "downloads": 347282
+   "downloads": 347317
   }
  },
  "barulandia": {
@@ -828,7 +828,7 @@
    "tag": "191-3541f8d",
    "date": "2026-09-11",
    "notes": "# Release 191-3541f8d Notes\r\n\r\n**Cell Stream — 191-3541f8d**\r\n- New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on your phone or PC, and the games on your account appear as a grid of store artwork. Press X on one and it starts.\r\n- The PS3 does all of it. Nothing is installed on a PC, nothing relays through one, and the console is not pretending to be a browser. It signs in, negotiates the connection, decrypts the stream and decodes the video itself.\r\n- The controller works as an Xbox pad, triggers included: L2 and R2 are pressure-sensitive, so a racing game gets the whole range of the pedal rather than on or off.\r\n- Search a long library with Triangle. The on-screen keyboard is the console's own.\r\n- Start and Select together leave a game and go back to the list. Circle from the list goes back to the two buttons.\r\n- Picture size toggles between 720p and 1080p with Square, and the choice is remembered for next time.\r\n- Sign-in is remembered, so later launches go straight to the game list.\r\n\r\n**Yo! Player — 191-3541f8d**\r\n- Videos play again. Google capped the client the app was using to about a minute of video on 26 August, so everything froze a minute in. It now identifies itself as the Apple Vision Pro client, which is not capped. Thanks to TheErsysEnding for finding it.\r\n- Then YouTube stopped honouring ordinary byte-range requests on its media servers, which broke opening a video at all. The app now asks for one window of the file at a time, the way YouTube's own players do, sized from the video's real bitrate.\r\n- Live streams work again too. They need a different client from normal videos, so the app now uses one for live and the other for everything else.\r\n- Square switches between 720p and 1080p while a video plays. The new size shows briefly in the corner and is remembered for the next video and for downloads. Not available on live streams.\r\n- The stats overlay shows the current bitrate.\r\n- A media address that has been refused is now given up on after one line in the log. It used to retry for a minute, several times a second, against a server that was never going to say yes.\r\n- Accented characters show properly. Polish and other eastern european letters were missing throughout, reported by jolek on psx-place. Two separate causes: the app opened a font with no such letters, and the code reading YouTube's reply threw away every character above plain English, so video titles lost letters. It now uses the SDK's LATIN2 fontset, which also covers Czech, Hungarian, Romanian, Turkish and Greek.\r\n\r\n**Cheat Menu — 191-3541f8d**\r\n- New in-game stats counter: frame rate with a small graph of the last few seconds, plus core and memory clocks and CPU and RSX temperatures. Useful when deciding whether an overclock is actually buying anything.\r\n- A Stats tab controls what it shows and where it sits.\r\n- It only appears in games, never on the XMB, and when it is off it costs nothing at all.\r\n\r\n**Simple CD Info — 191-3541f8d**\r\n- The album lookup has moved off port 80. It used to take the port for itself, which stopped webMAN's web server from starting. Both can now run at once.\r\n- Works on HEN as well as CFW. The old approach patched live system code, which HEN checks; it now changes only data, which HEN allows. The symptom was a black screen on the next game launch.\r\n\r\n**All plugins — 191-3541f8d**\r\n- Plugins no longer freeze the console when HEN is enabled. The kernel waits on a plugin's startup code and the way it was finishing locked HFW 4.93 solid the moment HEN was turned on. All five load properly now.\r\n- Shipped plugins are smaller: debug information is stripped before signing, matching what the webMAN plugins ship.\r\n\r\n**File Manager — 191-3541f8d**\r\n- L1 sorts the listing by name, size or modified time, each one ascending then descending. The column being sorted shows an arrow, folders stay above files, and the choice is remembered for the next launch.\r\n\r\n**Thermal Bench — 191-3541f8d**\r\n- The load steps now stress a different part of the chip at each step rather than more of the same. On the CELL dial that is vector maths, then scalar maths, then memory traffic. The old steps had nothing left to gain past the second, because the CPU only has two hardware threads.\r\n- The SPU load was rewritten so both of each SPU's pipelines issue every cycle, and the graphics load now works the texture units and video memory as well as the geometry.\r\n- Two rows of button hints, the three load toggles on their own row, and the graph now uses whatever height is left.\r\n- The shapes of the burn loops come from cellmark, credited in the README with the measurements they were chosen from.\r\n\r\n**Theme Studio — 191-3541f8d**\r\n- A scene that will not build now says why. The compiler's own error lines are shown rather than just \"RAF Compiler Failed\", and a scene over the console's limits gets one plain line saying how far over it is.\r\n- A model file with a space in its name no longer breaks the build. The compiler's sub-tools do not quote paths; staged copies are renamed for it, and your own files are left alone.\r\n- An object the preview cannot draw is named in the log and marked red in the list, instead of vanishing silently and making the editor look like it only shows one model.\r\n- Saving over an existing project is refused while a file it references is missing, because the copy inside the project is usually the only one left.\r\n- Scenes build into a scratch folder, so build leftovers stop getting packed into the project file.\r\n- Models exported from Blender stand up the right way on the console. They were arriving lying on their side while the editor showed them upright, so every imported model looked wrong on the TV and right in the preview. The editor's fix for this had never worked, because the compiler ignores the part of the file it was written into.\r\n- The preview matches the TV much more closely. The space around a 3D scene is black, as the console draws it, rather than dark blue. Flat-textured objects are solid, where they used to be see-through and washed out. Lights are as bright as the scene asks for rather than always full strength, and lit surfaces catch a highlight.\r\n- A build that fails says what happened. It gives the compiler's own account, how it ended, and which files it had written before it stopped, so you can see the step it died on. It used to print a row of dashes.\r\n- A build leaves one .p3t next to your project and nothing else. It works in a scratch folder while it runs, so a project stored in a folder with a space in its name builds too.\r\n\r\n**Swarm — 191-3541f8d**\r\n- A full tutorial with screenshots, covering first launch, searching, downloading, the VPN settings and secure delete. Swarm itself arrived in the last release.\r\n\r\n**Repository — 191-3541f8d**\r\n- Sponsor links on the repo page: GitHub Sponsors, Ko-fi and Liberapay.\r\n- Credits and the NOTICE file are now accurate and complete across every project. Two things were wrong rather than missing: a vendored decoder was credited to the wrong author, and two vendored libraries were not listed at all. GreenVita by Day-OS, and Greenlight and xbox-xcloud-player by unknownskl, are credited for the Xbox Cloud work.\r\n",
-   "downloads": 1878
+   "downloads": 1879
   }
  },
  "cellgram": {
@@ -844,7 +844,7 @@
    "tag": "v0.3",
    "date": "2026-12-24",
    "notes": "Changes:\r\n- Added Emojis partial support.\r\n- Using XMB Button icons from `imagefont.bin` in console's memory.\r\n- Fixed some bugs.\r\n- Can now exit from XMB via Settings menu.",
-   "downloads": 21
+   "downloads": 23
   }
  },
  "crt-toolset": {
@@ -892,7 +892,7 @@
    "tag": "v0.1.9",
    "date": "2026-11-25",
    "notes": "DreamShelf v0.1.9\n\nby neptune2005 (Richard / Saber)\n\nWHAT IT IS\n\nDreamShelf is a theme browser and downloader for the PlayStation 3, dressed in a Dreamcast-inspired interface. Browse real theme catalogs right on the console, pick a theme, and it downloads straight into /dev_hdd0/theme/ - ready to apply in XMB > Theme Settings > Theme. No PC, no USB stick, no manual file shuffling.\n\nWHAT'S NEW IN v0.1.9\n\n- SABER PACK: A fourth catalog source that lives entirely inside the app - six themes bundled in the PKG, installed with one press of X, no network needed. It includes Saber Royal HD by Richard (Saber), plus five original themes made for this pack: Dreamcast Nostalgia, Neon Xbox Green, Saber Alter Black, Midnight Carbon and Vocaloid Teal.\n\n- UPDATE DETECTION: DreamShelf now checks for a newer version by itself, once per launch after the catalog loads, and tells you in the message bar when one is out. Press Square any time to check manually.\n\n- FIXES: Installing a Saber Pack theme could freeze the app in v0.1.8 - that is fixed. Circle and Square now also respond properly while an update check is running.\n\nTHE CATALOGS\n\n- PS3-Themes\n- Themezer\n- WhatWhatBoy curated backup picks\n- Saber Pack (bundled, offline)\n\nCatalogs are cached on the console, so repeat browsing is instant and pages you have visited still open offline.\n\nWHY IT'S BETTER\n\nEverything happens on the PS3 itself: browse, download, done. Downloaded themes are verified as real P3T files before they are saved, a theme that is already on your hard drive is detected instead of downloaded twice, and the bundled Saber Pack works with no connection at all.\n\nCONTROLS\n\n- X = download / install theme\n- L1 / R1 = switch catalog source\n- L2 / R2 = change page\n- Triangle = refresh catalog\n- Square = check for updates\n- Circle = cancel / quit\n\nRequirements: PS3 with CFW or HEN. Install the PKG and launch from the XMB.\n",
-   "downloads": 270
+   "downloads": 271
   }
  },
  "eonsurf": {
@@ -908,7 +908,7 @@
    "tag": "v0.3.5-alpha",
    "date": "2026-10-24",
    "notes": "### EonSurf v0.3.5-alpha para PlayStation 3\n**Creado por JuAnKLiMoN | En memoria y homenaje a 20 años de historia de la PlayStation 3 (2006–2026)**\n\n#### Transformación Visual y Tipográfica:\n- **Tipografía HD de NetSurf (Zap Engine 8x16)**:\n  - Extraída directamente de las definiciones de glifos de NetSurf para reemplazar la fuente monocromática de 5x7.\n  - Soporte nítido de mayúsculas, minúsculas, números y signos de puntuación con calidad de lectura moderna.\n- **Lienzo Web Editorial (Modern Reader Canvas)**:\n  - Diseño de página web auténtica con fondo blanco/gris (#F8FAFC), sombra exterior y cabecera de artículo (#F1F5F9).\n  - Los textos se presentan con contraste editorial profesional (#1E293B) en lugar de una terminal oscura.\n- **Scroll Vertical Interactivo**:\n  - Desplazamiento fluido con el Stick Derecho del DualShock 3 o la cruceta D-Pad (Arriba/Abajo).\n  - Barra de desplazamiento vertical interactiva (scrollbar azul) que indica la posición exacta de lectura en la página.\n- **Panel de Enlaces Hipertextuales**:\n  - Botones interactivos refinados en la zona inferior para navegar entre artículos y páginas web en vivo.\n\n#### Archivos:\n- \\EonSurf-v0.3.5-alpha.pkg\\ (Instalador PKG directo para consola)\n- \\EBOOT_RPCS3.BIN\\ (Binario firmado para RPCS3)",
-   "downloads": 292
+   "downloads": 294
   }
  },
  "ezremote-client": {
@@ -924,7 +924,7 @@
    "tag": "1.17",
    "date": "2026-12-23",
    "notes": "### Changes\r\n- Re-implement multi thread downloads\r\n- Applied compiler optimization to mbedTLS, libcurl and ciphers optimized for PS3\r\n\r\nWith the multi thread updates and SSL optimization, this greatly improved download speeds from HTTPS servers. Downloads from archive.org that had approx 1MB/s jumped to approx 8MB/s (This is via ethernet)",
-   "downloads": 5331
+   "downloads": 5350
   }
  },
  "file-manager-mohasi": {
@@ -940,7 +940,7 @@
    "tag": "191-3541f8d",
    "date": "2026-09-11",
    "notes": "# Release 191-3541f8d Notes\r\n\r\n**Cell Stream — 191-3541f8d**\r\n- New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on your phone or PC, and the games on your account appear as a grid of store artwork. Press X on one and it starts.\r\n- The PS3 does all of it. Nothing is installed on a PC, nothing relays through one, and the console is not pretending to be a browser. It signs in, negotiates the connection, decrypts the stream and decodes the video itself.\r\n- The controller works as an Xbox pad, triggers included: L2 and R2 are pressure-sensitive, so a racing game gets the whole range of the pedal rather than on or off.\r\n- Search a long library with Triangle. The on-screen keyboard is the console's own.\r\n- Start and Select together leave a game and go back to the list. Circle from the list goes back to the two buttons.\r\n- Picture size toggles between 720p and 1080p with Square, and the choice is remembered for next time.\r\n- Sign-in is remembered, so later launches go straight to the game list.\r\n\r\n**Yo! Player — 191-3541f8d**\r\n- Videos play again. Google capped the client the app was using to about a minute of video on 26 August, so everything froze a minute in. It now identifies itself as the Apple Vision Pro client, which is not capped. Thanks to TheErsysEnding for finding it.\r\n- Then YouTube stopped honouring ordinary byte-range requests on its media servers, which broke opening a video at all. The app now asks for one window of the file at a time, the way YouTube's own players do, sized from the video's real bitrate.\r\n- Live streams work again too. They need a different client from normal videos, so the app now uses one for live and the other for everything else.\r\n- Square switches between 720p and 1080p while a video plays. The new size shows briefly in the corner and is remembered for the next video and for downloads. Not available on live streams.\r\n- The stats overlay shows the current bitrate.\r\n- A media address that has been refused is now given up on after one line in the log. It used to retry for a minute, several times a second, against a server that was never going to say yes.\r\n- Accented characters show properly. Polish and other eastern european letters were missing throughout, reported by jolek on psx-place. Two separate causes: the app opened a font with no such letters, and the code reading YouTube's reply threw away every character above plain English, so video titles lost letters. It now uses the SDK's LATIN2 fontset, which also covers Czech, Hungarian, Romanian, Turkish and Greek.\r\n\r\n**Cheat Menu — 191-3541f8d**\r\n- New in-game stats counter: frame rate with a small graph of the last few seconds, plus core and memory clocks and CPU and RSX temperatures. Useful when deciding whether an overclock is actually buying anything.\r\n- A Stats tab controls what it shows and where it sits.\r\n- It only appears in games, never on the XMB, and when it is off it costs nothing at all.\r\n\r\n**Simple CD Info — 191-3541f8d**\r\n- The album lookup has moved off port 80. It used to take the port for itself, which stopped webMAN's web server from starting. Both can now run at once.\r\n- Works on HEN as well as CFW. The old approach patched live system code, which HEN checks; it now changes only data, which HEN allows. The symptom was a black screen on the next game launch.\r\n\r\n**All plugins — 191-3541f8d**\r\n- Plugins no longer freeze the console when HEN is enabled. The kernel waits on a plugin's startup code and the way it was finishing locked HFW 4.93 solid the moment HEN was turned on. All five load properly now.\r\n- Shipped plugins are smaller: debug information is stripped before signing, matching what the webMAN plugins ship.\r\n\r\n**File Manager — 191-3541f8d**\r\n- L1 sorts the listing by name, size or modified time, each one ascending then descending. The column being sorted shows an arrow, folders stay above files, and the choice is remembered for the next launch.\r\n\r\n**Thermal Bench — 191-3541f8d**\r\n- The load steps now stress a different part of the chip at each step rather than more of the same. On the CELL dial that is vector maths, then scalar maths, then memory traffic. The old steps had nothing left to gain past the second, because the CPU only has two hardware threads.\r\n- The SPU load was rewritten so both of each SPU's pipelines issue every cycle, and the graphics load now works the texture units and video memory as well as the geometry.\r\n- Two rows of button hints, the three load toggles on their own row, and the graph now uses whatever height is left.\r\n- The shapes of the burn loops come from cellmark, credited in the README with the measurements they were chosen from.\r\n\r\n**Theme Studio — 191-3541f8d**\r\n- A scene that will not build now says why. The compiler's own error lines are shown rather than just \"RAF Compiler Failed\", and a scene over the console's limits gets one plain line saying how far over it is.\r\n- A model file with a space in its name no longer breaks the build. The compiler's sub-tools do not quote paths; staged copies are renamed for it, and your own files are left alone.\r\n- An object the preview cannot draw is named in the log and marked red in the list, instead of vanishing silently and making the editor look like it only shows one model.\r\n- Saving over an existing project is refused while a file it references is missing, because the copy inside the project is usually the only one left.\r\n- Scenes build into a scratch folder, so build leftovers stop getting packed into the project file.\r\n- Models exported from Blender stand up the right way on the console. They were arriving lying on their side while the editor showed them upright, so every imported model looked wrong on the TV and right in the preview. The editor's fix for this had never worked, because the compiler ignores the part of the file it was written into.\r\n- The preview matches the TV much more closely. The space around a 3D scene is black, as the console draws it, rather than dark blue. Flat-textured objects are solid, where they used to be see-through and washed out. Lights are as bright as the scene asks for rather than always full strength, and lit surfaces catch a highlight.\r\n- A build that fails says what happened. It gives the compiler's own account, how it ended, and which files it had written before it stopped, so you can see the step it died on. It used to print a row of dashes.\r\n- A build leaves one .p3t next to your project and nothing else. It works in a scratch folder while it runs, so a project stored in a folder with a space in its name builds too.\r\n\r\n**Swarm — 191-3541f8d**\r\n- A full tutorial with screenshots, covering first launch, searching, downloading, the VPN settings and secure delete. Swarm itself arrived in the last release.\r\n\r\n**Repository — 191-3541f8d**\r\n- Sponsor links on the repo page: GitHub Sponsors, Ko-fi and Liberapay.\r\n- Credits and the NOTICE file are now accurate and complete across every project. Two things were wrong rather than missing: a vendored decoder was credited to the wrong author, and two vendored libraries were not listed at all. GreenVita by Day-OS, and Greenlight and xbox-xcloud-player by unknownskl, are credited for the Xbox Cloud work.\r\n",
-   "downloads": 2976
+   "downloads": 2979
   }
  },
  "filebrowser-nova": {
@@ -956,7 +956,7 @@
    "tag": "latest",
    "date": "2026-11-21",
    "notes": "Build 1f0426a8 — File Manager: FileManager.pkg · Nova Browser: NovaBrowser.pkg (use the .gnpdrm.pkg version if the first one is refused).",
-   "downloads": 449
+   "downloads": 450
   }
  },
  "filezilla-mod": {
@@ -1036,7 +1036,7 @@
    "tag": "v0.05a",
    "date": "2025-11-27",
    "notes": "Wish me luck on JAM!",
-   "downloads": 112
+   "downloads": 113
   }
  },
  "magnolia": {
@@ -1068,7 +1068,7 @@
    "tag": "1.41",
    "date": "2022-01-02",
    "notes": "Add : On dump BR functions, it checks if sys_storage_read succeeded. See notes (1).\r\nAdd : Toggle in \"Settings/Blu-Ray dumper\" to disable/enable the check on sys_storage_read.\r\nAdd : Toggle in \"Settings/Blu-Ray dumper\" to add an embedded 3k3y header inside the iso.\r\nRemove : Disc key 3k3y header. See note (2).\r\nAdd : A result screen is displayed just after the dumping process finished.\r\nFix : IRD build, sometimes the iso header length was too big.\r\nAdd : Decrypt EDAT/SDAT.\r\nFix : JB md5 check, it removes the ultimate dot from filename. See: https://www.psx-place.com/threads/34448\r\nAdd : Dump files for redump.org. It generates the same files as GetKey-r2-GameOS.\r\nFix : Freeze when creating directory inside ntfs/exFAT devices. (bug introduced in v1.39)\r\nAdd : DynaRec by IngPereira and DeanK. Tested with ps3sx https://github.com/Zarh/ps3sx\r\nFix : Issue with IRD build on region hashes and Data2.\r\nAdd : TranslateMGZ, it's a tools to translate ManaGunZ with LibreTranslate API.\r\nAdd : Flow3D setting to align game boxes.\r\nAdd : Flow3D setting to adjust gap between game boxes.\r\nChange : Flow3D, I increased the zoom of the selected game case (press L3).\r\nFix : Square picture 320x320 used by webMAN MOD and sman in XMB won't be stretched anymore.\r\nAdd : PS3 hdd unlock by 3141card. Go to Setting>System>Hdd0 unlock.\r\n\r\nNotes:\r\n(1) This is mostly for damaged disc, some sectors might be unreadable because of scratches.\r\nIt will try to read the damaged sector 30 times. You can change the amount of attempts in settings.\r\nIf it's still no readable, the process will stop or continue according to what is set in settings.\r\n(2) I removed it because I don't see the point of having this file alone, I didn't find any tool using it.\r\nTo have a backup with an embedded 3k3y header go to \"Settings/Blu-Ray dumper\" and enable \"Include 3k3y header\".\r\n\r\nSpecial Note about IRD database:\r\n- The database won't accept upload of ird made by a version older than 1.41.\r\n- You can download IRD on : http://ps3ird.free.fr\r\n\r\nMD5:\r\n7693629675c2f4d3f8986bae1c314903  FileManager_v1.41.pkg\r\n046cb58d5bd59cbfda7dc7f4e214c3cb  ManaGunZ_v1.41.pkg\r\n",
-   "downloads": 288186
+   "downloads": 288721
   }
  },
  "managunz": {
@@ -1084,7 +1084,7 @@
    "tag": "1.41",
    "date": "2022-01-02",
    "notes": "Add : On dump BR functions, it checks if sys_storage_read succeeded. See notes (1).\r\nAdd : Toggle in \"Settings/Blu-Ray dumper\" to disable/enable the check on sys_storage_read.\r\nAdd : Toggle in \"Settings/Blu-Ray dumper\" to add an embedded 3k3y header inside the iso.\r\nRemove : Disc key 3k3y header. See note (2).\r\nAdd : A result screen is displayed just after the dumping process finished.\r\nFix : IRD build, sometimes the iso header length was too big.\r\nAdd : Decrypt EDAT/SDAT.\r\nFix : JB md5 check, it removes the ultimate dot from filename. See: https://www.psx-place.com/threads/34448\r\nAdd : Dump files for redump.org. It generates the same files as GetKey-r2-GameOS.\r\nFix : Freeze when creating directory inside ntfs/exFAT devices. (bug introduced in v1.39)\r\nAdd : DynaRec by IngPereira and DeanK. Tested with ps3sx https://github.com/Zarh/ps3sx\r\nFix : Issue with IRD build on region hashes and Data2.\r\nAdd : TranslateMGZ, it's a tools to translate ManaGunZ with LibreTranslate API.\r\nAdd : Flow3D setting to align game boxes.\r\nAdd : Flow3D setting to adjust gap between game boxes.\r\nChange : Flow3D, I increased the zoom of the selected game case (press L3).\r\nFix : Square picture 320x320 used by webMAN MOD and sman in XMB won't be stretched anymore.\r\nAdd : PS3 hdd unlock by 3141card. Go to Setting>System>Hdd0 unlock.\r\n\r\nNotes:\r\n(1) This is mostly for damaged disc, some sectors might be unreadable because of scratches.\r\nIt will try to read the damaged sector 30 times. You can change the amount of attempts in settings.\r\nIf it's still no readable, the process will stop or continue according to what is set in settings.\r\n(2) I removed it because I don't see the point of having this file alone, I didn't find any tool using it.\r\nTo have a backup with an embedded 3k3y header go to \"Settings/Blu-Ray dumper\" and enable \"Include 3k3y header\".\r\n\r\nSpecial Note about IRD database:\r\n- The database won't accept upload of ird made by a version older than 1.41.\r\n- You can download IRD on : http://ps3ird.free.fr\r\n\r\nMD5:\r\n7693629675c2f4d3f8986bae1c314903  FileManager_v1.41.pkg\r\n046cb58d5bd59cbfda7dc7f4e214c3cb  ManaGunZ_v1.41.pkg\r\n",
-   "downloads": 275448
+   "downloads": 275512
   }
  },
  "multiman-mod": {
@@ -1100,7 +1100,7 @@
    "tag": "multiMAN",
    "date": "2024-08-09",
    "notes": "<a href=\"https://github.com/aldostools/Resources/releases/multiMAN\"><img src=\"https://github.com/user-attachments/assets/e4c4c5c6-f6b2-47d9-828d-f1fbb71d3b47\" width=\"640\" border=0></a>\r\n\r\n![Downloads](https://img.shields.io/github/downloads/aldostools/resources/Addons/total?logo=github&label=GitHub%20Downloads)  ![Brewology](https://img.shields.io/badge/Brewology_Downloads-1.55M-8A2BE2)\r\n\r\n📦 [multiMAN MOD](https://github.com/aldostools/Resources/releases/download/Addons/multiMAN.pkg) - Adds support for exFAT and NTFS. Compatible with HEN and CFW🆕 \r\n📦 [Install multiMAN Animated Backgrounds.pkg](https://github.com/aldostools/Resources/releases/download/multiMAN/Install.multiMAN.Animated.Backgrounds.pkg) - 10 Animated Backgrounds🆕 \r\n📦 [Install multiMAN Animated Waves.pkg](https://github.com/aldostools/Resources/releases/download/multiMAN/Install.multiMAN.Animated.Waves.pkg) - 10 Waves Backgrounds (!! Replaces Animated Backgrounds !!) 🆕 \r\n📦 [multiMAN Themes Pack](https://archive.org/download/multiman-theme/multiman%20theme.pkg) - 80 multiMAN Themes in a single PKG\r\n🔗 [ps3netsrv](https://github.com/aldostools/ps3netsrv/releases) - Remote server application for PS3 content\r\n\r\n<hr>\r\n💡 <b>If you like webMAN MOD, then feel free to contribute with a *small donation</font>*, I'd really appreciate it!<BR>\r\n&nbsp;  &nbsp; &nbsp;Invite me a coffee at <a href=\"https://ko-fi.com/aldostools\">ko-fi.com/aldostools</a> or donate at <a href=\"https://www.paypal.me/aldostools\">paypal.me/aldostools</a>\r\n<hr>\r\n<a href=\"http://ps3.aldostools.org/links.html\"><b>Download:</b></a> <a href=\"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg\">Covers Pack [PS3]</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg\">Covers Pack [PSX/PS2]</a> &bull; <a href=\"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_CE.pkg\">Retro Arch CE</a> &bull; <a href=\"https://ps3.aldostools.org/mm.html\">Themes</a>  &bull; <a href=\"https://store.brewology.com/multiman.php\">More</a>",
-   "downloads": 7247
+   "downloads": 7255
   }
  },
  "neon-lounge": {
@@ -1132,7 +1132,7 @@
    "tag": "v0.2.0.0a",
    "date": "2026-11-05",
    "notes": "## Changes since v0.1.0.0c\n\nThis release contains the 118 commits added to `main` after v0.1.0.0c, including the following feature work and its follow-up fixes/tests.\n\n- **Training dialogue and scripted audio:** restore `sounddone` callbacks for PCM and streamed sound-effect voices, assign stable callback channels, and make script sound-state queries check the active mixer voice/stream. Failed sound starts report a non-playing channel so dialogue scripts do not wait indefinitely.\n- **Aim-assist controls:** move the physical toggle to edge-triggered R1, show ON/OFF feedback through the normal center-print UI, and remove the separate CGame overlay.\n- **Renderer SMP and frame-state isolation:** add separate front-end/back-end frame storage, double-buffer scene data, snapshot per-view and frame identifiers, isolate view-dependent backend state, and dispatch command batches to the PS3 render worker. `r_smp` defaults to enabled on PS3; failed worker startup retains the synchronous fallback.\n- **Texture and material handling:** add native RSX S3TC DXT1, DXT3 and DXT5 uploads, support the GL1 `GL_BLEND` texture-environment mode, and render additive multitexture stages in two depth-coherent passes. Dynamic-light scratch data is separated by frame.\n- **Omaha Beach profiling and renderer memory:** add FPS/backend timing, direct-XDR versus copied-vertex counters, command/surface-builder, swap and `qglFinish` timings, and game-frame phase timings for events/scripts, actor pre-animation, navigation, bots, entities/AI/physics and post-entity work. The vertex ring is 8 MiB in cacheable IO-mapped main memory (two 4 MiB frame segments), separate from the 4 MiB RSX command buffer. TIKI skeletal skinning caches per-mesh global-to-local bone indices.\n- **DualShock 3 analog response:** use a radial right-stick deadzone and rescale remaining travel while preserving diagonal direction. The archived `ps3_right_stick_deadzone` setting defaults to 12 and is clamped to 0–64; regression tests cover continuity, monotonicity, polarity, diagonals and saturation.\n- **Save-archive streaming and safer replacement:** stream PS3 saves through a 64 KiB staging buffer, preserve random-access backpatches with flush/seek, and write to `.ps3tmp` before flushing, closing and renaming a complete save into place. This removes the former large contiguous archive-buffer allocation while preserving archive ordering/version and reader compatibility. Typed-field mismatch logs include byte offset and object classname where available.\n- **CGame teardown and checkpoint diagnostics:** release retained special-effect command events before resetting the event allocator, and add checkpoint snapshot/emitter-list diagnostics to help investigate remaining state/lifetime faults.\n- **Build and regression coverage:** expand checks for sound callback routing, R1/center-print behavior, SMP frame isolation, blend/additive material paths, right-stick math, archive behavior, multi-title staging and renderer memory. CI builds and links Allied Assault, Breakthrough and Spearhead and verifies standard plus GNPDRM packages for all three.\n\nThe SPUKit streamed-audio mixer is included as an opt-in experimental build path and is not enabled in the standard release configuration. Renderer SMP is PPU-side worker threading, not SPE renderer offload.\n\n## Validation\n\nThe release job publishes only after the three-title PS3 build, regression tests, staging checks and six non-empty package outputs have succeeded. Physical-console testing is still required for long-session performance, checkpoint/save/reload behavior and the experimental SPU audio path.\n",
-   "downloads": 92
+   "downloads": 93
   }
  },
  "pcstream": {
@@ -1148,7 +1148,7 @@
    "tag": "v1.10",
    "date": "2026-11-26",
    "notes": "PCStream-PS3 v1.10 - by Richard (Saber)\n\nStream your PC games to your PS3. PCStream-PS3 is a Moonlight client for the PlayStation 3: pair it with Sunshine on your PC and play your PC library on the console - hardware H.264 decoding, DualShock 3 input forwarded to the PC, and full game audio, all over your home network.\n\nWHAT'S NEW IN v1.10\n- PRE-CONNECT MENU: PCStream now opens on a menu instead of connecting blind. CONNECT, WAKE PC & CONNECT, or WAKE PC - plus your stream settings, all before the stream starts.\n- RESOLUTION: stream at 720p or a true 1080p - your pick, saved between launches.\n- BITRATE: 10 to 40 Mbps, saved between launches. Higher = sharper picture, more network load.\n- FRAME RATE: 30 or 60 fps, saved between launches.\n- WAKE-ON-LAN: wake your PC from the PS3. WAKE PC & CONNECT sends the wake packet and connects as soon as the PC answers.\n\nREQUIREMENTS\n- PS3 with CFW or HEN\n- A PC running Sunshine on the same network, paired with PCStream (pair once, it remembers)\n- For Wake-on-LAN: PC wired by Ethernet with wake enabled in Windows/BIOS (wake from sleep works; wake from a full shutdown depends on your PC's Fast Startup setting)\n\nCONTROLS\n- Menu: Up/Down choose, Left/Right adjust, X confirm, Circle quit\n- In a stream: PS button or START+SELECT+L1+R1 quits; Circle is the game's B button while streaming\n\nSupport my PS3 homebrew: https://paypal.me/iphoneuser1111\n",
-   "downloads": 57
+   "downloads": 58
   }
  },
  "ps-dashboard": {
@@ -1164,7 +1164,7 @@
    "tag": "latest",
    "date": "2026-11-18",
    "notes": "Install PS_Dashboard.pkg with the PS3 Package Installer. Built with the June 2026 PS3 toolchain (GCC 7.2).",
-   "downloads": 207
+   "downloads": 208
   }
  },
  "ps2-widescreen": {
@@ -1180,7 +1180,7 @@
    "tag": "v0.2-beta",
    "date": "2026-11-23",
    "notes": "PS2 Widescreen Manager v0.2-beta — Fase 3o plus the CONFIG database blob.\r\n\r\n### New\r\n- Patch status ignored: widescreen patch lines the database leaves off (`patch=0`) now work — 129 games that previously showed no widescreen, including Need for Speed Undercover (USA)\r\n- CONFIG database now ships in the repo as a base64 blob (`data/configdb.b64`) — a fresh clone builds without a separate CONFIG download\r\n\r\n### Status\r\n- Tested on CFW; HEN has not been tested\r\n- Back up your game images before patching an ISO — ISO patching writes to the game file (restore with Start again via the `.wsrest` backup)\r\n\r\n### Note\r\n- The `.CONFIG` hook targets Sony's `ps2_netemu` only; for backward-compatible emulators patch the ISO directly, or use `ps2_netemu` with all its limitations.",
-   "downloads": 165
+   "downloads": 166
   }
  },
  "puffle3": {
@@ -1196,7 +1196,7 @@
    "tag": "V1.08",
    "date": "2026-11-08",
    "notes": "THIS IS A VERY UNSTABLE AND EXPERIMENTAL BUILD, PLS REPORT ALL BUGS FOUND ",
-   "downloads": 109
+   "downloads": 110
   }
  },
  "racman": {
@@ -1260,7 +1260,7 @@
    "tag": "v0.5.2",
    "date": "2020-04-21",
    "notes": "v0.5.2 - fix ntfs and ex/fat mount/unmount on both USB ports",
-   "downloads": 99442
+   "downloads": 99514
   }
  },
  "spotify-ps3": {
@@ -1276,7 +1276,7 @@
    "tag": "v1.0.0",
    "date": "2026-10-19",
    "notes": "Spotify Connect receiver for PS3 (title ID SPPS30000).\r\n\r\n- Pick \"PS3\" in the Spotify app's device list to play on the console\r\n- Music player with focus mode and the phone's queue as Up Next\r\n- Synced lyrics (Spotify, LRCLIB fallback); Triangle toggles\r\n- 96/160/320 kbps quality, Sign out in Settings\r\n\r\nInstall: copy the .pkg to the PS3 and install it from Package Manager.",
-   "downloads": 841
+   "downloads": 846
   }
  },
  "tee-benchmark": {
@@ -1324,7 +1324,7 @@
    "tag": "v4.0.3",
    "date": "2026-12-16",
    "notes": "**Downloads in the video's own formats, more for the XMB, and a fix for VP9 videos.**\n\n- **Fixed: VP9 videos (1440p, 4K) stopped about a second before their end** with the loading circle, and only\n  stepping back let them finish. The player took the end of the video for a slow connection; it now plays the last\n  pictures out and goes on to the next video.\n- **Downloads list the video's own formats.** R3 asks YouTube which formats it has for the video and lists every one\n  the PS3 plays - size, frame rate, codec and how big the download is, for example\n  `3840 × 2160 · 60 fps · VP9  904 MB` or `854 × 480 · 24 fps · H.264  10 MB`. 24, 25, 30, 50 and 60 fps and unusual\n  sizes show as they are, and the one you pick is downloaded exactly so, into the Downloads page.\n- **For the XMB: 720p, and the sound alone.** Below the list: up to 1080p, **720p** (720p60 for a 60-fps video) and\n  480p as MP4 for the XMB's Video column, and **Sound only**: YouTube's own AAC sound (128 kbit/s), not converted, as\n  an M4A for the XMB's **Music** column. (YouTube has no 192 kbit/s, and an MP3 would only be a conversion of the same\n  sound - bigger, not better.)\n- The welcome page lists what is new since V4.0.0.\n\nComing from V4.0.0? V4.0.2 brought age-restricted videos (when signed in), Account > Channel, the fix for videos that\nstopped after a minute and TEE VP9 0.4.12 - all of it is in here.\n\nWhat was tried where, and every test build behind it, is in the CHANGELOG.\n\nOne package for PS3HEN, CFW and DEX. Install it over the old version: your subscriptions, history, sign-in, downloads\nand settings stay.\n\nUpdates & more from TEE: [linktr.ee/theersysending](https://linktr.ee/theersysending)\n",
-   "downloads": 2193
+   "downloads": 2204
   }
  },
  "tee-witch": {
@@ -1340,7 +1340,7 @@
    "tag": "v1.0.0",
    "date": "2026-11-22",
    "notes": "Used on real consoles before release: TEE's DEX and CFW consoles, and a PS3HEN console. Full history in [CHANGELOG.md](https://github.com/TheErsysEnding/TEE-Witch-PS3/blob/v1.0.0/CHANGELOG.md).\n\nLive streams, past broadcasts and clips from Twitch on your PlayStation 3, up to 1080p at 60 frames a second, in 22 languages. Homebrew for PS3HEN, CFW and DEX, built on the engine of [TEE Vanced PS3](https://github.com/TheErsysEnding/TEE-Vanced-PS3).\n\n## What it does\n\n- **Live streams up to 1080p60** - the TEE Decoder plays them on the SPEs of the Cell, 1080p60 and 720p60 at the full 60 frames a second. R3 shows the stats (decoder, resolution, frames a second, bit rate).\n- **Auto quality** - a stream opens in what your connection carried last time and changes by itself: down as soon as segments come too slowly, up one step at a time once there is room. START > Quality has Auto first; a quality you choose there or in Settings stays for every stream, video and clip.\n- **Browse** - the most watched live streams, the top 100 categories and their streams, search for channels and categories. Region shows Live and a category's streams in one language. As a grid or as a list (SELECT).\n- **Channel pages** - Overview, Videos and Clips (L1/R1). Past broadcasts play with a time bar: Left/Right seek 10 s (held, faster and faster), L1/R1 five minutes. Clips: the most watched of the last 24 hours, 7 days, 30 days or all time (Triangle), with who clipped them.\n- **Sign in with a code** - enter it on twitch.tv/activate on your phone or PC, no password on the console. Then you get Following (the channels you follow that are live), clips from the live player (Square) and an account page with your picture, followers and Sign out.\n- **22 languages** - English, Deutsch, Español, Français, Italiano, Português (Brasil), Polski, Türkçe, Nederlands, Svenska, Čeština, Română, Magyar, Ελληνικά, Русский, Українська, Tiếng Việt, Bahasa Indonesia, 日本語, 한국어, 简体中文 and العربية. Chosen at the first start, changed in Settings > Language. Japanese, Korean and Chinese use the console's own font.\n- **A menu on the left on every page** - D-pad Left or START opens it; hold Up or Down to move faster, in every list and menu.\n- **A welcome page** at the first start, in your language. Triangle in Settings shows it again.\n\n## In the works\n\nLive streams in 1440p at 60 frames a second - and maybe 4K at 30.\n\n## Not there (yet)\n\n- Following or unfollowing a channel from the app: Twitch shut that off for apps other than its own in 2021.\n- No chat yet.\n- Lists show the first page Twitch gives, no further pages.\n\n## Installing\n\nInstall `TEE-Witch-PS3-V1.0.0-HEN-CFW.pkg` with Package Manager > Install Package Files. One package for PS3HEN, CFW and DEX: the EBOOT is a real NPDRM SELF (free license), signed the way TEE Vanced's is.\n\nTEE Witch is not affiliated with Twitch Interactive or Sony Interactive Entertainment. It plays what Twitch serves any viewer; nothing is copy-protected, and nothing of that kind is worked around. The source is under the Apache License 2.0, see [NOTICE](https://github.com/TheErsysEnding/TEE-Witch-PS3/blob/v1.0.0/NOTICE).\n\nMore from TEE: [linktr.ee/theersysending](https://linktr.ee/theersysending)\n\nSHA256 `dea1494222ccd96e779343db2917d24f6f77e78c153bfe57fa2eec85c6a29af5` (TEE-Witch-PS3-V1.0.0-HEN-CFW.pkg)\n",
-   "downloads": 266
+   "downloads": 267
   }
  },
  "vlaunchself": {
@@ -1388,7 +1388,7 @@
    "tag": "v1",
    "date": "2022-06-30",
    "notes": "",
-   "downloads": 140
+   "downloads": 144
   }
  },
  "pkg-manager": {
@@ -1404,7 +1404,7 @@
    "tag": "v2.5.3",
    "date": "2026-12-23",
    "notes": "### Changes\n\n* Fixed \"The list's licence is not valid\" stopping some downloads. If a list has text in place of a licence, the title now downloads.\n* If no licence is found, PKG Manager tells you the game may not start without one.\n\n### Install\n\nTo update on PS3, open **Settings → System → Software update** and follow the on-screen instructions.\n\nFor a fresh install, download `PKGManager.pkg` from Assets below.\n\n- **PS3** — Copy the package to the root of a FAT32 USB drive or to `/dev_hdd0/packages/`. On the XMB, select **Game → Package Manager → Install Package Files** and choose the package. Launch PKG Manager from **Network**.\n- **RPCS3** — Choose **File → Install Packages/Raps/Edats** and select the package.\n\n### Desktop apps (Linux, Windows, macOS)\n\nThe same app for computers, to browse the lists and download packages to the computer (it installs nothing; copy the packages to the PS3 yourself). Vanilla: no keys and no lists set up. Each archive has a README.txt.\n\n- `PKGManager-2.5.3-linux-x86_64.tar.gz`\n- `PKGManager-2.5.3-macos-arm64.zip`\n- `PKGManager-2.5.3-windows-x86_64.zip`\n\n### Source code\n\nThe complete corresponding source for this package is the tag [v2.5.3](https://github.com/HunterBowTen/ps3-pkg-manager/tree/v2.5.3) (GPL-3.0-or-later; licences and attribution in NOTICE and licenses/).\n",
-   "downloads": 2506
+   "downloads": 2563
   }
  },
  "ps3mio": {
@@ -1420,7 +1420,7 @@
    "tag": "v0.9.6",
    "date": "2026-12-10",
    "notes": "# ps3mio v0.9.6\n\n> [!IMPORTANT]\n> **The next update, v1.0, will be released in about a week. It will be tested on a real PS3 and will fix all the previous bugs.**\n\n> [!CAUTION]\n> **Please help me improve this app!**\n>\n> **If a bug happens:**\n>\n> 1. **Press \"Enable log\" at the bottom of the app settings (Settings > Advanced). The app will exit.**\n> 2. **Open the app again. The log is now enabled for this session.**\n> 3. **Trigger the bug.**\n> 4. **Copy the log from `/dev_hdd0/game/PS3M00001/USRDIR/ps3mio/log.txt` to your device.**\n> 5. **The log turns off by itself when you exit the app.**\n>\n> **Send your issues on the [Issues page](https://github.com/akram-vzx/ps3mio/issues) together with the log file.**\n\n## Files\n- `ps3mio.pkg` - the PS3 package.\n\n## What is in it\n- Stremio-style interface: Board, Discover, Library, Search, Addons, Settings.\n- Login with your Stremio account and your own addons.\n- Torrent streaming with a 10 second buffer before playback starts and after every stall.\n- Arabic and English text with joined Arabic letters and right-to-left order, in the interface and in subtitles.\n- Stremio-style player: layout, icons and clock.\n- Continue Watching like Stremio (also items played without being added to the library, newest first) with a progress bar on each poster.\n- Yellow check on watched episodes of a series.\n- Stream rows show codec, seeders and file size.\n- The PS3 package now installs under its own ID (PS3M00001), so it no longer replaces Movian-Next. Uninstall the older ps3mio build first.\n- Posters that did not load on Android now load (no flickering).\n- Login with phone: QR code page, the code is renewed every 2 minutes.\n- Stream rows show \"Seeders: N\".\n- Arabic subtitles: punctuation marks (? ! .) follow the right-to-left order.\n- Network requests that the server resets (\"Connection was reset by peer\") are retried automatically, and failures are written to the log.\n- Subtitle language settings in the app settings: preferred language, second preferred language, and an option to show only the preferred languages.\n- A circular buffering indicator: the percentage counts up smoothly and moves as soon as peers connect and data arrives.\n- Subtitle options inside the player: offset (100 ms steps), size, white or yellow, outline and shadow.\n\n## Notes\n- Built from the same sources as the Android test build. Please report problems in the Issues tab.\n- The NTFS driver (reading NTFS-formatted USB drives) is left out of this build. Streaming over the network is not affected.\n- The Android APK is not part of the releases. It is built by the \"Engine - Android APK\" workflow and found under Actions > Artifacts.\n",
-   "downloads": 754
+   "downloads": 758
   }
  },
  "saberupdate": {
@@ -1452,7 +1452,7 @@
    "tag": "191-3541f8d",
    "date": "2026-09-11",
    "notes": "# Release 191-3541f8d Notes\r\n\r\n**Cell Stream — 191-3541f8d**\r\n- New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on your phone or PC, and the games on your account appear as a grid of store artwork. Press X on one and it starts.\r\n- The PS3 does all of it. Nothing is installed on a PC, nothing relays through one, and the console is not pretending to be a browser. It signs in, negotiates the connection, decrypts the stream and decodes the video itself.\r\n- The controller works as an Xbox pad, triggers included: L2 and R2 are pressure-sensitive, so a racing game gets the whole range of the pedal rather than on or off.\r\n- Search a long library with Triangle. The on-screen keyboard is the console's own.\r\n- Start and Select together leave a game and go back to the list. Circle from the list goes back to the two buttons.\r\n- Picture size toggles between 720p and 1080p with Square, and the choice is remembered for next time.\r\n- Sign-in is remembered, so later launches go straight to the game list.\r\n\r\n**Yo! Player — 191-3541f8d**\r\n- Videos play again. Google capped the client the app was using to about a minute of video on 26 August, so everything froze a minute in. It now identifies itself as the Apple Vision Pro client, which is not capped. Thanks to TheErsysEnding for finding it.\r\n- Then YouTube stopped honouring ordinary byte-range requests on its media servers, which broke opening a video at all. The app now asks for one window of the file at a time, the way YouTube's own players do, sized from the video's real bitrate.\r\n- Live streams work again too. They need a different client from normal videos, so the app now uses one for live and the other for everything else.\r\n- Square switches between 720p and 1080p while a video plays. The new size shows briefly in the corner and is remembered for the next video and for downloads. Not available on live streams.\r\n- The stats overlay shows the current bitrate.\r\n- A media address that has been refused is now given up on after one line in the log. It used to retry for a minute, several times a second, against a server that was never going to say yes.\r\n- Accented characters show properly. Polish and other eastern european letters were missing throughout, reported by jolek on psx-place. Two separate causes: the app opened a font with no such letters, and the code reading YouTube's reply threw away every character above plain English, so video titles lost letters. It now uses the SDK's LATIN2 fontset, which also covers Czech, Hungarian, Romanian, Turkish and Greek.\r\n\r\n**Cheat Menu — 191-3541f8d**\r\n- New in-game stats counter: frame rate with a small graph of the last few seconds, plus core and memory clocks and CPU and RSX temperatures. Useful when deciding whether an overclock is actually buying anything.\r\n- A Stats tab controls what it shows and where it sits.\r\n- It only appears in games, never on the XMB, and when it is off it costs nothing at all.\r\n\r\n**Simple CD Info — 191-3541f8d**\r\n- The album lookup has moved off port 80. It used to take the port for itself, which stopped webMAN's web server from starting. Both can now run at once.\r\n- Works on HEN as well as CFW. The old approach patched live system code, which HEN checks; it now changes only data, which HEN allows. The symptom was a black screen on the next game launch.\r\n\r\n**All plugins — 191-3541f8d**\r\n- Plugins no longer freeze the console when HEN is enabled. The kernel waits on a plugin's startup code and the way it was finishing locked HFW 4.93 solid the moment HEN was turned on. All five load properly now.\r\n- Shipped plugins are smaller: debug information is stripped before signing, matching what the webMAN plugins ship.\r\n\r\n**File Manager — 191-3541f8d**\r\n- L1 sorts the listing by name, size or modified time, each one ascending then descending. The column being sorted shows an arrow, folders stay above files, and the choice is remembered for the next launch.\r\n\r\n**Thermal Bench — 191-3541f8d**\r\n- The load steps now stress a different part of the chip at each step rather than more of the same. On the CELL dial that is vector maths, then scalar maths, then memory traffic. The old steps had nothing left to gain past the second, because the CPU only has two hardware threads.\r\n- The SPU load was rewritten so both of each SPU's pipelines issue every cycle, and the graphics load now works the texture units and video memory as well as the geometry.\r\n- Two rows of button hints, the three load toggles on their own row, and the graph now uses whatever height is left.\r\n- The shapes of the burn loops come from cellmark, credited in the README with the measurements they were chosen from.\r\n\r\n**Theme Studio — 191-3541f8d**\r\n- A scene that will not build now says why. The compiler's own error lines are shown rather than just \"RAF Compiler Failed\", and a scene over the console's limits gets one plain line saying how far over it is.\r\n- A model file with a space in its name no longer breaks the build. The compiler's sub-tools do not quote paths; staged copies are renamed for it, and your own files are left alone.\r\n- An object the preview cannot draw is named in the log and marked red in the list, instead of vanishing silently and making the editor look like it only shows one model.\r\n- Saving over an existing project is refused while a file it references is missing, because the copy inside the project is usually the only one left.\r\n- Scenes build into a scratch folder, so build leftovers stop getting packed into the project file.\r\n- Models exported from Blender stand up the right way on the console. They were arriving lying on their side while the editor showed them upright, so every imported model looked wrong on the TV and right in the preview. The editor's fix for this had never worked, because the compiler ignores the part of the file it was written into.\r\n- The preview matches the TV much more closely. The space around a 3D scene is black, as the console draws it, rather than dark blue. Flat-textured objects are solid, where they used to be see-through and washed out. Lights are as bright as the scene asks for rather than always full strength, and lit surfaces catch a highlight.\r\n- A build that fails says what happened. It gives the compiler's own account, how it ended, and which files it had written before it stopped, so you can see the step it died on. It used to print a row of dashes.\r\n- A build leaves one .p3t next to your project and nothing else. It works in a scratch folder while it runs, so a project stored in a folder with a space in its name builds too.\r\n\r\n**Swarm — 191-3541f8d**\r\n- A full tutorial with screenshots, covering first launch, searching, downloading, the VPN settings and secure delete. Swarm itself arrived in the last release.\r\n\r\n**Repository — 191-3541f8d**\r\n- Sponsor links on the repo page: GitHub Sponsors, Ko-fi and Liberapay.\r\n- Credits and the NOTICE file are now accurate and complete across every project. Two things were wrong rather than missing: a vendored decoder was credited to the wrong author, and two vendored libraries were not listed at all. GreenVita by Day-OS, and Greenlight and xbox-xcloud-player by unknownskl, are credited for the Xbox Cloud work.\r\n",
-   "downloads": 500
+   "downloads": 501
   }
  },
  "vectra-storage": {
@@ -1468,7 +1468,7 @@
    "tag": "v1.1.0",
    "date": "2026-12-23",
    "notes": "﻿# Vectra Storage v1.1.0\n\nActualización centrada exclusivamente en la **identidad visual Y2K HUD**, regeneración de assets en alta resolución, animaciones más fluidas y alineación estricta con la disciplina de renderizado PS3 / 60 FPS (sin cambios en lógica funcional).\n\n## Novedades principales\n- **Alineación exacta al sistema HUD Y2K:** inversión binaria en shell (#FFFFFF / #050608), barra de foco (SURFACE_FOCUS, 1px especular interno, borde 2px #DCE2EC, barra izquierda 6px y muesca derecha 4px), superficies planas sin sombras/glows difusos, [ ? ] en *empty states*, doble marco en selector de 16 acentos y *splash screen boxless* (48px, 480x1px, 88x3px, 1.7s / 220ms, dim 45%).\n- **Assets regenerados en alta resolución (\tools/gen_hud_assets.py):** ICON0.PNG, ui_glyphs_ds3_sheet.png (640×480), ui_frame_hud_chamfer.png, ui_frame_hud_cross.png, ui_radar_rings.png (512×512), ui_nav_icons.png (1024×128) y ui_gauge_sheet.png (768×768).\n- **Animaciones y fluidez:** constantes exactas de resorte (\tab 920/0.92, \rail_y 960/0.92, \rail_w/drawer 780/0.94, modal/\trans 820/0.94), *cross-fade* en transiciones, correcciones de dt en rail expandido, toast, drawer y modal.\n- **Vistas pulidas:** *scrollbars*, *KPI tiles*, indicadores radiales en Resumen/Salud/Térmica y medidores proporcionales en Explorer/Juegos.\n\n## Artefacto\n- VECT000009.pkg (4 699 008 bytes, UP0001-VECT00001_00-0000000000000000)\n- Verificado en PS3 real (4.93 CEX PS3HEN 3.7.1): \u000berify_syscalls: PASS (55 syscalls distintos), \r2off stubs: 0.\n\n## Apoyar el proyecto\nSi este proyecto te resulta útil, puedes apoyar su desarrollo aquí: https://paypal.me/nopeman321\n\n<!-- readme-trilingue -->\n\n---\n\n## Documentación · Documentation · Documentação\n\n- **English:** [README.md](https://github.com/nopeman321/vectra-storage-ps3/blob/main/README.md)\n- **Español:** [README.es.md](https://github.com/nopeman321/vectra-storage-ps3/blob/main/README.es.md)\n- **Português (Brasil):** [README.pt-BR.md](https://github.com/nopeman321/vectra-storage-ps3/blob/main/README.pt-BR.md)\n\nLos tres README también están adjuntos a este release como assets (`README.md`, `README.es.md`, `README.pt-BR.md`).\nThe three READMEs are also attached to this release as assets (`README.md`, `README.es.md`, `README.pt-BR.md`).\nOs três READMEs também estão anexados a este release como assets (`README.md`, `README.es.md`, `README.pt-BR.md`).\n",
-   "downloads": 94
+   "downloads": 98
   }
  },
  "yo-player": {
@@ -1484,7 +1484,7 @@
    "tag": "191-3541f8d",
    "date": "2026-09-11",
    "notes": "# Release 191-3541f8d Notes\r\n\r\n**Cell Stream — 191-3541f8d**\r\n- New Xbox Cloud mode. The app now opens on two buttons, PC Streaming or Xbox Cloud. Pick Xbox Cloud, sign in with a Microsoft account by typing a short code on your phone or PC, and the games on your account appear as a grid of store artwork. Press X on one and it starts.\r\n- The PS3 does all of it. Nothing is installed on a PC, nothing relays through one, and the console is not pretending to be a browser. It signs in, negotiates the connection, decrypts the stream and decodes the video itself.\r\n- The controller works as an Xbox pad, triggers included: L2 and R2 are pressure-sensitive, so a racing game gets the whole range of the pedal rather than on or off.\r\n- Search a long library with Triangle. The on-screen keyboard is the console's own.\r\n- Start and Select together leave a game and go back to the list. Circle from the list goes back to the two buttons.\r\n- Picture size toggles between 720p and 1080p with Square, and the choice is remembered for next time.\r\n- Sign-in is remembered, so later launches go straight to the game list.\r\n\r\n**Yo! Player — 191-3541f8d**\r\n- Videos play again. Google capped the client the app was using to about a minute of video on 26 August, so everything froze a minute in. It now identifies itself as the Apple Vision Pro client, which is not capped. Thanks to TheErsysEnding for finding it.\r\n- Then YouTube stopped honouring ordinary byte-range requests on its media servers, which broke opening a video at all. The app now asks for one window of the file at a time, the way YouTube's own players do, sized from the video's real bitrate.\r\n- Live streams work again too. They need a different client from normal videos, so the app now uses one for live and the other for everything else.\r\n- Square switches between 720p and 1080p while a video plays. The new size shows briefly in the corner and is remembered for the next video and for downloads. Not available on live streams.\r\n- The stats overlay shows the current bitrate.\r\n- A media address that has been refused is now given up on after one line in the log. It used to retry for a minute, several times a second, against a server that was never going to say yes.\r\n- Accented characters show properly. Polish and other eastern european letters were missing throughout, reported by jolek on psx-place. Two separate causes: the app opened a font with no such letters, and the code reading YouTube's reply threw away every character above plain English, so video titles lost letters. It now uses the SDK's LATIN2 fontset, which also covers Czech, Hungarian, Romanian, Turkish and Greek.\r\n\r\n**Cheat Menu — 191-3541f8d**\r\n- New in-game stats counter: frame rate with a small graph of the last few seconds, plus core and memory clocks and CPU and RSX temperatures. Useful when deciding whether an overclock is actually buying anything.\r\n- A Stats tab controls what it shows and where it sits.\r\n- It only appears in games, never on the XMB, and when it is off it costs nothing at all.\r\n\r\n**Simple CD Info — 191-3541f8d**\r\n- The album lookup has moved off port 80. It used to take the port for itself, which stopped webMAN's web server from starting. Both can now run at once.\r\n- Works on HEN as well as CFW. The old approach patched live system code, which HEN checks; it now changes only data, which HEN allows. The symptom was a black screen on the next game launch.\r\n\r\n**All plugins — 191-3541f8d**\r\n- Plugins no longer freeze the console when HEN is enabled. The kernel waits on a plugin's startup code and the way it was finishing locked HFW 4.93 solid the moment HEN was turned on. All five load properly now.\r\n- Shipped plugins are smaller: debug information is stripped before signing, matching what the webMAN plugins ship.\r\n\r\n**File Manager — 191-3541f8d**\r\n- L1 sorts the listing by name, size or modified time, each one ascending then descending. The column being sorted shows an arrow, folders stay above files, and the choice is remembered for the next launch.\r\n\r\n**Thermal Bench — 191-3541f8d**\r\n- The load steps now stress a different part of the chip at each step rather than more of the same. On the CELL dial that is vector maths, then scalar maths, then memory traffic. The old steps had nothing left to gain past the second, because the CPU only has two hardware threads.\r\n- The SPU load was rewritten so both of each SPU's pipelines issue every cycle, and the graphics load now works the texture units and video memory as well as the geometry.\r\n- Two rows of button hints, the three load toggles on their own row, and the graph now uses whatever height is left.\r\n- The shapes of the burn loops come from cellmark, credited in the README with the measurements they were chosen from.\r\n\r\n**Theme Studio — 191-3541f8d**\r\n- A scene that will not build now says why. The compiler's own error lines are shown rather than just \"RAF Compiler Failed\", and a scene over the console's limits gets one plain line saying how far over it is.\r\n- A model file with a space in its name no longer breaks the build. The compiler's sub-tools do not quote paths; staged copies are renamed for it, and your own files are left alone.\r\n- An object the preview cannot draw is named in the log and marked red in the list, instead of vanishing silently and making the editor look like it only shows one model.\r\n- Saving over an existing project is refused while a file it references is missing, because the copy inside the project is usually the only one left.\r\n- Scenes build into a scratch folder, so build leftovers stop getting packed into the project file.\r\n- Models exported from Blender stand up the right way on the console. They were arriving lying on their side while the editor showed them upright, so every imported model looked wrong on the TV and right in the preview. The editor's fix for this had never worked, because the compiler ignores the part of the file it was written into.\r\n- The preview matches the TV much more closely. The space around a 3D scene is black, as the console draws it, rather than dark blue. Flat-textured objects are solid, where they used to be see-through and washed out. Lights are as bright as the scene asks for rather than always full strength, and lit surfaces catch a highlight.\r\n- A build that fails says what happened. It gives the compiler's own account, how it ended, and which files it had written before it stopped, so you can see the step it died on. It used to print a row of dashes.\r\n- A build leaves one .p3t next to your project and nothing else. It works in a scratch folder while it runs, so a project stored in a folder with a space in its name builds too.\r\n\r\n**Swarm — 191-3541f8d**\r\n- A full tutorial with screenshots, covering first launch, searching, downloading, the VPN settings and secure delete. Swarm itself arrived in the last release.\r\n\r\n**Repository — 191-3541f8d**\r\n- Sponsor links on the repo page: GitHub Sponsors, Ko-fi and Liberapay.\r\n- Credits and the NOTICE file are now accurate and complete across every project. Two things were wrong rather than missing: a vendored decoder was credited to the wrong author, and two vendored libraries were not listed at all. GreenVita by Day-OS, and Greenlight and xbox-xcloud-player by unknownskl, are credited for the Xbox Cloud work.\r\n",
-   "downloads": 1770
+   "downloads": 1773
   }
  },
  "avatar-chat": {
@@ -1612,7 +1612,7 @@
    "tag": "v1.0",
    "date": "2021-02-06",
    "notes": "\r\n",
-   "downloads": 40422
+   "downloads": 40482
   }
  },
  "hexen2": {
@@ -1644,7 +1644,7 @@
    "tag": "v0.2",
    "date": "2020-05-24",
    "notes": "jukebox mode (random playback of all videos)\r\nordered tracks (alphabetically)\r\nmic volume control w/ save/restore to settings file\r\n",
-   "downloads": 7448
+   "downloads": 7452
   }
  },
  "moonlight-cruslan-fork": {
@@ -1660,7 +1660,7 @@
    "tag": "v2.0.0",
    "date": "2026-10-06",
    "notes": "A new look for Moonlight PS3. The streaming engine is unchanged from 1.4.0.\r\n\r\n## What's new\r\n- **PCs are cards.** Each saved PC is a glass card with a status pill (Ready, Not paired, Playing a game), plus Add PC and a Settings card. Triangle opens Options: Connect, Quit game on PC, PC info, Remove PC.\r\n- **Aero look, day and night.** Glossy glass over an aqua sky with an XMB-style wave and bubbles; Night is a darker Aero. Settings > Screen > Theme: Auto / Day / Night.\r\n- **Fits every output.** Menus use a 720-high canvas (1280 wide for 16:9, 960 for 4:3) inside a safe margin.\r\n- **Settings in plain words.** Six sections, a help line under every row, engineer settings under Advanced.\r\n- **Clearer pairing and errors.** A big PIN, what to do next, and the host's own reason when it says no.\r\n- **Log on demand** (SELECT) instead of a permanent pane, and short toasts for events.\r\n- The stats overlay is restyled and shows the same fields.\r\n\r\n## Notes\r\n- The games screen is still a plain list. Box art and a games shelf are planned.\r\n- START still connects to the focused PC.\r\n- Fixed: the letterbox/overscan colour was blue instead of black.\r\n- Existing `config.ini` files keep working; `ui_theme` is the only new key.\r\n\r\n## Status\r\nScreens were checked in the RPCS3 emulator at 1080, 720, 576 and 480 in 16:9 and 4:3 (screenshots in `docs/screenshots/2.0`). **This build has not been tested on a real PS3 and TV yet**, so reports are welcome. Install the `.pkg` with Package Manager as before.",
-   "downloads": 153
+   "downloads": 154
   }
  },
  "openlara": {
@@ -1676,7 +1676,7 @@
    "tag": "v1.0",
    "date": "2026-12-03",
    "notes": "First Release, playable, must provide own files.\r\nLos assets no van dentro del PKG. Se instalan una vez en:\r\n\r\n/dev_hdd0/game/OPENLARA0/USRDIR/data/\r\n├── level/      # TITLE.PHD, LEVEL1.PHD, GYM.PHD, LEVEL2.PHD, ...\r\n├── audio/      # pistas .ogg\r\n├── textures/   # GYMLOAD.PCX, TITLEH.PCX (fondo del título) y texturas del juego\r\n└── video/      # .RPL\r\n\r\nplayable on real ps3",
-   "downloads": 70
+   "downloads": 76
   }
  },
  "orbital": {
@@ -1692,7 +1692,7 @@
    "tag": "orbital2",
    "date": "2026-10-17",
    "notes": "Multiplayer is now next level 1 -> 2 !!!\r\n\r\n<img width=\"1919\" height=\"1006\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a7962451-7755-4277-9ae8-7b65257c9c12\" />\r\n",
-   "downloads": 56
+   "downloads": 59
   }
  },
  "pcsx-rearmed": {
@@ -1708,7 +1708,7 @@
    "tag": "PSXONPS3",
    "date": "2026-11-11",
    "notes": "## UPDATE 11.11.2026. Version 0.4\r\n\r\n- **Detailed release notes are on the main page.**\r\n\r\n## Short summary\r\n\r\n- **New name and added support for LibCrypt games + new menu for memory cards.**\r\n\r\n## Later small update on the same day.....\r\n\r\n- **Fixed some issues with Need For Speed and hardware self-check bugs.**\r\n",
-   "downloads": 1514
+   "downloads": 1516
   }
  },
  "phosphor": {
@@ -1740,7 +1740,7 @@
    "tag": "1.02-PS3",
    "date": "2026-10-31",
    "notes": "- Add left analog stick support, \r\n- remove slow filters/scalers, \r\n- improve Sega CD BIOS detection",
-   "downloads": 378
+   "downloads": 379
   }
  },
  "psu-manager": {
@@ -1772,7 +1772,7 @@
    "tag": "v0.1.84",
    "date": "2026-12-23",
    "notes": "RetroRSX no longer freezes while it updates your game lists, games have colour icons, and the menu tells you when a new version is out.\n\n* **full**: the menu and all 43 cores. Best for most people.\n* **portable**: the menu only. Download the cores you want from Online Updater.\n\n### Added\n\n* **Colour icons for games.** Pixel-art cartridges, discs and floppies for 40 systems replace the plain white shapes, in both Ozone and XMB\n* **New version notice.** When a newer RetroRSX is out, the menu shows what is new and where to get it. Nothing is downloaded by itself. Choose **Skip This Version** to hide it, or turn it off in **Settings > Core > Updater Settings**\n\n### Fixed\n\n* **Freeze while updating game lists.** The PS3 could hang near the end of **Refresh All Playlists** or a content scan and had to be restarted\n* **Stretched menu text.** Letters in lists and boxes were a third too wide, and long text ran past the edge of its box\n\n### Known issues\n\n* Not tested on HEN, only on custom firmware 4.93\n* exFAT drives and 10 of the 45 system and core pairs are not tested on a PS3 yet\n* Loading a save state in mGBA or Beetle VB can freeze: use the game's own saves\n* RetroArch shaders are not supported\n\nIcons: Dot-Art by Yoshi-kun and Tatsuya79, Systematic by baxysquare, from [retroarch-assets](https://github.com/libretro/retroarch-assets).\n",
-   "downloads": 75
+   "downloads": 80
   }
  },
  "srb2kart": {
@@ -1788,7 +1788,7 @@
    "tag": "1.0.1",
    "date": "2026-12-25",
    "notes": "Fixed the crash in Northern District Zone.\n\nPlace your srb2 files inside **/dev_hdd0/data/srb2kart/**. Please check [this](https://github.com/Mayo1970/srb2k-ps3#if-something-does-not-work) if you run into issues.\n",
-   "downloads": 102
+   "downloads": 105
   }
  },
  "tictactoe": {
@@ -1884,7 +1884,7 @@
    "tag": "v1.2.1",
    "date": "2026-12-09",
    "notes": "Novo visual para o capítulo dois! Agora em HD!\r\nNew look for chapter two! Now in HD!\r\n",
-   "downloads": 837
+   "downloads": 843
   }
  },
  "crispy-doom": {
@@ -1916,7 +1916,7 @@
    "tag": "v0.1.0",
    "date": "2026-08-04",
    "notes": "# Fallout 1 (CE Port) for PlayStation 3\r\n\r\nNative PS3 homebrew port of Fallout 1, built on\r\n[Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce).\r\nNo CFW required — PS3HEN is enough. Also runs under RPCS3.\r\n\r\n**These packages contain no game data.** You need a legal copy of Fallout 1\r\n(GOG / Steam / Epic) and must copy its files onto the console after installing.\r\n\r\n## Files\r\n\r\n| File | Target |\r\n|------|--------|\r\n| `fallout1-ce-ps3-hen.pkg` | Real PS3 (PS3HEN) |\r\n| `fallout1-ce-ps3-rpcs3.pkg` | RPCS3 emulator |\r\n\r\nVerify downloads against `SHA256SUMS.txt`.\r\n\r\n## Installing\r\n\r\n**Real console (PS3HEN):**\r\n\r\n1. Copy `fallout1-ce-ps3-hen.pkg` to the root of a FAT32 USB drive.\r\n2. On the console, open Package Installer and install it.\r\n3. Copy your game files (see below), then launch **Fallout 1 (CE Port)**.\r\n\r\n**RPCS3:**\r\n\r\n1. `File → Install Packages`, select `fallout1-ce-ps3-rpcs3.pkg`.\r\n2. Copy your game files into RPCS3's virtual drive at the same path, then boot\r\n   the title.\r\n\r\n## Game data\r\n\r\nCopy these from the root of your PC installation of Fallout 1 into:\r\n\r\n```\r\n/dev_hdd0/game/FALL1CE00/USRDIR/\r\n    ├── MASTER.DAT\r\n    ├── CRITTER.DAT\r\n    ├── DATA/\r\n    └── fallout.cfg      (optional)\r\n```\r\n\r\nOn a real console use FTP or a USB drive; under RPCS3 copy directly into its\r\n`dev_hdd0` folder. Filename case does not matter. Saves are written to\r\n`DATA/SAVEGAME/` in the same directory.\r\n\r\nIf the game starts and exits immediately, the data is not in this directory.\r\n\r\n## Controls\r\n\r\n| Input | Action |\r\n|-------|--------|\r\n| Left stick | Cursor |\r\n| Right stick | Scroll map |\r\n| ✕ | Left click (action / move) |\r\n| ○ | Right click (cycle cursor mode) |\r\n| R2 (hold) | 3× cursor speed |\r\n| R1 | Cycle weapon mode |\r\n| L1 | Swap active hand |\r\n| L2 | End turn (combat) |\r\n| Square | Inventory |\r\n| Triangle | Character screen |\r\n| D-pad ↑ / ↓ | PIP-Boy / Skilldex |\r\n| D-pad ← / → | Enter combat / End combat |\r\n| Start / Select | Game menu / Automap |\r\n\r\nText fields (character name, save description, the \"Tell me about\" dialogue\r\nfield) open the PS3 on-screen keyboard automatically, pre-filled with the\r\ncurrent value. A USB keyboard and mouse also work if you prefer.\r\n\r\n## Notes\r\n\r\n- Renders at the game's native 640×480; the hi-res patch is not supported.\r\n- Movies, audio, speech and saves all work.\r\n- Under RPCS3, keep the log level low (`Log` → Fatal/Success) for long sessions.\r\n",
-   "downloads": 174
+   "downloads": 175
   }
  },
  "fbneo-rl": {
@@ -1932,7 +1932,7 @@
    "tag": "v2.30",
    "date": "2021-04-28",
    "notes": "",
-   "downloads": 22594
+   "downloads": 22597
   }
  },
  "nblood": {
@@ -1980,7 +1980,7 @@
    "tag": "1.1.2",
    "date": "2026-12-06",
    "notes": "Suckin' Grits on Route 66 loads again\r\n\r\n-Route 66 kept loading the original game when the base game's loose files (GOG's GAME.CON, DEFS.CON...) were in USRDIR: those were found before the ones in addons/route66. now an add-on's or a mod's own folder always comes first, and USRDIR last. all four games.\r\n-Route 66's files no longer need to be renamed: with GAME66.CON in addons/route66 the launcher uses it as the script, and TILESA66.ART / TILESB66.ART are read in place of TILES009.ART / TILES023.ART. the renamed way (its own GAME.CON, TILES009.ART, TILES023.ART) still works. its maps go in addons/route66/ROUTE66/.",
-   "downloads": 186
+   "downloads": 187
   }
  },
  "tyrquake": {
@@ -2012,7 +2012,7 @@
    "tag": "1.01",
    "date": "2026-12-04",
    "notes": " Please read https://github.com/theheroGAC/2ship2harkinian/blob/develop/README_PS3.md\r\n\r\n- Fixed various slowdown issues\r\n- Fixed video issues occurring with many NPCs\r\n- Fixed the English language\r\n- Other improvements",
-   "downloads": 663
+   "downloads": 665
   }
  },
  "3dland": {
@@ -2028,7 +2028,7 @@
    "tag": "1.2",
    "date": "2026-12-25",
    "notes": "## New in 1.2\n\nThis version brings together everything that was fixed with your reports since 1.1 came out. Install it over the version you have, your saves stay.\n\n- **No more flickering menus and models.** A player who reported it confirmed the fix.\n- **60 FPS mode goes back to 60 within seconds** once a scene is light enough. It used to wait much longer.\n- **A steady 30 where a scene is too heavy for 60,** instead of switching back and forth.\n- **1080p is no longer held to 30 FPS on a PS3.** 720p is still the lighter choice. This came with the package from the evening of December 25, so download it again if you got 1.2 before that.\n\nThank you to everyone who tested and sent a report!\n\nNew here? The [README](https://github.com/jpolo1224/3dland-ps3#readme) has everything you need to get started, and the [1.0 page](https://github.com/jpolo1224/3dland-ps3/releases/tag/1.0) has screenshots.\n\n",
-   "downloads": 183
+   "downloads": 225
   }
  },
  "amnesia": {
@@ -2044,7 +2044,7 @@
    "tag": "v0.9-beta",
    "date": "2026-12-24",
    "notes": "The first release, if anyone checks this out and finds any bugs or issues, I'll address them and fix them in later releases.",
-   "downloads": 32
+   "downloads": 33
   }
  },
  "backrooms": {
@@ -2076,7 +2076,7 @@
    "tag": "1.01",
    "date": "2026-12-04",
    "notes": "- Issues with slowdowns and audio have been resolved; it is now smoother.\r\n- Fixed audio bugs caused by CPU overload.",
-   "downloads": 267
+   "downloads": 268
   }
  },
  "cellbandicoot": {
@@ -2092,7 +2092,7 @@
    "tag": "0.2",
    "date": "2026-12-16",
    "notes": "sorry for taking this long, i'm going through food poisoning (how fun) ever since I released 0.1, so I couldn't work on the project (or any for that matter). i've gotten better, so here's 0.2.\r\n\r\nfixes: \r\n-CONTINUE at the end of a bonus round no longer sends you back to the XMB\r\n-a gem won in a level was lost as soon as the game moved to another part of the level, so the SAVE POINT and the save slots counted none. the saves and the slot list now count the gems and keys you have\r\n-the map shows the gems won under each level's name (Gems lost this way in a 0.1 save have to be won again)\r\n-samples use the PSX's own (Gaussian) interpolation, so the music no longer sounds brighter than on the PSX\r\n-instruments that loop now hold their long notes instead of going silent when their sample ends\r\n-smoother 60 fps. the game now steps in time with the screen's refresh, and a new texture appearing (the wumpa out of a box, a mask) no longer drops a frame\r\n-fixed strips of other textures showing over sprites like wumpas\r\n-the bonus round's drum (and the world's other shades and glows) no longer turns lit or dark as the camera moves. This is a bug in the original game, fixed by drawing them by depth\r\n-fixed a crash on an object that has no animation yet.\r\n\r\nabout compatibility, i've updated the readme a few days before but it's worth to put in here too. the european release (SCES-00344) and the fan translations of the USA release work, tested by Pen128 on psxplace\r\n\r\n\r\n",
-   "downloads": 335
+   "downloads": 340
   }
  },
  "conker": {
@@ -2108,7 +2108,7 @@
    "tag": "2.0",
    "date": "2026-11-27",
    "notes": "Conker's Bad Fur Day for the PS3, version 2.0\r\n Added:\r\n60FPS \r\n1080P\r\nTexture Pack Support\r\nStereoscopic 3D\r\nAnti-aliasing\r\nFree camera\r\nGeneral fixes ",
-   "downloads": 748
+   "downloads": 751
   }
  },
  "coopdx": {
@@ -2124,7 +2124,7 @@
    "tag": "1.2",
    "date": "2026-12-25",
    "notes": "## New in 1.2\n\nThis version is all about playing online with lots of mods. Install it over the version you have, your save and your mods stay.\n\n- **Big lobbies fit in memory.** The scripts, points, sounds and pictures of mods take far less of it, and what mods no longer use is given back while you play.\n- **Faster mods.** The script engine does less work for every step, and mods that draw their own effects are much lighter.\n- **Joining shows what is happening,** and how far it is, instead of three dots.\n- **Joining lobbies with many mods works better.** If a part of the mod list gets lost on the way, the game asks for it again by itself.\n- **Delete Mods,** new in the mods menu: choose mods of your own to delete, or clear everything that was downloaded from lobbies.\n- **The on-screen keyboard** leaves enough memory for the game, and tells you why if it can't open.\n- **A mod script that keeps failing** no longer slows the game down.\n- **Mods with their own levels:** objects that a mod places in its level appear where they belong, such as the glass bridge in Drench Game.\n- **Mods with compiled scripts work,** such as the version of OMM Rebirth that some lobbies use. If OMM gave you script errors in a lobby, download the package again: this came late in the evening of December 25.\n- **Copying memory takes less work** for the PS3's processor. This came with the package from the evening of December 25, your 1.2 works fine without it.\n\nThank you to everyone who tested and sent a report!\n\nNew here? The [README](https://github.com/jpolo1224/coopdx-ps3#readme) has everything you need to get started, and the [1.0 page](https://github.com/jpolo1224/coopdx-ps3/releases/tag/1.0) has screenshots.\n\n\n",
-   "downloads": 223
+   "downloads": 249
   }
  },
  "crtube": {
@@ -2140,7 +2140,7 @@
    "tag": "v2.4.3",
    "date": "2026-11-21",
    "notes": "The service meru settings are more granular now, changing in 0.1 increments.\r\nDuring navigation both regular and crop to fill settings will show their respective test pattern, they are independent.\r\nDuring playback editing settings in the service menu will force the image to that mode so you can see what is changing in the picture, some 4:3 in 16:9 uploads need different settings to fit a CRT.\r\n\r\nThe window informing about a new update now has installation instructions.  The download option says which pkg version is already downloaded and which version will be downloaded when confirming.\r\n\r\n**Update Instructions**\r\nThis is an incremental update.\r\nExisting settings, account data, local playlists and downloaded videos are retained.\r\nNo manual settings migration is required.",
-   "downloads": 1629
+   "downloads": 1635
   }
  },
  "devilutionx": {
@@ -2156,7 +2156,7 @@
    "tag": "ps3-port-2026.11.06",
    "date": "2026-11-06",
    "notes": "PS3-only DevilutionX port release built from the ps3-port branch.\n\n### Included\n- Installable PS3 GNPDRM package containing the ported engine and redistributable built-in assets.\n- GitHub-generated source archives for the exact tagged branch commit.\n- SHA-256 checksum for the PKG.\n\n### Game data\nNo Diablo or Hellfire MPQ archives are included in this release, source tree, or package. Supply your own legally obtained DIABDAT.MPQ (and Hellfire MPQs when using that expansion) under /dev_hdd0/game/DEVILUT00/USRDIR/.\n\n### Build verification\nThe PS3 CI build verifies the PPU ELF, PS3 process metadata, finalized SELF/PKG structure, and GNPDRM package header. Hardware testing is separate from CI verification.",
-   "downloads": 142
+   "downloads": 143
   }
  },
  "dirt-rich": {
@@ -2172,7 +2172,7 @@
    "tag": "v2.0.0",
    "date": "2026-11-27",
    "notes": "**New**: the Wellspring Roots. \r\n\r\n- A new layer below the Orewyrm’s chamber, from 7,150 to 10,075 ft, opens after your first win. It has the three most valuable ores in the game, Rootglass ($30k), Sapgold ($48k) and Heartseed ($80k), and roots that hang from the ceilings and grab your pod: thrust to tear free or blow them away with a charge. There are new radio messages from Wren and Lodestar, a new theme, and the Taproot at the very bottom, worth a $500,000 finder’s fee.\r\n- Orewyrm rematches, each one tougher, with bounties of up to $300,000\r\n- New claims: buy a fresh mountain at the Ore Exchange, in five kinds: Open Ground, Rich Vein, Flooded, Volcanic and Crystal Field\r\n- Fresh ground: ore grows back along your old tunnels each in-game day\r\n- The crown bit drills up through rock overhead, or sideways while flying\r\n- Upgrades up to MK10 on every line, plus shock absorbers and an ore refinery\r\n- Five new items: Mega Charge, Drill Tonic, Rockbreaker, Ore Doubler and Cargo Net\r\n- Challenge mode: a 30-minute run on a set mountain, scored by money earned\r\n- Three save slots, and 29 achievements in all\r\n\r\n**Fixes and polish**: Continue and new claims fade to black while they load, the top bar’s money no longer overlaps the heat gauge, the How to Play icons are centred, and there are many smaller fixes from console testing.",
-   "downloads": 15
+   "downloads": 16
   }
  },
  "doom64": {
@@ -2220,7 +2220,7 @@
    "tag": "v1.3.0",
    "date": "2026-11-19",
    "notes": "# Ship of Gadeguion v1.3.0\n\n**A stability and story update.** Long sessions get a lot more memory headroom, story scenes that were skipped are back, and many bugs reported here on GitHub are fixed. Thank you to everyone who sent logs, screenshots and detailed reports. They made this release possible.\n\nInstall the PKG over your current version: your game file, settings and saves stay where they are.\n\n> ⚠️ **Save states are still experimental.** They live only in memory and are cleared when you **reset or quit** the game (or if it crashes). Keep saving your game normally.\n\n## 📖 Story scenes restored\n- **Saria now waits for you on the bridge** when you leave the forest for the first time, and gives you the **Fairy Ocarina**. Without it you couldn't keep an ocarina after the song Impa teaches you.\n- Four other story scenes that were skipped the same way are back too: the **Requiem of Spirit** scene at the Desert Colossus, the **Nocturne of Shadow** scene in Kakariko, the **Light Arrows** scene in the Temple of Time and the **Ganon's Castle collapse**.\n\n## 🗺️ Your progress sticks\n- **Areas now remember what you did when you leave them**: opened chests, pressed switches, collected Heart Pieces and cleared rooms. Before, these could reset unless you saved inside that area.\n- Leaving an area now runs the game's normal cleanup, so things like the Kokiri Forest fairies come back as they should.\n\n## 🎨 Graphics fixes\n- **Water, waterfalls, fire and lava move again.** Every scrolling texture was frozen in place.\n- **The blue warp after Queen Gohma is visible again.**\n- **The current room on the dungeon map blinks** as it should.\n- **The pause menu cursor lines up again** (it was off when the render thread was on).\n- Fixed a rare bug that could draw **flat white blocks** over the scene (seen in Link's house).\n- Textures are now stored in the layout the PS3's graphics chip reads fastest. The picture is identical.\n\n## 💾 Stability\n- **Much more memory for long sessions.** Every texture was being kept twice, and the game only used a fixed 64 MB for its data. Duplicate textures are gone and the game now uses the free memory the PS3 has (about 99 MB). This targets the crashes after roughly an hour of play that several of you reported. If it still happens to you, please attach the crash log.\n- **Unplugging or bumping the HDMI cable** should no longer close the game: it now waits for the picture to come back.\n- **Wrong game file? The setup screen tells you.** Only an `oot.o2r` made by **Ship of Harkinian 9.2.x** works (9.2.3 is tested). Files from newer versions are now refused with a clear message instead of starting and crashing or loading very slowly. Hold Triangle at startup to install a new one.\n- Link's voice clips are cut off correctly again (a sound routine had been disabled since early porting).\n\n## 🎮 Menu\n- **Save state** is now marked *(experimental)* in red.\n- Save states are cleared by **Reset game** as well as by quitting.\n\n## Known issues\n- **Save states are experimental** and only last until you reset or quit. Always save your game normally.\n- **A white rectangle can flash over the dungeon map** in the pause menu.\n- **Frame rate drops inside the Deku Tree** in the area below the first spider web.\n- The sun's glare and the glow around some lights can show through walls.\n- Very busy views can drop below 60 fps; the game runs at its best with the render thread on (the default).\n- A subtle audio stutter can still be heard at times.\n- **Mods aren't supported yet**, and Ship of Harkinian's PC enhancements (randomizer, texture packs, custom models) aren't available.\n- Only the NTSC-U 1.0 ROM has been tested.\n\n## Logs help a lot\nIf something goes wrong, a log is saved in `USRDIR/logs` and copied to any USB stick you plug in (`ShipOfGadeguion-log.txt`, plus `ShipOfGadeguion-crash-....txt` after a crash). Attach it to your issue here on GitHub.\n",
-   "downloads": 1315
+   "downloads": 1321
   }
  },
  "halo-ce": {
@@ -2236,7 +2236,7 @@
    "tag": "0.4",
    "date": "2026-11-15",
    "notes": "- Various bugfixes\r\n- Updated the network broadcast to latest [ChupathingyCE's](https://github.com/ChupathingyCE) base\r\n\r\n",
-   "downloads": 4100
+   "downloads": 4107
   }
  },
  "hdd-atlas": {
@@ -2252,7 +2252,7 @@
    "tag": "v1.0.1",
    "date": "2026-11-26",
    "notes": "**New**\r\n\r\n- Stuck scans give up. If a drive stops answering, the scan gives up after 5 minutes and shows where it got stuck. Please send the log (hddatlas_log.txt, in /dev_hdd0/game/HDAT00001/USRDIR) to ps3.world/contact. Restart the console before scanning again.\r\n- SSD support in Drive health. An internal SSD shows how much life it has left, with SSD names and temperature limits.\r\n- Warnings for a failing drive. If a scan hits read errors on the internal drive, the app tells you and points you to Drive health.\r\n- What to do if your drive is wearing out. Drive health has a short guide: back up your saves, licences and trophies first, delete what you don't need, avoid rescanning, and replace the drive. Swap guide: ps3.world/upgrade-storage.\r\n\r\n**Fixed**\r\n\r\n- Circle stops a scan straight away, even in a big folder.\r\n- A damaged folder that never ends no longer makes the scan run forever.\r\n- A stuck drive no longer freezes the app afterwards.\r\n- NTFS drives no longer freeze the app when one is busy or stops answering.\r\n- A USB stick that stops answering no longer freezes the app.\r\n- The progress bar no longer sits at 99%.\r\n- PS1 disc images (.bin) are read much faster.\r\n- Drive health's table headers no longer overlap in some languages.\r\n- Quitting no longer hangs when an NTFS drive is stuck.",
-   "downloads": 103
+   "downloads": 104
   }
  },
  "lighthouse": {
@@ -2268,7 +2268,7 @@
    "tag": "1.00",
    "date": "2026-12-06",
    "notes": "For testing purposes only; contains audio and video bugs.\r\nThis pkg does not contain ROMs or any other copyright-protected material.",
-   "downloads": 182
+   "downloads": 183
   }
  },
  "melee": {
@@ -2284,7 +2284,7 @@
    "tag": "1.0.3",
    "date": "2026-11-07",
    "notes": "Fixed some Event Smashes not working properly.\r\n\r\n",
-   "downloads": 3346
+   "downloads": 3350
   }
  },
  "mk64": {
@@ -2300,7 +2300,7 @@
    "tag": "1.2",
    "date": "2026-11-16",
    "notes": "some fixes\r\n\r\n-Luigi Raceway and Wario Stadium: the giant screens now show the race live, as on the N64 (they were black).\r\n-Award ceremony: winning a second cup in the same session no longer breaks the ceremony (karts already on the podium, camera shots out of sync). The game's race and ceremony data now start fresh every time, as the N64 reloads them from the cartridge.\r\n-Yoshi Valley: after the finish line and on the results screens, the camera no longer ends up behind the cliffs, looking over the edge of the map, or losing your kart.\r\n\r\nkeep in mind installing the pkg will reset your options (fps, aspect ratio and screen overscan)",
-   "downloads": 1821
+   "downloads": 1826
   }
  },
  "nebulega": {
@@ -2316,7 +2316,7 @@
    "tag": "v0.2.0-alpha",
    "date": "2026-11-28",
    "notes": "**Super Mario Galaxy on the PS3, built on [Nebula](https://github.com/keepvaibin/nebula). Port by: Gadega.**\nStill an alpha: please read **What is still broken** below before reporting.\n\nNo game files are included. You need your own Super Mario Galaxy (USA, `RMGE01`) disc image; the converter turns it into the file the port reads. Install steps: [docs/INSTALL.md](https://github.com/Gadega/Nebulega/blob/main/docs/INSTALL.md).\n\n## New in 0.2.0-alpha\n\n- **Cutscenes play**, with their sound. (Starting a new game used to crash at the first movie.)\n- **New setup screen**: the Webb \"Cosmic Cliffs\" picture, shown at 1080p when the TV takes it, fitted to every PS3 resolution. Nothing starts by itself any more: **START** plays once the game files are in, **SELECT** goes back to the XMB, **Triangle** searches again.\n- **USB install about 15 times faster** (1.1 → ~17-20 MB/s, about 4 minutes for the whole game), with the XMB usable during the copy (it slows the copy while open, and the screen says so).\n- **No more black screen at the start**: the saves are read from the port's own copy (the first start after updating still reads the PS3 saves once), and at 720p the game's frame goes straight to the screen, so a system pop-up (\"battery low\") or the XMB no longer freezes the picture.\n- **Peach's Castle Garden's lake** is fixed.\n- **XMB logo**: the GALAXY letters are filled with the galaxy picture instead of being see-through; new package icon by **Mayo1970** (shown until your game files are installed).\n- **L3** no longer acts as the minus button (START opens the same menu).\n\n## What is still broken\n\nThe full list is in [docs/KNOWN_ISSUES.md](https://github.com/Gadega/Nebulega/blob/main/docs/KNOWN_ISSUES.md). The main ones:\n\n- **Crystals** (the Toads trapped in crystal in Peach's Castle Garden): their refraction looks **pixelated / blocky**, and some faces shift colour as the camera moves.\n- **Peach's Castle windows** show one flat colour; **the three-star pole** in the garden looks wrong.\n- **Galaxy skies and space backgrounds** are inaccurate in many galaxies; the title screen's planet has less cloud detail than on the Wii; glow (bloom) is not drawn yet.\n- **At 1080p**, opening the XMB or a system pop-up can still leave the picture black or frozen. **Use 720p** (the default), where this is fixed.\n- **Saving** makes the screen go black for a moment. If you change Super Mario Galaxy saves in the XMB's Saved Data, delete `USRDIR/save_mirror.bin` so the game reads them again.\n- **Cutscenes** skip some pictures in busy moments.\n- **Frame rate**: busy scenes still drop to 40-50 fps.\n- Still open from 0.1.0: Matter Splatter's background, missing distant scenery (Gusty Garden), the Good Egg horizon line, Bubble Breeze's bubble, grass fur, FAT32-only USB drives, only the USA version tested.\n\nWhen reporting a problem, attach `USRDIR/smg.log` from the start where it happened.\n\n## Files\n\n- `Nebulega.pkg`: install on a PS3 with HEN or CFW (over 0.1.0 is fine; your `game.pak` stays).\n- `Nebulega-Converter-Windows.zip`: unchanged from 0.1.0.\n\n## Credits\n\nGadega (the port), Mayo1970 (the logo), Nebula (keepvaibin and contributors), the Petari decompilation project, PSL1GHT and the ps3dev toolchain. Setup screen picture: NASA, ESA, CSA, STScI (public domain); font: Orbitron by Matt McInerney (SIL OFL).\n",
-   "downloads": 850
+   "downloads": 855
   }
  },
  "nfs3": {
@@ -2332,7 +2332,7 @@
    "tag": "v1.3.9",
    "date": "2026-12-25",
    "notes": "# NFS3 v1.3.9: rev lights, Controllers screen with a shifter\n\nv1.3.9 of the native port of **Need for Speed III: Hot Pursuit**, with the Modern Patch v1.6.1, for\n**Windows, PlayStation 3 and PS Vita**. It installs over earlier versions and keeps the game files and saves.\n\n**The downloads contain no game data. You need your own copy of the game** (a PC disc) and the free\n[Modern Patch v1.6.1 by VEG](https://veg.by/en/projects/nfs3/). Each release file comes with a guide\nto making the game folder.\n\n## New\n\n- **Rev lights** ([#26](https://github.com/Buyukcaglar/NFS3/issues/26), Windows): the rev lights of a\n  Logitech G27, G29 or G923 (PlayStation version) follow the engine speed. They come on one after the\n  other; the last one lights where the game's own digital rev counter changes colour, its hint to shift\n  up, and near the limiter they all flash. They work with a manual or automatic gearbox and go out in the\n  pause menu. `wheel_lights = 0` in `USER\\port.txt` leaves them off. The G923's Xbox version uses another\n  protocol and isn't supported. Tested with a simulated wheel, not yet with a real one.\n\n## Fixed\n\n- **Controllers screen with a shifter** ([#28](https://github.com/Buyukcaglar/NFS3/issues/28), Windows):\n  the screen no longer hangs when it is opened with an H-shifter's lever in gear, or with any other wheel\n  or joystick button held. \"Enter new control\" ignores the gear the lever is already in and takes the one\n  it is moved to.\n\nThe changes are for Windows; the PS3 and PS Vita versions are released to keep the versions\ntogether.\n\n## Known issue\n\n- **Online play through nfs3.xyz:** since 2026-12-04 the nfs3.xyz lobby admits only its own web page,\n  so this port can't join its rooms. LAN play between all ports works.\n\n## Files\n\n| File | What it is |\n|---|---|\n| `NFS3-v1.3.9-Windows-x64.zip` | `NFS3/`: `nfs3.exe` with its DLLs, `README.txt`, `LICENSE.txt`, `THIRD_PARTY_NOTICES.md`, `LICENSES/`, `recomplauncher.json`, `import_disc.py` |\n| `NFS3-v1.3.9-PS3-NFS300001-nodata.pkg` | the PS3 package (title ID NFS300001) without the game files; installs over earlier versions. Guide: `README-PS3.txt` |\n| `NFS3-v1.3.9-PSVita-nodata.vpk` | the PS Vita package (title ID NFS300001) without the game files; installs over earlier versions. Guide: `README-PSVita.txt` |\n| `SHA256SUMS.txt` | SHA-256 of every file |\n\nFull feature list: [FEATURES.md](https://github.com/Buyukcaglar/NFS3/blob/main/docs/FEATURES.md). Changes: [CHANGELOG.md](https://github.com/Buyukcaglar/NFS3/blob/main/CHANGELOG.md).\n\nBy Onur BUYUKCAGLAR, with Anthropic Claude AI assistance.\n",
-   "downloads": 717
+   "downloads": 721
   }
  },
  "nfs4": {
@@ -2348,7 +2348,7 @@
    "tag": "v1.0.4",
    "date": "2026-12-25",
    "notes": "# NFS4 v1.0.4: H-shifters on Windows\n\nv1.0.4 of the native port of **Need for Speed: High Stakes** (Road Challenge in Europe), with the Modern\nPatch v0.1.0, for **Windows, PlayStation 3 and PS Vita**. It installs over any earlier version and keeps the game files and\nsaves.\n\n**The downloads contain no game data. You need your own copy of the game** (a PC disc) and the free\nModern Patch v0.1.0 by VEG ([veg.by](https://veg.by)). Each release file comes with a guide to making the\ngame folder.\n\n## New and fixed\n\n- **H-shifters** (Windows, [#6](https://github.com/Buyukcaglar/nfs4/issues/6)): with Transmission on Manual\n  the car follows the shifter's lever, reverse included. Logitech's shifter on a G29 or G923 (PlayStation\n  version) is found by itself; for others, list the shifter's buttons as `wheel_gears` in `USER\\port.txt`\n  (see `README.txt`). Tested with a simulated wheel so far, not yet with a real shifter.\n- **Controllers screen** (Windows): it no longer hangs when opened with a shifter in gear or another button of\n  a wheel or joystick held down, and a new control can be chosen meanwhile.\n- The PS3 and PS Vita programs play the same as in v1.0.3; only the version number is new.\n\n## Files\n\n| Platform | File | Guide |\n|---|---|---|\n| Windows (10 or later, 64-bit) | `NFS4-v1.0.4-Windows-x64.zip` | `README.txt` inside |\n| PS3 (CFW or HEN) | `NFS4-v1.0.4-PS3-NFS400001-nodata.pkg` | `README-PS3.txt` |\n| PS Vita (HENkaku/Ensō) | `NFS4-v1.0.4-PSVita-nodata.vpk` | `README-PSVita.txt` |\n\n`SHA256SUMS.txt` has the checksums. Changes: [CHANGELOG.md](https://github.com/Buyukcaglar/nfs4/blob/main/CHANGELOG.md).\n\nNeed for Speed: High Stakes is © Electronic Arts. This project is unaffiliated with Electronic Arts.\n",
-   "downloads": 176
+   "downloads": 179
   }
  },
  "nfshp2": {
@@ -2364,7 +2364,7 @@
    "tag": "v1.0.1",
    "date": "2026-12-20",
    "notes": "## Need for Speed: Hot Pursuit 2 native port v1.0.1\n\n**Windows**\n- The launcher, the game-data window and the title bars and system menus follow the Windows light or dark app mode, and switch when it changes.\n- New **About** box (launcher button, or *About…* in the game window's system menu): version, project link and the licences of the port and the software it uses.\n- The startup-failure message's title shows correctly.\n\n**PS3 and PS Vita:** unchanged from v1.0 (the files are the same, renamed for this release).\n\n### Downloads\n\n| Platform | File |\n| --- | --- |\n| Windows x64 | `NFSHP2-v1.0.1-Windows-x64.zip` |\n| PlayStation 3 (homebrew) | `NFSHP2-v1.0.1-PS3.pkg` |\n| PS Vita (homebrew) | `NFSHP2-v1.0.1-Vita.vpk` |\n\nNo game data is included: you need a disc image of your own PS2 disc (USA, Europe v1.00 or v2.00, Asia or Korea). See the README and the install guides for each platform. `SHA256SUMS.txt` lists the files' checksums.\n",
-   "downloads": 68
+   "downloads": 70
   }
  },
  "nfspu": {
@@ -2380,7 +2380,7 @@
    "tag": "v1.0.3",
    "date": "2026-12-25",
    "notes": "# NFSPU v1.0.3 — release notes (2026-12-25)\n\nA fix release of the native port of **Need for Speed: Porsche Unleashed** (*Porsche 2000*) with\n**Verok's unofficial patch v1.0.6**, for Windows, PlayStation 3 and PS Vita. Verok is the patch's original\nauthor and owner. It installs over the earlier versions and keeps the game files and saves.\n\nThe release files contain no game data and none of the patch's files: you need your own copy of the game\n(a PC disc) and Verok's patch v1.0.6. The README of each file says how to make the game folder.\n\n## Fixed\n\n- **Wheel or controller missing after a race** ([#7](https://github.com/Buyukcaglar/nfspu/issues/7), all platforms):\n  after a race the wheel or controller was gone from the list in the Controllers menu, and on Windows\n  \"Keyboard\" was selected instead. It now stays in the list, with its controls.\n- **Clicks lost in the menus** ([#7](https://github.com/Buyukcaglar/nfspu/issues/7), Windows): some mouse clicks did nothing, so\n  changing a control could take several clicks.\n\n## Changed\n\n- **Force feedback in a crash** ([#7](https://github.com/Buyukcaglar/nfspu/issues/7), wheels on Windows and PS3): a hit from the side now\n  pushes the wheel to one side, as the game asks. Before, it was a short vibration.\n- The log file now shows the game's force feedback levels and, on Windows, any force the wheel refuses.\n\n## Known\n\n- **Windows:** on a Logitech G923, the road grip and engine forces were reported missing\n  ([#7](https://github.com/Buyukcaglar/nfspu/issues/7)). The cause is not found yet. The game's force feedback page starts at 50% for\n  the total strength and for each force, so a quarter arrives: higher levels there make them stronger.\n- **PS3:** opening some menu pages (options, controllers) can stop the picture for up to about 2 seconds.\n- **PS Vita:** the small map in the race shows the car but not the road, as in the earlier versions.\n\n## Tested\n\nOn Windows (with a simulated wheel), a PS3 and a PS Vita: the Controllers menu after a race. On both\nconsoles also two races in a row. The changed force feedback was not tried on a real wheel.\n\n## Files\n\n| File | For |\n|---|---|\n| `NFSPU-v1.0.3-Windows-x64.zip` | Windows 10 or later, 64-bit, OpenGL 2.1 |\n| `NFSPU-v1.0.3-PS3-NFSPU0001-nodata.pkg` (+ `README-PS3.txt`) | PS3 with CFW or HEN |\n| `NFSPU-v1.0.3-PSVita-nodata.vpk` (+ `README-PSVita.txt`) | PS Vita or PS TV with HENkaku/Ensō |\n| `SHA256SUMS.txt` | checksums of the files above |\n\nFull list of features: [FEATURES.md](https://github.com/Buyukcaglar/nfspu/blob/main/docs/FEATURES.md).\n",
-   "downloads": 134
+   "downloads": 139
   }
  },
  "nfsse": {
@@ -2396,7 +2396,7 @@
    "tag": "v1.6.6",
    "date": "2026-12-15",
    "notes": "# NFSSE v1.6.6 — Hide the rev counter and map, louder race music\n\nv1.6.6 adds two options to the native port of The Need for Speed: Special\nEdition for **Windows, PS3 and PS Vita**. Both are off at first, can be\nswitched at any time, also during a race, and are remembered. The macOS file\nis still v1.6.5, without them.\nNetwork play works between v1.5.0 and later.\n\n**The downloads contain no game data. You need your own copy of the game**\n(the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the\n`FRONTEND`, `GAMEDATA` and `SIMDATA` folders. The English files are used.\n\n## New\n\n- **Hide the rev counter and map**\n  ([#25](https://github.com/Buyukcaglar/NFSSE/issues/25)). One switch hides\n  both in the bumper and chase views. The bar at the top and the cockpit view\n  stay as they are.\n- **Louder race music**\n  ([#26](https://github.com/Buyukcaglar/NFSSE/issues/26)). Lowers the engine,\n  tyre and other effects during a race, so the race's music is easier to hear.\n  The race as a whole becomes quieter, so you may want to turn your speakers\n  up. The game's own volume sliders still count.\n\n| | Rev counter and map | Louder race music |\n|---|---|---|\n| Windows | \"Hide rev counter and map\" in the window's system menu (Alt+Space) | \"Louder race music\" in the same menu |\n| PS3 | hold L1 + R1, press D-pad down | hold L1 + R1, press D-pad up |\n| PS Vita | Select + D-pad down | Select + D-pad up |\n\nIn `nfsse.ini` on Windows: `hide_gauges` and `loud_music` (0 or 1); both are\nalso in RecompLauncher's settings.\n\n## Files\n\n- `NFSSE-v1.6.6-Windows-x64.zip`: `NFSSE.exe`, `README.txt`, `LICENSE.txt`,\n  `recomplauncher.json`. Replace the old `NFSSE.exe`; settings and saves stay.\n- `NFSSE-v1.6.6-PS3-NFSSE0001-nodata.pkg` and `README-PS3.txt`: install the\n  package over the old one; settings and saves stay.\n- `NFSSE-v1.6.6-PSVita-nodata.vpk` and `README-PSVita.txt`: install with\n  VitaShell over the old one; settings and saves stay.\n- `NFSSE-v1.6.5-macOS-universal.zip`: unchanged from v1.6.5.\n- `SHA256SUMS.txt`: checksums of all files.\n\nBy Onur BUYUKCAGLAR, with Anthropic Claude AI assistance.\n",
-   "downloads": 688
+   "downloads": 689
   }
  },
  "nsmbw": {
@@ -2412,7 +2412,7 @@
    "tag": "1.2",
    "date": "2026-12-25",
    "notes": "## New in 1.2\n\nThis version brings together everything that was fixed with your reports since 1.1 came out. Install it over the version you have, your save stays.\n\n- **Long sessions stay fast.** Textures of earlier levels make room for new ones, which takes care of black platforms and slow levels after playing for a while, for example in 2-4, 2-6 and world 3.\n- **All blocks and platforms stay visible, however long you play** (new in the package from the night of December 25). Memory use now stays level for the whole session, and walls, floors and bricks are drawn even when very little is left.\n- **Walls in world 5 look as they should after a tower** (same package). The conveyor belts of a tower stay in the tower.\n- **Disc images that were rebuilt or made smaller** start and play. They used to stay on a black screen after the data was copied.\n- **A very heavy scene** can go down to the Wii's own width for a moment, so the game keeps its speed.\n\nThank you to everyone who tested and sent a report!\n\nNew here? The [README](https://github.com/jpolo1224/nsmbw-ps3#readme) has everything you need to get started, and the [1.0 page](https://github.com/jpolo1224/nsmbw-ps3/releases/tag/1.0) has screenshots.\n",
-   "downloads": 771
+   "downloads": 876
   }
  },
  "outrunners": {
@@ -2428,7 +2428,7 @@
    "tag": "v1.2",
    "date": "2026-12-21",
    "notes": "**New**: \r\n\r\n- **Aspectratio-fit scaling**\r\n- **ADD CRT shaders** CRT-flat/CRT-curve/Scanline mapped to circle button\r\n- **Lock SDTV outputs** (covering NTSC 480i/480p and PAL 576i/576p) to integer scaling and nearest filtering for real CRT TVs.",
-   "downloads": 238
+   "downloads": 239
   }
  },
  "pemu-fbneo": {
@@ -2524,7 +2524,7 @@
    "tag": "v1.6.3alpha",
    "date": "2026-11-30",
    "notes": "Leaving to the XMB after choosing Polish, Russian or Japanese no longer ends in an error. Changing the language's font dropped its in-use count, so the game's shutdown removed it before the font code went to free it.",
-   "downloads": 1467
+   "downloads": 1468
   }
  },
  "relcs": {
@@ -2540,7 +2540,7 @@
    "tag": "1.5.6alpha",
    "date": "2026-12-17",
    "notes": "some fixes:\r\n-saves made after 'bringing the house down' load again (#12, thanks lucia-di-lammermoorlucia). loading one near the ruins of fort staunton went back to the xmb: a model with some of its textures in another texture file was read again and again before that file, the models after it never loaded, and the game then used one of them anyway. those models now wait for all their texture files.\r\n-if the ferry model can't load, the game no longer creates the ferries without it (that crashed).\r\n-the subway under fort staunton is whole again in 'bringing the house down': both ends of the line were open to the sky, and the support beams, slabs and the train of the mission were missing. they were being removed with the fort's rubble while the fort still stands.",
-   "downloads": 1379
+   "downloads": 1382
   }
  },
  "revc": {
@@ -2556,7 +2556,7 @@
    "tag": "v1.7.4ALPHA",
    "date": "2026-11-30",
    "notes": "Leaving to the XMB with Russian (or Polish) no longer ends in an error. Changing the language's font dropped its in-use count, so the game's shutdown removed it before the font code went to free it.",
-   "downloads": 2098
+   "downloads": 2101
   }
  },
  "sc64": {
@@ -2604,7 +2604,7 @@
    "tag": "99.99",
    "date": "2025-06-23",
    "notes": "!!RELESES PS3 VERSION!!\r\n![View](https://github.com/user-attachments/assets/3c46e107-077f-44d3-a93a-49dd172b8127)\r\n",
-   "downloads": 3424
+   "downloads": 3427
   }
  },
  "sonic-r": {
@@ -2620,7 +2620,7 @@
    "tag": "1.00",
    "date": "2026-09-30",
    "notes": "<img width=\"314\" height=\"918\" alt=\"bandicam 2026-09-29 22-58-38-282\" src=\"https://github.com/user-attachments/assets/b096838e-1e6e-4fd0-beda-e3b67df295d6\" />\r\nRequiere los datos de la version de PC 1998 para funcionar (los Datos todo en MAYUSCULAS)",
-   "downloads": 569
+   "downloads": 571
   }
  },
  "ssb64": {
@@ -2720,19 +2720,19 @@
   }
  },
  "managunz-mod": {
-  "stamp": "910421929:179169312:2026-12-20T12:17:59Z",
-  "size": 179169312,
-  "sha256": "516a43c3c67acedd3aaa1f31cf1c2249af8255c3be7284f8545d094b3f2ebecc",
+  "stamp": "945284819:209571056:2026-12-26T08:49:48Z",
+  "size": 209571056,
+  "sha256": "8e0873bd9a5e116f405fb63a2d9cda9ddbd7385bf70ac085b41a416386378c03",
   "titleId": "MANAGUNZM",
   "appVer": "01.00",
   "title": "ManaGunZ Mod",
   "accent": "EE813B",
   "release": {
-   "url": "https://github.com/liquiddisc/ManaGunZ-Mod/releases/download/mod-build636/ManaGunZ_Mod_build636.pkg",
-   "tag": "mod-build636",
-   "date": "2026-12-20",
-   "notes": "**Updated 12/20/2026** — Install directly over your existing ManaGunZ Mod installation so it launches and can uninstall cleanly:\r\n\r\n- Fixed the black-screen hang on startup.\r\n- Made `.pkg` installation much faster (assets unpack on first launch with a progress bar).\r\n- Fixed background uninstall cleanup so it runs after the XMB finishes loading and notifies you when it starts and finishes.",
-   "downloads": 434
+   "url": "https://github.com/liquiddisc/ManaGunZ-Mod/releases/download/mod-build637/ManaGunZ_Mod_build637.pkg",
+   "tag": "mod-build637",
+   "date": "2026-12-26",
+   "notes": "**ManaGunZ Mod – build 637**\n\n**If you use the XMB folders, rebuild them once after updating:** Settings > XMB & webMAN > Build XMB games-list entries/shortcuts > choose the \"Faster\" option. This fixes the size of the covers on the XMB and repairs ROM entries that didn't mount. The covers are fixed one time only, at about 280 a minute, so big libraries take a while. Circle stops it, and the next run carries on from there.\n\n**Updating from an older version**\n- Install it over your current version. Your settings and covers are kept.\n- Run the XMB folders job once. It replaces the old scripts with the new ones, and the first time can take a while.\n- Planning to delete ManaGunZ Mod later? Do the step above first, or removing the old version's files can take a long time.\n- Only if something still isn't right after that: delete ManaGunZ Mod, restart, wait for \"cleanup finished\", then install it again. This also removes your settings and covers.\n\n**XMB game entries**\n- Drastically improved speed of building XMB game entries.\n- XMB cover sizes fixed: PS1, PS2 and PS3 covers, and PSP games that show the picture from the game, are no longer stretched. **Needs the XMB folders rebuilt once (see above).**\n- Progress is labelled Part 1/4 to Part 4/4, and stopping with Circle keeps what is already done.\n- Recently mounted: games of every system mounted from the XMB are added the next time ManaGunZ opens.\n- Far fewer files: games share their scripts, so a big library makes a few thousand small files instead of tens of thousands.\n- PS2 games picked on the XMB mount by themselves after the copy to the internal HDD.\n- Nothing starts by itself on the XMB any more: a game is mounted, and you start it from its disc icon.\n\n**Deleting ManaGunZ**\n- Much quicker and cleaner. Delete it like any other app and restart the PS3: everything it put outside its own folder is removed at the next start, with a message when it's finished.\n\n**About the PSP folders (Playable, Minor issues, Major issues, Unplayable, Not rated)**\n- These are only a guide, taken from psdevwiki's compatibility list for the PS3's PSP emulator. ManaGunZ doesn't block any game.\n- A game in \"Major issues\" or \"Unplayable\" may still launch, and some or all of it may work. \"Not rated\" only means the list has no rating for it. Try the game yourself.\n\n**External drives**\n- All systems except PS2 run from external drives in any of these formats: FAT32, exFAT, NTFS (PS1, PS3, PSP, ROMS). PS2 games are copied to the internal HDD first, as before.\n- exFAT is supported even from the PS3's SD / CompactFlash slots.\n- ROMS can be in subfolders.\n\n**PS3 game data on a USB drive (new, needs Cobra)**\n- One setting makes PS3 games install their game data to a FAT32 USB drive instead of the internal HDD. It works from the XMB too.\n- ManaGunZ asks once, then gets your games ready. This changes the game files: it turns on each game's permission to use USB drives, and in some games (Unreal Engine 3) it makes files dated at an odd second one second earlier, because FAT32 can only store even seconds. The old values are saved, but there is no undo option yet.\n- Encrypted ISOs stay encrypted. They need their .dkey file in a folder named Keys on a drive.\n- A second setting deletes a game's data from the USB drive.\n- Tested with Hot Shots Golf: Out of Bounds and 50 Cent: Blood on the Sand. Other games may still refuse. Keep the drive plugged in when you play.\n\n**New systems and RetroArch cores**\n- New RetroArch cores, included in the pkg: C64 (VICE x64), Channel F (FreeChaF), SuperGrafx (Beetle SuperGrafx), Vectrex (vecx), Cave Story (NXEngine), Quake (TyrQuake), Game & Watch (gw) and ZX81 (81). N64 runs on its own emulator, Salsa64.\n- Improved N64 emulation (Salsa64 with fixes): Beetle Adventure Racing's missing pictures and speed, and big ROM hacks that didn't start. Hold L1 + L2 + R1 + R2 to go back to ManaGunZ.\n- Quake mission packs each have their own entry, and Quoth no longer freezes at New Game. Settings are shared between all Quakes, and between all Dooms.\n\n**Controls**\n- Better button layouts for Doom, Quake, Heretic, Hexen, Channel F, Vectrex, Virtual Boy, WonderSwan, Odyssey², C64, Amiga, N64, Atari 2600 paddles, ZX81, Game & Watch and Cave Story.\n- Amiga: the left stick moves the mouse.\n\n**New settings**\n- New Direct boot setting for PS3 games: turn it on once, and every PS3 game you launch from ManaGunZ starts right away without going to the XMB first. No need to set it for each game.\n- 240p: Off, On, On except Vectrex and Game & Watch, or only the consoles you choose.\n- Remove a drive's games from the list (no file is deleted).\n- BIOS files needed, and a backup of your BIOS files.\n\n**Fixes**\n- ROMs of many consoles didn't mount from the XMB.\n- PS1 games on NTFS drives didn't mount from the XMB with webMAN MOD 1.47.50.\n- More Doom mods run: maps saved with ZDoom's node formats were refused.\n- With big libraries, the jump to the Game column, the fan setting and the remount of the last game didn't run at startup.\n- Covers: the new consoles are included, with better matching for Vectrex and Channel F.\n- The PC tool also finds Doom and Quake files that won't run, and makes XMB covers in the right size. Use the new PC tool for covers pkgs: older ones make stretched covers.\n\n**Not tested on a PS3 yet:** the new Doom map formats, Heretic mods, C64, SuperGrafx, Cave Story, PS1 / PS3 / PSP games from an SD or CompactFlash card (N64 ROMs from an SD card work), Quake mission packs other than Quoth, and most of the new button layouts.\n\nUpdating straight from build 636 hasn't been tested either; a fresh install has. Some newer texts are still in English in the other languages.\n\nBIOS files, games and ROMs are not included.\n",
+   "downloads": 449
   }
  },
  "mapper-ps3": {
@@ -2764,7 +2764,7 @@
    "tag": "movian-hevc-ccc8dd0",
    "date": "2026-12-22",
    "notes": "### Highlights & Recent Hot Fixes\r\n- **Fixed End of video hang (upstream migration FFmpeg 9.0 bug)**: `fa_libav_read()` now returns `AVERROR_EOF` / `AVERROR(EIO)` instead of `0`, preventing an infinite `avio_read()` loop when playback or seeking reaches the end of file.\r\n- Improved stop/switch & RSX stability: removed redundant GPU-side `gcmSetWaitFlip()`, added `mp_cancellable` checks in the `CELL` slot pool and EOF drain path, relaxed `scan_root_fs` polling (1 s → 5 s), and allowed 4→3 slot fallback on low GameOS RAM to keep ≥5 MB free.\r\n\r\n### Performance same as the previous build\r\n| Resolution | Avg FPS |\r\n| :--- | :---: |\r\n| 720×480 HEVC 10-bit (60p) | 58.0 fps |\r\n| 1920×1080 HEVC 10-bit (30p) | 28.1 fps |\r\n| 1920×1080 HEVC 10-bit (60p) | 36.1 fps |",
-   "downloads": 97
+   "downloads": 98
   }
  },
  "notvkcube": {
@@ -2828,7 +2828,7 @@
    "tag": "v1.1",
    "date": "2026-12-24",
    "notes": "**English** (español más abajo)\n\n- **HD picture.** The 3D is drawn with 16 times the pixels of the DS, or more on a wide screen, and still at 60 pictures a second.\n- **The haze in the distance is there now.** Until 1.0 it was missing on the PS3, and a few things had lost their red.\n- **Lighter for the console.** Heavy levels have more time to spare, so **Draw distance** at 1.5x (in the options) stays close to 60.\n\n**To update:** install `SM64DS-PS3-1.1.pkg` over the old one. Your save and your settings stay, and it does not ask for the cartridge again.\n\n**The first time?** The game is not included: you need the `.nds` file of your own European cartridge.\nCopy both files to `/dev_hdd0/packages/` (webMAN MOD, FTP) or to a USB stick (FAT32), install the package and start **SM64DS PS3**. It needs custom firmware or HEN.\n\nTo see it in HD, use an HDMI or component cable and set the PS3's video output to 720p or more. Tried on one real console and in RPCS3.\n\n## Español\n\n- **Imagen en HD.** El 3D se dibuja con 16 veces los píxeles de la DS, o más en pantalla ancha, y sigue a 60 imágenes por segundo.\n- **Ya se ve la bruma a lo lejos.** En la 1.0 faltaba en la PS3, y algunas cosas habían perdido el rojo.\n- **Más ligero para la consola.** Los niveles pesados van más holgados: con la **Distancia visual** en 1.5x (en las opciones) sigue cerca de 60.\n\n**Para actualizar:** instala `SM64DS-PS3-1.1.pkg` encima del anterior. Se conservan tu partida y tus ajustes, y no te vuelve a pedir el cartucho.\n\n**¿Es la primera vez?** El juego no viene incluido: necesitas el archivo `.nds` de tu propio cartucho europeo.\nCopia los dos archivos a `/dev_hdd0/packages/` (webMAN MOD, FTP) o a una memoria USB (FAT32), instala el paquete y abre **SM64DS PS3**. Hace falta custom firmware o HEN.\n\nPara verlo en HD, usa un cable HDMI o de componentes y pon la salida de video de la PS3 en 720p o más. Probado en una consola real y en RPCS3.\n",
-   "downloads": 88
+   "downloads": 107
   }
  },
  "xbox-ps3": {
@@ -2844,7 +2844,7 @@
    "tag": "v0.1-phase0",
    "date": "2026-12-03",
    "notes": "# XboxPS3 v0.1 — Fase 0: Solo Interfaz ⚠️\n\n**Este release SOLO contiene el dashboard interactivo. NO hay emulación de juegos.**\n\n## 📦 Qué incluye\n- Dashboard GCM/RSX nativo (1280×720, 60 FPS)\n- 6 pestañas navegables con **L1/R1**: Dashboard · Games · Memory · Settings · Online · About\n- Escaneo automático de **/dev_hdd0/ROMS/XBOX/**\n- Lista de juegos con ficha de detalle (nombre, tipo, tamaño, ruta)\n- Settings con sub-pestañas: Video / Audio / System / Interface\n- Pantalla Memory: Xbox RAM 64 MB / PS3 RAM 256 MB + rutas de almacenamiento\n- Pantalla Online preparada para Insignia / System Link\n- Logo Xbox latiendo (heartbeat visual 500 ms)\n- Salida de emergencia **START + SELECT** en cualquier pantalla\n- Telemetría completa en **/dev_hdd0/xboxps3.log** (rotación 3 generaciones)\n\n## 🎮 Cómo usar\n\n### 1. Preparar los juegos\nCopia tus imágenes de Xbox original a la consola:\n```\n/dev_hdd0/ROMS/XBOX/\n├── Juego1.iso          # ISO/XISO simple\n├── Juego2.xiso         # XISO recomendado (offset 0, lectura más rápida)\n└── Juego3/             # Carpeta con default.xbe dentro\n    └── default.xbe\n```\n**Formatos soportados:** `.iso`, `.xiso`, carpetas con `default.xbe`\n\n> ⚠️ Usa dumps de tus **discos originales**. No se incluyen BIOS ni claves.\n\n### 2. Instalar el PKG\nOpción A (automática):\n```bash\ntools/deploy.sh\n```\nOpción B (manual):\n```bash\ncurl -T XboxPS3_v0.1_1203-1612.pkg \"ftp://192.168.100.82:21/dev_hdd0/packages/\"\n# Luego: http://192.168.100.82/install.ps3/dev_hdd0/packages/XboxPS3_v0.1_1203-1612.pkg\n```\n\n### 3. Abrir en la PS3\n- XMB > Juegos > **XboxPS3**\n- **L1/R1** = cambiar pestaña\n- **X** = confirmar / abrir ficha, **O** = volver\n- **START + SELECT** = salida de emergencia\n\n## 📋 Especificaciones\n- **TITLE_ID:** `XBOXPS300` (independiente de `SATURNPS0`)\n- **Log:** `/dev_hdd0/xboxps3.log` (rotación 3 generaciones)\n- **Frontend:** RSX/GCM directo, sin SDL3, bitmap 5×7 (BE OK)\n- **Base:** [xbased](https://github.com/crazyriddler/xbased) GPL-3.0 + SaturnPS3\n\n## 🗺️ Hoja de ruta\n| Fase | Contenido | Estado |\n|------|-----------|--------|\n| **0** | Dashboard, escaneo, telemetría, PKG/deploy | ✅ **Este release** |\n| **1** | Intérprete x86, VM, loader XBE, kernel HLE | 🔜 Próxima |\n| **2** | GPU software NV2A, APU | ⏳ |\n| **3** | JIT PPC, backend GCM | ⏳ |\n| **4** | Compatibilidad 3D amplia | ⏳ |\n\n## ⚖️ Licencia\nGPL-3.0. Uso personal con dumps propios.\n---\n**Build:** 1203-1612 | **Commit:** `a7eb5d4`",
-   "downloads": 7
+   "downloads": 8
   }
  },
  "xenox-demo": {
@@ -2876,7 +2876,7 @@
    "tag": "v1.00",
    "date": "2026-11-26",
    "notes": "Controller Tester v1.00 - by Richard (Saber)\n\nWHAT IT IS\nController Tester is a diagnostic tool for your PS3 controllers. It draws a full controller on screen and shows you, live, exactly what your pad is doing: every button press, both analog sticks, and the analog triggers. Reach for it when a stick feels drifty, a button feels dead, or you want to check a pad you just bought or paired.\n\nHOW IT WORKS\n- Every button lights up the moment you press it - d-pad, face buttons, L1/R1, SELECT/START, L3/R3.\n- Both sticks are drawn as position dots inside their deadzone rings, with numeric X/Y readouts, so you can see drift you'd never feel and check whether a stick returns to true center.\n- L2 and R2 show analog value bars, so you can watch the full trigger range instead of just on/off.\n- Works with pads 1-4: press START on any connected pad and the view follows it. Unplug a pad and the view falls back cleanly to the next one.\n- Shows the pad's device ID (VID/PID), so you can confirm a DualShock 4 or DualSense coming through DS45Pad is really what the console sees.\n- A rest filter keeps the readouts steady: sticks sitting inside the deadzone read a clean center instead of jittering numbers.\n- Exit any time by holding START+SELECT for 1.5 seconds, or quit from the XMB like any app.\n\nWHY IT'S BETTER\n- No guesswork: drift and dead buttons show up as numbers and lights, not feelings.\n- Honest about its limits: the PS button is grabbed by the system before any app can see it, and the pad libraries available to homebrew expose no battery readout - so the app says so on screen instead of faking either one.\n- Small, fast, and single-purpose: it does one job, right on the console, with the pad in your hands - no PC needed.\n\nNOTES\n- Works with DualShock 3 natively, and with DualShock 4 / DualSense controllers through DS45Pad.\n\nRequirements: PS3 with CFW or HEN.\n",
-   "downloads": 75
+   "downloads": 79
   }
  },
  "cvs2": {
@@ -2908,7 +2908,7 @@
    "tag": "v3.2.3",
    "date": "2026-10-19",
    "notes": "## 3.2.3\r\n\r\n**Added**\r\n- Search types on the PS3 system keyboard instead of the drawn one.\r\n\r\n**Fixed**\r\n- Stuck on \"Finding versions...\" for a film opened from Search.\r\n- Films playing in the wrong language: playback now starts on a soundtrack in your PS3's system language when there is one.\r\n- Home's posters glide at 3.1's speed again; the wave no longer stutters behind the version picker or music player.\r\n- Titles with no streams say so instead of offering a Play that ends in an HTTP 500.\r\n- Playback that dies before its first picture explains why instead of a black screen.\r\n- Sharper posters; the player bar hides when paused.\r\n\r\nFull notes in CHANGELOG.md. Install JellyFin-PS3.pkg over the existing copy; settings are kept.",
-   "downloads": 1032
+   "downloads": 1033
   }
  },
  "kof02um": {
@@ -2924,7 +2924,7 @@
    "tag": "ps3-release-2026-12-06-r9",
    "date": "2026-12-06",
    "notes": "# KOF2002UM PS3 — r9 (Open Beta 1)\n\nTag: `ps3-release-2026-12-06-r9`\n\nAsset: `kof02um-ps3-1080-r9.pkg` (27 MB)\n\nSHA256:\n\n```text\n01e83d84db133182fc9b3debe0596cb1f330962fd02142b3f5665289b23b8e7c\n```\n\n- Base r6: v11 (`42ff796`) + `OPT=2` + loop real.\n- Persistencia de BATTLE SETTING (`salida/ajustes.bin`).\n- Splash trilingüe al inicio, **20 segundos o Start**.\n- En BOTONES (pausa), RESTAURAR/VOLVER también aceptan A/B/C/D.\n- Icono, `PIC0`, wallpaper e `imagen.kofimg`.\n- TITLE_ID `KOF0J2108`; solo 1080p.\n",
-   "downloads": 210
+   "downloads": 213
   }
  },
  "pemu-gba": {
