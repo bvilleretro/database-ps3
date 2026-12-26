@@ -1,0 +1,12 @@
+{
+ "name": "Crossflow",
+ "author": "BvilleRetro",
+ "category": "tools",
+ "tagline": "The store itself. Keep it up to date from here.",
+ "description": "The Crossflow store. When a newer version is out, choose Update, then install it from Package Manager.",
+ "compat": ["CFW", "HEN"],
+ "tags": ["store"],
+ "requires": [],
+ "repo": "bvilleretro/database-ps3",
+ "asset": "Crossflow-*-AIO.pkg"
+}
