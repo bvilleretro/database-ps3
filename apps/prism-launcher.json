@@ -1,0 +1,13 @@
+{
+ "name": "Prism Launcher",
+ "author": "Bananafuzzbuddy",
+ "category": "tools",
+ "tagline": "Launch PS1, PS2, PS3 and PSP games from one place.",
+ "description": "A game launcher and disc copier for custom-firmware PS3s. It copies discs you own to storage and can add USB headset, keyboard and mouse support to PS2 games on supported consoles. PSP games need the PPSSPP port installed. It shows its terms of use the first time it starts. Source and terms: github.com/Bananafuzzbuddy/prism-ps3 (GPL-3.0).",
+ "compat": ["CFW"],
+ "tags": ["launcher", "backup"],
+ "requires": [],
+ "url": "https://github.com/Bananafuzzbuddy/prism-ps3/releases/download/v0.97/Prism_0.97.zip",
+ "version": "0.97",
+ "updated": "2026-12-21"
+}

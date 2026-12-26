@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """apps/*.json -> catalog.json + art/. Follows each project's newest release; only new packages are downloaded."""
-import json, os, shutil, sys, tempfile
+import json, os, shutil, sys, tempfile, zipfile
 from common import *
 from ps3pkg import BadPackage, Pkg
 
@@ -8,10 +8,19 @@ CACHE = f"{ROOT}/cache/packages.json"
 
 def resolve(id_, a):
     return latest_release(a["repo"], a.get("asset", "*.pkg")) if a.get("repo") else {"url": a["url"], "tag": a["version"], "date": a["updated"], "notes": a.get("notes", ""), "stamp": a["url"], "downloads": 0}
+def unzip(path):
+    """Replaces a zip with the first package inside it; size and checksum stay those of the download."""
+    with zipfile.ZipFile(path) as z:
+        name = next((n for n in z.namelist() if n.lower().endswith(".pkg")), None)
+        if not name: raise Problem("the zip has no .pkg inside")
+        with z.open(name) as src, open(path + ".x", "wb") as dst: shutil.copyfileobj(src, dst)
+    os.replace(path + ".x", path)
 def inspect(id_, r):
     """Downloads one package and records everything the store needs to know about it."""
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as t:
-        size, sha = download(r["url"], f"{t}/p.pkg"); p = Pkg(f"{t}/p.pkg"); icon, pic = p.get("ICON0.PNG"), p.get("PIC1.PNG")
+        size, sha = download(r["url"], f"{t}/p.pkg")
+        if zipfile.is_zipfile(f"{t}/p.pkg"): unzip(f"{t}/p.pkg")
+        p = Pkg(f"{t}/p.pkg"); icon, pic = p.get("ICON0.PNG"), p.get("PIC1.PNG")
         if not icon: raise Problem("the package has no ICON0.PNG")
         info = {"stamp": r["stamp"], "size": size, "sha256": sha, "titleId": p.title_id, "appVer": p.version, "title": p.title, "accent": art(picture(icon), picture(pic) if pic else None, f"{ROOT}/art/{id_}")}; p.f.close(); return info
 
@@ -44,7 +53,8 @@ def main():
         if a["package"]["titleId"] in seen: problems.append(f"{a['id']}: uses the same app ID as {seen[a['package']['titleId']]}, so only one can be installed at a time")
         seen[a["package"]["titleId"]] = a["id"]
     for d in (set(os.listdir(f"{ROOT}/art")) if os.path.isdir(f"{ROOT}/art") else set()) - set(apps): shutil.rmtree(f"{ROOT}/art/{d}")
-    os.makedirs(f"{ROOT}/cache", exist_ok=True); save_json(CACHE, {k: v for k, v in cache.items() if k in apps}); save_json(f"{ROOT}/catalog.json", {"schema": 1, "name": "BvilleRetro", "packages": out})
+    os.makedirs(f"{ROOT}/cache", exist_ok=True); save_json(CACHE, {k: v for k, v in cache.items() if k in apps}); zipped = [a for a in out if a["package"]["url"].lower().endswith(".zip")]      # apps older than 1.96 would save the zip as a package
+    save_json(f"{ROOT}/catalog.json", {"schema": 1, "name": "BvilleRetro", "packages": [a for a in out if a not in zipped], "zipped": zipped})
     report = f"{len(out)} of {len(apps)} apps listed.\n" + "".join(f"- {p}\n" for p in problems); print(report)
     if os.environ.get("GITHUB_STEP_SUMMARY"): open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(report)
 if __name__ == "__main__": main()
