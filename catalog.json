@@ -19,7 +19,7 @@
     "HEN"
    ],
    "sizeMB": 12.39,
-   "downloads": 660,
+   "downloads": 663,
    "updated": "2026-12-04",
    "accent": "6E36D8",
    "featured": false,
@@ -59,7 +59,7 @@
     "HEN"
    ],
    "sizeMB": 5.74,
-   "downloads": 175,
+   "downloads": 178,
    "updated": "2026-12-25",
    "accent": "D83E36",
    "featured": false,
@@ -221,7 +221,7 @@
     "HEN"
    ],
    "sizeMB": 6.28,
-   "downloads": 2350459,
+   "downloads": 2350574,
    "updated": "2026-12-25",
    "accent": "36D8A1",
    "featured": true,
@@ -261,7 +261,7 @@
     "HEN"
    ],
    "sizeMB": 6.88,
-   "downloads": 347278,
+   "downloads": 347279,
    "updated": "2025-02-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -816,7 +816,7 @@
     "HEN"
    ],
    "sizeMB": 2.27,
-   "downloads": 138,
+   "downloads": 139,
    "updated": "2022-06-30",
    "accent": "4E6FD8",
    "featured": false,
@@ -895,7 +895,7 @@
     "HEN"
    ],
    "sizeMB": 6.44,
-   "downloads": 745,
+   "downloads": 746,
    "updated": "2026-11-27",
    "accent": "FFFF69",
    "featured": false,
@@ -974,7 +974,7 @@
     "HEN"
    ],
    "sizeMB": 36.85,
-   "downloads": 219,
+   "downloads": 221,
    "updated": "2026-12-25",
    "accent": "D83640",
    "featured": false,
@@ -1120,7 +1120,7 @@
    "id": "crossflow",
    "name": "Crossflow",
    "author": "BvilleRetro",
-   "version": "1.99",
+   "version": "1.995",
    "category": "tools",
    "tagline": "The store itself. Keep it up to date from here.",
    "description": "The Crossflow store. When a newer version is out, choose Update, then install it from Package Manager.",
@@ -1132,15 +1132,15 @@
     "HEN"
    ],
    "sizeMB": 9.02,
-   "downloads": 33,
+   "downloads": 35,
    "updated": "2026-12-26",
    "accent": "3665D8",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "1.99",
-     "notes": "Crossflow is a homebrew store for the PlayStation 3, made by BvilleRetro. Browse, search and download homebrew on the console, with an interface built to feel… Update from inside Crossflow: the first banner on Home shows whether…"
+     "v": "1.995",
+     "notes": "Crossflow is a homebrew store for the PlayStation 3, made by BvilleRetro. Browse, search and download homebrew on the console, with an interface built to feel… The donate line has moved out of the top bar, to just under the…"
     }
    ],
    "media": {
@@ -1149,8 +1149,8 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/bvilleretro/database-ps3/releases/download/v1.99/Crossflow-1.99-AIO.pkg",
-    "sha256": "f1f793213b63786c6d8de590879c0ad36c9fa2594a43c708c0f84733717ae82b",
+    "url": "https://github.com/bvilleretro/database-ps3/releases/download/v1.995/Crossflow-1.995-AIO.pkg",
+    "sha256": "5250bcba63c6182578c1035520bf1a580c1d24987aba6190bb2e4e6ee0370324",
     "titleId": "XTDE00001",
     "appVer": "01.99"
    }
@@ -1970,7 +1970,7 @@
     "HEN"
    ],
    "sizeMB": 6.58,
-   "downloads": 40,
+   "downloads": 41,
    "updated": "2026-12-16",
    "accent": "FD843F",
    "featured": false,
@@ -2009,7 +2009,7 @@
     "HEN"
    ],
    "sizeMB": 0.8,
-   "downloads": 2975,
+   "downloads": 2976,
    "updated": "2026-09-11",
    "accent": "427EE3",
    "featured": false,
@@ -2049,7 +2049,7 @@
     "HEN"
    ],
    "sizeMB": 4.1,
-   "downloads": 446,
+   "downloads": 449,
    "updated": "2026-11-21",
    "accent": "7936D8",
    "featured": false,
@@ -2609,7 +2609,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 535,
+   "downloads": 536,
    "updated": "2026-12-23",
    "accent": "D84F44",
    "featured": false,
@@ -2691,7 +2691,7 @@
     "HEN"
    ],
    "sizeMB": 24.35,
-   "downloads": 641148,
+   "downloads": 641234,
    "updated": "2024-02-27",
    "accent": "3693D8",
    "featured": false,
@@ -2888,7 +2888,7 @@
     "HEN"
    ],
    "sizeMB": 2.77,
-   "downloads": 7446,
+   "downloads": 7447,
    "updated": "2020-05-24",
    "accent": "FFCF3F",
    "featured": false,
@@ -3008,7 +3008,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 7189,
+   "downloads": 7190,
    "updated": "2026-01-04",
    "accent": "FF583F",
    "featured": false,
@@ -3127,7 +3127,7 @@
     "HEN"
    ],
    "sizeMB": 11.85,
-   "downloads": 288067,
+   "downloads": 288127,
    "updated": "2022-01-02",
    "accent": "4184D8",
    "featured": false,
@@ -3208,7 +3208,7 @@
     "HEN"
    ],
    "sizeMB": 16.96,
-   "downloads": 275447,
+   "downloads": 275448,
    "updated": "2022-01-02",
    "accent": "EE813B",
    "featured": false,
@@ -3247,7 +3247,7 @@
     "HEN"
    ],
    "sizeMB": 2.06,
-   "downloads": 135,
+   "downloads": 137,
    "updated": "2026-11-22",
    "accent": "D8C86A",
    "featured": false,
@@ -3327,7 +3327,7 @@
     "HEN"
    ],
    "sizeMB": 0.7,
-   "downloads": 1819,
+   "downloads": 1820,
    "updated": "2026-11-16",
    "accent": "DE4237",
    "featured": false,
@@ -3486,7 +3486,7 @@
     "HEN"
    ],
    "sizeMB": 8.18,
-   "downloads": 96,
+   "downloads": 97,
    "updated": "2026-12-22",
    "accent": "3863E2",
    "featured": false,
@@ -3891,7 +3891,7 @@
     "HEN"
    ],
    "sizeMB": 4.92,
-   "downloads": 128,
+   "downloads": 130,
    "updated": "2026-12-25",
    "accent": "D8AB61",
    "featured": false,
@@ -4090,7 +4090,7 @@
     "HEN"
    ],
    "sizeMB": 6.48,
-   "downloads": 742,
+   "downloads": 756,
    "updated": "2026-12-25",
    "accent": "D84136",
    "featured": false,
@@ -4725,7 +4725,7 @@
     "HEN"
    ],
    "sizeMB": 6.37,
-   "downloads": 2492,
+   "downloads": 2496,
    "updated": "2026-12-23",
    "accent": "94ADD8",
    "featured": false,
@@ -4806,7 +4806,7 @@
     "HEN"
    ],
    "sizeMB": 1.37,
-   "downloads": 804,
+   "downloads": 807,
    "updated": "2026-12-06",
    "accent": "D83636",
    "featured": false,
@@ -5042,7 +5042,7 @@
     "HEN"
    ],
    "sizeMB": 3.18,
-   "downloads": 391,
+   "downloads": 392,
    "updated": "2026-11-03",
    "accent": "6959D8",
    "featured": false,
@@ -5444,7 +5444,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 3691,
+   "downloads": 3692,
    "updated": "2026-12-18",
    "accent": "D8585F",
    "featured": false,
@@ -6042,7 +6042,7 @@
     "HEN"
    ],
    "sizeMB": 2.76,
-   "downloads": 1261,
+   "downloads": 1262,
    "updated": "2026-11-11",
    "accent": "D86B36",
    "featured": false,
@@ -6200,7 +6200,7 @@
     "HEN"
    ],
    "sizeMB": 1.05,
-   "downloads": 99397,
+   "downloads": 99420,
    "updated": "2020-04-21",
    "accent": "5173D8",
    "featured": false,
@@ -6240,7 +6240,7 @@
     "HEN"
    ],
    "sizeMB": 4.79,
-   "downloads": 83,
+   "downloads": 86,
    "updated": "2026-12-24",
    "accent": "DE9F37",
    "featured": false,
@@ -6280,7 +6280,7 @@
     "HEN"
    ],
    "sizeMB": 5.5,
-   "downloads": 3423,
+   "downloads": 3424,
    "updated": "2025-06-23",
    "accent": "FFDF3F",
    "featured": false,
@@ -6360,7 +6360,7 @@
     "HEN"
    ],
    "sizeMB": 3.94,
-   "downloads": 840,
+   "downloads": 841,
    "updated": "2026-10-19",
    "accent": "36D874",
    "featured": false,
@@ -6840,7 +6840,7 @@
     "HEN"
    ],
    "sizeMB": 4.48,
-   "downloads": 93,
+   "downloads": 94,
    "updated": "2026-12-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -6999,7 +6999,7 @@
     "HEN"
    ],
    "sizeMB": 14.84,
-   "downloads": 1053043,
+   "downloads": 1053150,
    "updated": "2026-10-10",
    "accent": "4E6FD8",
    "featured": true,
