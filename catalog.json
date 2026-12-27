@@ -19,7 +19,7 @@
     "HEN"
    ],
    "sizeMB": 12.39,
-   "downloads": 670,
+   "downloads": 678,
    "updated": "2026-12-04",
    "accent": "6E36D8",
    "featured": false,
@@ -46,7 +46,7 @@
    "id": "3dland",
    "name": "3D Land port",
    "author": "jpolo1224",
-   "version": "1.2",
+   "version": "1.3",
    "category": "games",
    "tagline": "Super Mario 3D Land on PS3.",
    "description": "Super Mario 3D Land on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
@@ -59,15 +59,15 @@
     "HEN"
    ],
    "sizeMB": 5.74,
-   "downloads": 341,
-   "updated": "2026-12-25",
+   "downloads": 516,
+   "updated": "2026-12-27",
    "accent": "D83E36",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "1.2",
-     "notes": "This version brings together everything that was fixed with your reports since 1.1 came out. Install it over the version you have, your saves stay. No more flickering menus and models. A player who reported it confirmed the fix…"
+     "v": "1.3",
+     "notes": "Install it over the version you have, your saves stay. System messages over the game. When the PS3 shows something of its own on top, like the low battery warning of a controller, the picture should now stay steady… Lighter…"
     }
    ],
    "media": {
@@ -76,10 +76,10 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/jpolo1224/3dland-ps3/releases/download/1.2/3dland.pkg",
-    "sha256": "fae44d5c78df1c65ec6d73533d5c1c67f856b9718109220518b6dfe0da3104ef",
+    "url": "https://github.com/jpolo1224/3dland-ps3/releases/download/1.3/3dland.pkg",
+    "sha256": "01cfbda1f78af2af6e2d3fd017a995595fababea1a42c8e1fb38f64321b46bfd",
     "titleId": "SM3LPS301",
-    "appVer": "01.02"
+    "appVer": "01.03"
    }
   },
   {
@@ -221,7 +221,7 @@
     "HEN"
    ],
    "sizeMB": 6.28,
-   "downloads": 2354461,
+   "downloads": 2356104,
    "updated": "2026-12-25",
    "accent": "36D8A1",
    "featured": true,
@@ -261,7 +261,7 @@
     "HEN"
    ],
    "sizeMB": 6.88,
-   "downloads": 347381,
+   "downloads": 347456,
    "updated": "2025-02-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -418,7 +418,7 @@
     "HEN"
    ],
    "sizeMB": 3.85,
-   "downloads": 361,
+   "downloads": 363,
    "updated": "2020-11-15",
    "accent": "D86E36",
    "featured": false,
@@ -458,7 +458,7 @@
     "HEN"
    ],
    "sizeMB": 2.22,
-   "downloads": 269,
+   "downloads": 270,
    "updated": "2026-12-04",
    "accent": "D8368A",
    "featured": false,
@@ -498,7 +498,7 @@
     "HEN"
    ],
    "sizeMB": 13.45,
-   "downloads": 857,
+   "downloads": 868,
    "updated": "2026-12-09",
    "accent": "FF8361",
    "featured": false,
@@ -578,7 +578,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 1882,
+   "downloads": 1886,
    "updated": "2026-09-11",
    "accent": "46BDD8",
    "featured": false,
@@ -618,7 +618,7 @@
     "HEN"
    ],
    "sizeMB": 0.68,
-   "downloads": 345,
+   "downloads": 350,
    "updated": "2026-12-16",
    "accent": "D83638",
    "featured": false,
@@ -697,7 +697,7 @@
     "HEN"
    ],
    "sizeMB": 0.28,
-   "downloads": 23,
+   "downloads": 24,
    "updated": "2026-12-24",
    "accent": "3636D8",
    "featured": false,
@@ -724,7 +724,7 @@
    "id": "celltv",
    "name": "CellTV",
    "author": "icyreimu",
-   "version": "0.3.2",
+   "version": "0.4.0",
    "category": "tools",
    "tagline": "IPTV player.",
    "description": "Plays M3U and Xtream playlists you provide.",
@@ -735,16 +735,16 @@
     "CFW",
     "HEN"
    ],
-   "sizeMB": 2.05,
-   "downloads": 18,
-   "updated": "2026-12-26",
+   "sizeMB": 2.07,
+   "downloads": 21,
+   "updated": "2026-12-27",
    "accent": "586ED8",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "0.3.2",
-     "notes": "Plays DASH channels (.mpd), and more channels with inserted advertisements. Reloading keeps the icons. Plays channels sent as DASH, with one picture and one sound: the best picture that the PS3 can decode, and. the first…"
+     "v": "0.4.0",
+     "notes": "Aspect ratios on L2, zoom, a screen size for TVs that cut off the edges, a sound delay, light mode, accent colours and a clock. L2 switches the aspect ratio while watching: Original, Fill, Stretch, 14:9, Zoom, Wide, 16:9 and 4:3…"
     }
    ],
    "media": {
@@ -753,8 +753,8 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/icyreimu/CellTV/releases/download/v0.3.2/CellTV.pkg",
-    "sha256": "58dc84bb59c78022ad8ce87008214edfbd295a8a8ef90b43a6368f4bab8fa124",
+    "url": "https://github.com/icyreimu/CellTV/releases/download/v0.4.0/CellTV.pkg",
+    "sha256": "7e70222a5700551e55000c57777ba913e41f274c767e4fd5959e495174667467",
     "titleId": "CLTV00001",
     "appVer": "01.00"
    }
@@ -776,7 +776,7 @@
     "CFW"
    ],
    "sizeMB": 1.02,
-   "downloads": 216,
+   "downloads": 217,
    "updated": "2026-11-17",
    "accent": "7B9CD8",
    "featured": false,
@@ -895,7 +895,7 @@
     "HEN"
    ],
    "sizeMB": 6.44,
-   "downloads": 755,
+   "downloads": 761,
    "updated": "2026-11-27",
    "accent": "FFFF69",
    "featured": false,
@@ -934,7 +934,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 81,
+   "downloads": 82,
    "updated": "2026-11-26",
    "accent": "86A6D8",
    "featured": false,
@@ -961,7 +961,7 @@
    "id": "coopdx",
    "name": "CoopDX",
    "author": "jpolo1224",
-   "version": "1.2",
+   "version": "1.3",
    "category": "games",
    "tagline": "Super Mario 64 with co-op.",
    "description": "Super Mario 64 with co-op. This is an unofficial port. Game files are not included: you need your own copy of the game.",
@@ -974,15 +974,15 @@
     "HEN"
    ],
    "sizeMB": 36.85,
-   "downloads": 315,
-   "updated": "2026-12-25",
+   "downloads": 410,
+   "updated": "2026-12-26",
    "accent": "D83640",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "1.2",
-     "notes": "This version is all about playing online with lots of mods. Install it over the version you have, your save and your mods stay. Big lobbies fit in memory. The scripts, points, sounds and pictures of mods take far less of it, and…"
+     "v": "1.3",
+     "notes": "Install it over the version you have, your save and your mods stay. Smoother at 30 FPS. The game now keeps in step with the TV, so every picture stays on screen for the same time. Before, the two slowly drifted apart, and now… A…"
     }
    ],
    "media": {
@@ -991,10 +991,10 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/jpolo1224/coopdx-ps3/releases/download/1.2/coopdx.pkg",
-    "sha256": "0e115ca0b8c8c63f1973bc6080d032aca54b38a1f85b7cfe61b7097b09259eb0",
+    "url": "https://github.com/jpolo1224/coopdx-ps3/releases/download/1.3/coopdx.pkg",
+    "sha256": "7408220b192435231bca8d09cf313e5d9e911f2bdf86b59fbb60210b918484c2",
     "titleId": "COOPDX001",
-    "appVer": "01.02"
+    "appVer": "01.03"
    }
   },
   {
@@ -1093,7 +1093,7 @@
     "HEN"
    ],
    "sizeMB": 5.72,
-   "downloads": 481,
+   "downloads": 482,
    "updated": "2026-11-26",
    "accent": "D89045",
    "featured": true,
@@ -1132,7 +1132,7 @@
     "HEN"
    ],
    "sizeMB": 9.02,
-   "downloads": 50,
+   "downloads": 52,
    "updated": "2026-12-26",
    "accent": "3665D8",
    "featured": false,
@@ -1171,7 +1171,7 @@
     "CFW"
    ],
    "sizeMB": 0.36,
-   "downloads": 624,
+   "downloads": 626,
    "updated": "2026-11-21",
    "accent": "5376D8",
    "featured": false,
@@ -1210,7 +1210,7 @@
     "HEN"
    ],
    "sizeMB": 1.53,
-   "downloads": 1651,
+   "downloads": 1656,
    "updated": "2026-11-21",
    "accent": "D8363F",
    "featured": false,
@@ -1250,7 +1250,7 @@
     "HEN"
    ],
    "sizeMB": 1.93,
-   "downloads": 124,
+   "downloads": 126,
    "updated": "2026-12-01",
    "accent": "D83640",
    "featured": false,
@@ -1447,7 +1447,7 @@
     "HEN"
    ],
    "sizeMB": 0.68,
-   "downloads": 93,
+   "downloads": 94,
    "updated": "2026-07-02",
    "accent": "D84936",
    "featured": false,
@@ -1646,7 +1646,7 @@
     "HEN"
    ],
    "sizeMB": 2.36,
-   "downloads": 173,
+   "downloads": 174,
    "updated": "2026-12-06",
    "accent": "3636D8",
    "featured": false,
@@ -1686,7 +1686,7 @@
     "HEN"
    ],
    "sizeMB": 4.07,
-   "downloads": 193,
+   "downloads": 195,
    "updated": "2026-11-29",
    "accent": "3A8BE8",
    "featured": false,
@@ -1726,7 +1726,7 @@
     "HEN"
    ],
    "sizeMB": 2.79,
-   "downloads": 300,
+   "downloads": 302,
    "updated": "2026-10-24",
    "accent": "5AABD8",
    "featured": false,
@@ -1766,7 +1766,7 @@
     "HEN"
    ],
    "sizeMB": 42.71,
-   "downloads": 221,
+   "downloads": 223,
    "updated": "2026-10-17",
    "accent": "FF8C3F",
    "featured": false,
@@ -1793,7 +1793,7 @@
    "id": "ezremote-client",
    "name": "ezRemote Client",
    "author": "cy33hc",
-   "version": "1.17",
+   "version": "1.18",
    "category": "tools",
    "tagline": "Move files over FTP, SMB, NFS and WebDAV.",
    "description": "Connects the PS3 to remote servers and Windows shares and transfers files with a two-panel screen.",
@@ -1808,16 +1808,16 @@
     "CFW",
     "HEN"
    ],
-   "sizeMB": 25.61,
-   "downloads": 5362,
-   "updated": "2026-12-23",
+   "sizeMB": 26.84,
+   "downloads": 5383,
+   "updated": "2026-12-27",
    "accent": "5CA4D8",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "1.17",
-     "notes": "Re-implement multi thread downloads. Applied compiler optimization to mbedTLS, libcurl and ciphers optimized for PS3. With the multi thread updates and SSL optimization, this greatly improved download speeds from HTTPS servers…"
+     "v": "1.18",
+     "notes": "Ported the multi tasking functions from PS4 and PS5. There is a new Activity Dialog that shows all the activities in progress. Ported the webui from PS4 and PS4. (Screenshot from PS5, but UI is pretty similar). Access the webui…"
     }
    ],
    "media": {
@@ -1826,10 +1826,10 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.17/ps3-ezremote-client.pkg",
-    "sha256": "b0ec1633aa2b2575ff0c0b2a2f01c1550a5b052109f6f2af95eb544fa9ec5b70",
+    "url": "https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.18/ps3-ezremote-client.pkg",
+    "sha256": "db15181dce06ef49e256832e8af4ff6a228eb3bb35566c6a6eea200969bf1ff0",
     "titleId": "RMTC00001",
-    "appVer": "01.17"
+    "appVer": "01.18"
    }
   },
   {
@@ -1849,7 +1849,7 @@
     "HEN"
    ],
    "sizeMB": 1.28,
-   "downloads": 24,
+   "downloads": 25,
    "updated": "2026-12-19",
    "accent": "D83661",
    "featured": false,
@@ -1889,7 +1889,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 175,
+   "downloads": 176,
    "updated": "2026-08-04",
    "accent": "D84636",
    "featured": false,
@@ -2009,7 +2009,7 @@
     "HEN"
    ],
    "sizeMB": 0.8,
-   "downloads": 2986,
+   "downloads": 2991,
    "updated": "2026-09-11",
    "accent": "427EE3",
    "featured": false,
@@ -2049,7 +2049,7 @@
     "HEN"
    ],
    "sizeMB": 4.1,
-   "downloads": 459,
+   "downloads": 465,
    "updated": "2026-11-21",
    "accent": "7936D8",
    "featured": false,
@@ -2168,7 +2168,7 @@
     "HEN"
    ],
    "sizeMB": 2.91,
-   "downloads": 1327,
+   "downloads": 1331,
    "updated": "2026-11-19",
    "accent": "366BD8",
    "featured": false,
@@ -2247,7 +2247,7 @@
     "HEN"
    ],
    "sizeMB": 0.42,
-   "downloads": 40508,
+   "downloads": 40530,
    "updated": "2021-02-06",
    "accent": "6FA8FF",
    "featured": false,
@@ -2327,7 +2327,7 @@
     "HEN"
    ],
    "sizeMB": 5.03,
-   "downloads": 6058,
+   "downloads": 6075,
    "updated": "2026-10-13",
    "accent": "61E138",
    "featured": false,
@@ -2407,7 +2407,7 @@
     "HEN"
    ],
    "sizeMB": 5.11,
-   "downloads": 4118,
+   "downloads": 4126,
    "updated": "2026-11-15",
    "accent": "D8D18C",
    "featured": false,
@@ -2446,7 +2446,7 @@
     "HEN"
    ],
    "sizeMB": 12.9,
-   "downloads": 105,
+   "downloads": 106,
    "updated": "2026-11-26",
    "accent": "5376D8",
    "featured": false,
@@ -2486,7 +2486,7 @@
     "HEN"
    ],
    "sizeMB": 0.83,
-   "downloads": 143,
+   "downloads": 147,
    "updated": "2026-10-28",
    "accent": "D83F50",
    "featured": false,
@@ -2609,7 +2609,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 547,
+   "downloads": 551,
    "updated": "2026-12-26",
    "accent": "D84F44",
    "featured": false,
@@ -2649,7 +2649,7 @@
     "HEN"
    ],
    "sizeMB": 1.72,
-   "downloads": 315,
+   "downloads": 316,
    "updated": "2026-11-19",
    "accent": "D83B36",
    "featured": false,
@@ -2691,7 +2691,7 @@
     "HEN"
    ],
    "sizeMB": 24.35,
-   "downloads": 645232,
+   "downloads": 646194,
    "updated": "2024-02-27",
    "accent": "3693D8",
    "featured": false,
@@ -2731,7 +2731,7 @@
     "HEN"
    ],
    "sizeMB": 2.89,
-   "downloads": 1037,
+   "downloads": 1038,
    "updated": "2026-10-19",
    "accent": "369FD8",
    "featured": false,
@@ -2770,7 +2770,7 @@
     "CFW"
    ],
    "sizeMB": 5.32,
-   "downloads": 935,
+   "downloads": 939,
    "updated": "2026-12-17",
    "accent": "50A4D8",
    "featured": true,
@@ -2849,7 +2849,7 @@
     "HEN"
    ],
    "sizeMB": 1.88,
-   "downloads": 50,
+   "downloads": 51,
    "updated": "2026-11-16",
    "accent": "3DB5F7",
    "featured": false,
@@ -2888,7 +2888,7 @@
     "HEN"
    ],
    "sizeMB": 2.77,
-   "downloads": 7464,
+   "downloads": 7465,
    "updated": "2020-05-24",
    "accent": "FFCF3F",
    "featured": false,
@@ -2928,7 +2928,7 @@
     "HEN"
    ],
    "sizeMB": 26.07,
-   "downloads": 214,
+   "downloads": 215,
    "updated": "2026-12-06",
    "accent": "3874D8",
    "featured": false,
@@ -2968,7 +2968,7 @@
     "HEN"
    ],
    "sizeMB": 14.76,
-   "downloads": 116,
+   "downloads": 118,
    "updated": "2025-11-27",
    "accent": "D88736",
    "featured": false,
@@ -3008,7 +3008,7 @@
     "HEN"
    ],
    "sizeMB": 1.16,
-   "downloads": 7203,
+   "downloads": 7217,
    "updated": "2026-01-04",
    "accent": "FF583F",
    "featured": false,
@@ -3048,7 +3048,7 @@
     "HEN"
    ],
    "sizeMB": 9.55,
-   "downloads": 186,
+   "downloads": 189,
    "updated": "2026-12-06",
    "accent": "D88E44",
    "featured": false,
@@ -3127,7 +3127,7 @@
     "HEN"
    ],
    "sizeMB": 11.85,
-   "downloads": 290014,
+   "downloads": 290789,
    "updated": "2022-01-02",
    "accent": "4184D8",
    "featured": false,
@@ -3166,7 +3166,7 @@
     "HEN"
    ],
    "sizeMB": 199.87,
-   "downloads": 495,
+   "downloads": 508,
    "updated": "2026-12-26",
    "accent": "EE813B",
    "featured": false,
@@ -3208,7 +3208,7 @@
     "HEN"
    ],
    "sizeMB": 16.96,
-   "downloads": 275727,
+   "downloads": 275985,
    "updated": "2022-01-02",
    "accent": "EE813B",
    "featured": false,
@@ -3247,7 +3247,7 @@
     "HEN"
    ],
    "sizeMB": 2.06,
-   "downloads": 140,
+   "downloads": 141,
    "updated": "2026-11-22",
    "accent": "D8C86A",
    "featured": false,
@@ -3287,7 +3287,7 @@
     "HEN"
    ],
    "sizeMB": 3.68,
-   "downloads": 3356,
+   "downloads": 3372,
    "updated": "2026-11-07",
    "accent": "E53F39",
    "featured": false,
@@ -3327,7 +3327,7 @@
     "HEN"
    ],
    "sizeMB": 0.7,
-   "downloads": 1844,
+   "downloads": 1861,
    "updated": "2026-11-16",
    "accent": "DE4237",
    "featured": false,
@@ -3447,7 +3447,7 @@
     "HEN"
    ],
    "sizeMB": 1.48,
-   "downloads": 134,
+   "downloads": 135,
    "updated": "2026-10-20",
    "accent": "D84782",
    "featured": false,
@@ -3486,7 +3486,7 @@
     "HEN"
    ],
    "sizeMB": 8.18,
-   "downloads": 101,
+   "downloads": 102,
    "updated": "2026-12-22",
    "accent": "3863E2",
    "featured": false,
@@ -3528,7 +3528,7 @@
     "HEN"
    ],
    "sizeMB": 7.63,
-   "downloads": 55,
+   "downloads": 56,
    "updated": "2026-12-20",
    "accent": "3863E2",
    "featured": false,
@@ -3568,7 +3568,7 @@
     "HEN"
    ],
    "sizeMB": 5.4,
-   "downloads": 140,
+   "downloads": 141,
    "updated": "2026-11-01",
    "accent": "3690D8",
    "featured": false,
@@ -3610,7 +3610,7 @@
     "HEN"
    ],
    "sizeMB": 31.73,
-   "downloads": 7268,
+   "downloads": 7273,
    "updated": "2024-08-09",
    "accent": "8E9FD8",
    "featured": false,
@@ -3651,7 +3651,7 @@
     "HEN"
    ],
    "sizeMB": 4.31,
-   "downloads": 324,
+   "downloads": 326,
    "updated": "2026-12-06",
    "accent": "D83D36",
    "featured": false,
@@ -3691,7 +3691,7 @@
     "HEN"
    ],
    "sizeMB": 9.41,
-   "downloads": 858,
+   "downloads": 861,
    "updated": "2026-11-28",
    "accent": "438CD8",
    "featured": false,
@@ -3771,7 +3771,7 @@
     "HEN"
    ],
    "sizeMB": 3.74,
-   "downloads": 729,
+   "downloads": 737,
    "updated": "2026-12-25",
    "accent": "E0BC58",
    "featured": false,
@@ -3811,7 +3811,7 @@
     "HEN"
    ],
    "sizeMB": 4.32,
-   "downloads": 195,
+   "downloads": 206,
    "updated": "2026-12-25",
    "accent": "D83C36",
    "featured": false,
@@ -3891,7 +3891,7 @@
     "HEN"
    ],
    "sizeMB": 4.92,
-   "downloads": 148,
+   "downloads": 152,
    "updated": "2026-12-25",
    "accent": "D8AB61",
    "featured": false,
@@ -3931,7 +3931,7 @@
     "HEN"
    ],
    "sizeMB": 2.99,
-   "downloads": 698,
+   "downloads": 700,
    "updated": "2026-12-15",
    "accent": "D84536",
    "featured": false,
@@ -3971,7 +3971,7 @@
     "HEN"
    ],
    "sizeMB": 3.47,
-   "downloads": 4345,
+   "downloads": 4351,
    "updated": "2026-11-01",
    "accent": "D86136",
    "featured": false,
@@ -4050,7 +4050,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 206,
+   "downloads": 209,
    "updated": "2026-11-05",
    "accent": "D89470",
    "featured": false,
@@ -4077,7 +4077,7 @@
    "id": "nsmbw",
    "name": "NSMB Wii port",
    "author": "jpolo1224",
-   "version": "1.2",
+   "version": "1.4",
    "category": "games",
    "tagline": "New Super Mario Bros. Wii on PS3.",
    "description": "New Super Mario Bros. Wii on PS3. This is an unofficial port. Game files are not included: you need your own copy of the game.",
@@ -4089,16 +4089,16 @@
     "CFW",
     "HEN"
    ],
-   "sizeMB": 6.48,
-   "downloads": 1145,
-   "updated": "2026-12-25",
+   "sizeMB": 6.6,
+   "downloads": 1417,
+   "updated": "2026-12-27",
    "accent": "D84136",
    "featured": false,
    "requires": [],
    "changelog": [
     {
-     "v": "1.2",
-     "notes": "This version brings together everything that was fixed with your reports since 1.1 came out. Install it over the version you have, your save stays. Long sessions stay fast. Textures of earlier levels make room for new ones, which…"
+     "v": "1.4",
+     "notes": "Install it over the version you have, your save stays. PlayStation buttons on screen. Everywhere the game tells you which button to press, it now shows the one on your PS3 controller. If you change your buttons in… A sharper…"
     }
    ],
    "media": {
@@ -4107,10 +4107,10 @@
     "shots": []
    },
    "package": {
-    "url": "https://github.com/jpolo1224/nsmbw-ps3/releases/download/1.2/nsmbw.pkg",
-    "sha256": "ec25e7fa9a6eb5c065616fcddedcb243a5bbfca8ade726d9923583cc6f94ae4b",
+    "url": "https://github.com/jpolo1224/nsmbw-ps3/releases/download/1.4/nsmbw.pkg",
+    "sha256": "aa4bbbac154bcc2477e4ee5ade440f8dceff42d02d0c0f97fbcb05c44f21c213",
     "titleId": "NSMBPS301",
-    "appVer": "01.02"
+    "appVer": "01.04"
    }
   },
   {
@@ -4131,7 +4131,7 @@
     "HEN"
    ],
    "sizeMB": 1.39,
-   "downloads": 313,
+   "downloads": 315,
    "updated": "2026-12-26",
    "accent": "5376D8",
    "featured": false,
@@ -4171,7 +4171,7 @@
     "HEN"
    ],
    "sizeMB": 3.4,
-   "downloads": 77,
+   "downloads": 78,
    "updated": "2026-12-03",
    "accent": "D8AA74",
    "featured": false,
@@ -4249,7 +4249,7 @@
     "HEN"
    ],
    "sizeMB": 3.71,
-   "downloads": 62,
+   "downloads": 63,
    "updated": "2026-10-17",
    "accent": "6C6CD8",
    "featured": false,
@@ -4289,7 +4289,7 @@
     "HEN"
    ],
    "sizeMB": 0.65,
-   "downloads": 242,
+   "downloads": 244,
    "updated": "2026-12-21",
    "accent": "ED8B40",
    "featured": false,
@@ -4329,7 +4329,7 @@
     "HEN"
    ],
    "sizeMB": 5.74,
-   "downloads": 415,
+   "downloads": 416,
    "updated": "2026-11-15",
    "accent": "6CA7D8",
    "featured": false,
@@ -4370,7 +4370,7 @@
     "HEN"
    ],
    "sizeMB": 6.75,
-   "downloads": 60,
+   "downloads": 61,
    "updated": "2026-11-26",
    "accent": "79A2D8",
    "featured": false,
@@ -4410,7 +4410,7 @@
     "HEN"
    ],
    "sizeMB": 1.46,
-   "downloads": 1520,
+   "downloads": 1525,
    "updated": "2026-11-11",
    "accent": "5376D8",
    "featured": false,
@@ -4567,7 +4567,7 @@
     "HEN"
    ],
    "sizeMB": 1.76,
-   "downloads": 120,
+   "downloads": 121,
    "updated": "2026-11-28",
    "accent": "36AFD8",
    "featured": false,
@@ -4645,7 +4645,7 @@
     "HEN"
    ],
    "sizeMB": 3.91,
-   "downloads": 379,
+   "downloads": 381,
    "updated": "2026-10-31",
    "accent": "36B6D8",
    "featured": false,
@@ -4725,7 +4725,7 @@
     "HEN"
    ],
    "sizeMB": 6.37,
-   "downloads": 2655,
+   "downloads": 2718,
    "updated": "2026-12-23",
    "accent": "94ADD8",
    "featured": false,
@@ -4765,7 +4765,7 @@
     "HEN"
    ],
    "sizeMB": 0.34,
-   "downloads": 354,
+   "downloads": 365,
    "updated": "2026-12-26",
    "accent": "CAF849",
    "featured": false,
@@ -4806,7 +4806,7 @@
     "HEN"
    ],
    "sizeMB": 1.37,
-   "downloads": 815,
+   "downloads": 819,
    "updated": "2026-12-06",
    "accent": "D83636",
    "featured": false,
@@ -4846,7 +4846,7 @@
     "HEN"
    ],
    "sizeMB": 2.41,
-   "downloads": 215,
+   "downloads": 218,
    "updated": "2026-11-18",
    "accent": "7CA3D8",
    "featured": false,
@@ -4886,7 +4886,7 @@
     "HEN"
    ],
    "sizeMB": 4.83,
-   "downloads": 170,
+   "downloads": 173,
    "updated": "2026-11-23",
    "accent": "DEC637",
    "featured": false,
@@ -4925,7 +4925,7 @@
     "CFW"
    ],
    "sizeMB": 3.73,
-   "downloads": 161,
+   "downloads": 162,
    "updated": "2026-11-08",
    "accent": "85A0D8",
    "featured": false,
@@ -4964,7 +4964,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 3823,
+   "downloads": 3832,
    "updated": "2026-10-29",
    "accent": "47D88E",
    "featured": false,
@@ -5042,7 +5042,7 @@
     "HEN"
    ],
    "sizeMB": 3.18,
-   "downloads": 396,
+   "downloads": 400,
    "updated": "2026-11-03",
    "accent": "6959D8",
    "featured": false,
@@ -5082,7 +5082,7 @@
     "HEN"
    ],
    "sizeMB": 0.51,
-   "downloads": 768,
+   "downloads": 769,
    "updated": "2020-08-03",
    "accent": "7CB5F6",
    "featured": false,
@@ -5161,7 +5161,7 @@
     "HEN"
    ],
    "sizeMB": 7.92,
-   "downloads": 770,
+   "downloads": 774,
    "updated": "2026-12-10",
    "accent": "3863E2",
    "featured": false,
@@ -5282,7 +5282,7 @@
     "HEN"
    ],
    "sizeMB": 3.25,
-   "downloads": 156,
+   "downloads": 158,
    "updated": "2026-12-06",
    "accent": "D88E36",
    "featured": false,
@@ -5321,7 +5321,7 @@
     "HEN"
    ],
    "sizeMB": 3.04,
-   "downloads": 117,
+   "downloads": 118,
    "updated": "2026-11-15",
    "accent": "3663D8",
    "featured": false,
@@ -5363,7 +5363,7 @@
     "PS1"
    ],
    "sizeMB": 0.88,
-   "downloads": 134,
+   "downloads": 136,
    "updated": "2026-11-10",
    "accent": "445DD8",
    "featured": false,
@@ -5403,7 +5403,7 @@
     "HEN"
    ],
    "sizeMB": 7.63,
-   "downloads": 110,
+   "downloads": 111,
    "updated": "2026-11-08",
    "accent": "567ED8",
    "featured": false,
@@ -5444,7 +5444,7 @@
     "HEN"
    ],
    "sizeMB": 0.46,
-   "downloads": 3710,
+   "downloads": 3718,
    "updated": "2026-12-18",
    "accent": "D8585F",
    "featured": false,
@@ -5563,7 +5563,7 @@
     "HEN"
    ],
    "sizeMB": 3.03,
-   "downloads": 1476,
+   "downloads": 1479,
    "updated": "2026-11-30",
    "accent": "D83637",
    "featured": false,
@@ -5644,7 +5644,7 @@
     "HEN"
    ],
    "sizeMB": 4.45,
-   "downloads": 187,
+   "downloads": 189,
    "updated": "2026-12-06",
    "accent": "D88636",
    "featured": false,
@@ -5684,7 +5684,7 @@
     "HEN"
    ],
    "sizeMB": 3.77,
-   "downloads": 1393,
+   "downloads": 1397,
    "updated": "2026-12-17",
    "accent": "D83637",
    "featured": false,
@@ -5804,7 +5804,7 @@
     "HEN"
    ],
    "sizeMB": 8.97,
-   "downloads": 94,
+   "downloads": 110,
    "updated": "2026-12-26",
    "accent": "5376D8",
    "featured": false,
@@ -5844,7 +5844,7 @@
     "HEN"
    ],
    "sizeMB": 3.3,
-   "downloads": 2114,
+   "downloads": 2121,
    "updated": "2026-11-30",
    "accent": "5DC1D8",
    "featured": false,
@@ -6003,7 +6003,7 @@
     "HEN"
    ],
    "sizeMB": 3.95,
-   "downloads": 6490,
+   "downloads": 6505,
    "updated": "2026-11-02",
    "accent": "D86B38",
    "featured": false,
@@ -6042,7 +6042,7 @@
     "HEN"
    ],
    "sizeMB": 2.76,
-   "downloads": 1279,
+   "downloads": 1282,
    "updated": "2026-11-11",
    "accent": "D86B36",
    "featured": false,
@@ -6081,7 +6081,7 @@
     "CFW"
    ],
    "sizeMB": 0.77,
-   "downloads": 166,
+   "downloads": 168,
    "updated": "2026-04-30",
    "accent": "7B98D8",
    "featured": false,
@@ -6161,7 +6161,7 @@
     "HEN"
    ],
    "sizeMB": 2.12,
-   "downloads": 93,
+   "downloads": 94,
    "updated": "2026-10-31",
    "accent": "D84336",
    "featured": false,
@@ -6200,7 +6200,7 @@
     "HEN"
    ],
    "sizeMB": 1.05,
-   "downloads": 99598,
+   "downloads": 99689,
    "updated": "2020-04-21",
    "accent": "5173D8",
    "featured": false,
@@ -6240,7 +6240,7 @@
     "HEN"
    ],
    "sizeMB": 4.79,
-   "downloads": 127,
+   "downloads": 151,
    "updated": "2026-12-24",
    "accent": "DE9F37",
    "featured": false,
@@ -6280,7 +6280,7 @@
     "HEN"
    ],
    "sizeMB": 5.5,
-   "downloads": 3431,
+   "downloads": 3439,
    "updated": "2025-06-23",
    "accent": "FFDF3F",
    "featured": false,
@@ -6320,7 +6320,7 @@
     "HEN"
    ],
    "sizeMB": 3.93,
-   "downloads": 576,
+   "downloads": 582,
    "updated": "2026-09-30",
    "accent": "3638D8",
    "featured": false,
@@ -6360,7 +6360,7 @@
     "HEN"
    ],
    "sizeMB": 3.94,
-   "downloads": 857,
+   "downloads": 863,
    "updated": "2026-10-19",
    "accent": "36D874",
    "featured": false,
@@ -6400,7 +6400,7 @@
     "HEN"
    ],
    "sizeMB": 2.53,
-   "downloads": 111,
+   "downloads": 119,
    "updated": "2026-12-25",
    "accent": "D84236",
    "featured": false,
@@ -6440,7 +6440,7 @@
     "HEN"
    ],
    "sizeMB": 0.9,
-   "downloads": 498,
+   "downloads": 501,
    "updated": "2026-11-27",
    "accent": "FA3F3E",
    "featured": false,
@@ -6480,7 +6480,7 @@
     "HEN"
    ],
    "sizeMB": 2.5,
-   "downloads": 105,
+   "downloads": 106,
    "updated": "2026-11-22",
    "accent": "D88059",
    "featured": false,
@@ -6521,7 +6521,7 @@
     "HEN"
    ],
    "sizeMB": 5.8,
-   "downloads": 112,
+   "downloads": 118,
    "updated": "2026-12-26",
    "accent": "6468D8",
    "featured": false,
@@ -6601,7 +6601,7 @@
     "HEN"
    ],
    "sizeMB": 1.97,
-   "downloads": 2211,
+   "downloads": 2221,
    "updated": "2026-12-16",
    "accent": "D8A436",
    "featured": false,
@@ -6641,7 +6641,7 @@
     "HEN"
    ],
    "sizeMB": 1.78,
-   "downloads": 271,
+   "downloads": 274,
    "updated": "2026-11-22",
    "accent": "804ED8",
    "featured": false,
@@ -6721,7 +6721,7 @@
     "HEN"
    ],
    "sizeMB": 0.17,
-   "downloads": 501,
+   "downloads": 502,
    "updated": "2026-09-11",
    "accent": "FD973F",
    "featured": false,
@@ -6840,7 +6840,7 @@
     "HEN"
    ],
    "sizeMB": 4.48,
-   "downloads": 101,
+   "downloads": 102,
    "updated": "2026-12-23",
    "accent": "6FA8FF",
    "featured": false,
@@ -6998,8 +6998,8 @@
     "CFW",
     "HEN"
    ],
-   "sizeMB": 14.84,
-   "downloads": 1056675,
+   "sizeMB": 14.53,
+   "downloads": 1055981,
    "updated": "2026-10-10",
    "accent": "4E6FD8",
    "featured": true,
@@ -7007,7 +7007,7 @@
    "changelog": [
     {
      "v": "1.47.50",
-     "notes": "Added webMAN MOD Fan Control edition by @amaralhdaniel to Addons menu. Added support for RetroRSX by @HunterBowTen & the new PCSX ReARMed core. Also /roms is supported in /devhdd0. Updated slaunch MOD based on the improvements…"
+     "notes": "Fixed LV1 peek/poke for frameshift on HEN. Thanks to @NahuelByte / @Joonie86. Reduced thread stack size from 6KB to 2KB for web, ftp, net, ps3mapi server threads. Added webMAN MOD Fan Control edition by @amaralhdaniel to Addons…"
     }
    ],
    "media": {
@@ -7017,7 +7017,7 @@
    },
    "package": {
     "url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg",
-    "sha256": "0d805492c300ca682254bbe8c379ee04ce45324ca1bb58988935273ca086f139",
+    "sha256": "d2611a3a7180506e6a6412c26f0eb3d5eea957e68c34113f6b77291eddf58aff",
     "titleId": "UPDWEBMOD",
     "appVer": "01.00"
    }
@@ -7238,7 +7238,7 @@
     "HEN"
    ],
    "sizeMB": 1.38,
-   "downloads": 123,
+   "downloads": 124,
    "updated": "2026-10-13",
    "accent": "9DD891",
    "featured": false,
@@ -7356,7 +7356,7 @@
     "HEN"
    ],
    "sizeMB": 0.4,
-   "downloads": 1774,
+   "downloads": 1778,
    "updated": "2026-09-11",
    "accent": "D84336",
    "featured": false,
